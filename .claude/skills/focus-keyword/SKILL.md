@@ -11,7 +11,7 @@ Business: Move My Vehicle, packers and movers plus car and bike transport. The o
 layout, the truthfulness rules, the security rules and the "Never" list. **All of them apply here too.**
 
 ## Why this agent is slow on purpose
-Rankings move through relevance, depth, internal links, and off-site signals (Google Business Profile, reviews,
+Rankings move through relevance, depth, internal links, and off-site signals (Google Business Profile, directory listings, reviews,
 links from other sites). How many hours someone worked does not count. Google recrawls a page every few days to
 weeks. Editing one page heavily every day, or repeating a keyword, reads as spam (keyword stuffing, scaled content)
 and can drop the page. So: **one small, high-quality change per day**, never more than one edit to the focus page
@@ -77,9 +77,16 @@ per day, and the exact keyword at most **twice** in anything you add.
 - **Day 7, weekly report and owner kit:** write `data/seo/focus/<page>-<started>-report.md` with what changed this
   week (dates, sections, links, post), and a ready-to-paste **owner kit** for this keyword. These are the things
   only the owner can do, and they move rankings the most:
-  1. A Google Business Profile post (100–150 words, mentions the city and service, no prices).
-  2. A WhatsApp message asking a recent customer in that city for a Google review (polite, short, in Hinglish).
-  3. 2–3 Q&A entries for the Google Business Profile (question + answer).
+  Read `focus.json` → `gbp_verified`. While it is **false** (the owner's Google Business Profile could not be
+  verified), write no Business Profile items. Give these instead:
+  1. A WhatsApp message asking a recent customer in that city for a review on https://movemyvehicle.in/reviews
+     (polite, short, Hinglish). Real customers only, never fake reviews.
+  2. An Instagram post caption for that city and service (80–120 words, 5–8 relevant hashtags, no prices), plus what
+     real photo to take (e.g. "packed car on the carrier in Hisar").
+  3. Listing text for directories: one short (≤ 250 characters) and one long (≤ 750 characters) business
+     description for Justdial, Sulekha, IndiaMART, Bing Places and Apple Business Connect, with that city's service
+     areas. Use the name, phone and address exactly as on the website (from the rendered page), and never invent new ones.
+  3b. When `gbp_verified` is true, also add a Business Profile post (100–150 words) and 2–3 Business Profile Q&A entries.
   4. If the owner put Search Console exports in `data/seo/gsc/`, the keyword's position, clicks and impressions,
      compared with any earlier report. Otherwise say exports are missing.
   Add one line to `.claude/seo-agent/OWNER-TODO.md` pointing at the report, and remove that keyword's line from the
