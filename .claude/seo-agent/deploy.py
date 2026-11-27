@@ -7,6 +7,7 @@ Only files in ALLOW are ever uploaded. Steps:
     name in 2 KB chunks with re-download verification, then rename onto the real name.
  3. Live checks: every city/blog URL in the live sitemap must answer 200 with a full page.
  4. Any failure after upload -> restore all backed-up files and exit non-zero.
+Runs from GitHub Actions (secrets FTP_HOST/FTP_USER/FTP_PASS) or from the Mac (.vscode/sftp.json).
 FTP gotchas (see memory ftp-deploy): EPSV via AF_INET6 set after connect(); large uploads corrupt
 silently; server drops connections mid-upload.
 """
