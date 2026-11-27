@@ -1,0 +1,15 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "in.movemyvehicle.office",
+      "sha256_cert_fingerprints": [
+        "0D:7E:38:41:4A:CE:6D:46:5D:CF:93:A4:AB:88:AB:E3:AC:4A:DB:28:74:7D:17:EC:D5:CB:62:08:B0:86:A8:5F",
+        "7B:E0:67:48:8D:9E:3A:D9:5C:33:92:7F:88:86:15:C4:53:79:0D:78:B1:40:3C:B5:02:EE:71:12:F0:EA:19:40"
+      ]
+    }
+  }
+]

@@ -1,0 +1,246 @@
+/* Cities We Cover page — 3D styling. Builds on home-3d.css (3D India map,
+   tilt cards, scroll reveal) and hiw-3d.css (header title, driving truck, CTA). */
+
+/* ---------- Header with the 3D network map ---------- */
+.cities-header { min-height: 420px; }
+.cities-header .container { position: relative; z-index: 2; }
+.cities-header .container > p { max-width: 520px; }
+.cities-header .hiw-drive { z-index: 2; }
+.cities-header .cta-map { z-index: 1; }
+.cities-header .cta-map-body {
+  left: 76%;
+  width: 330px;
+  transform: translate(-50%, -52%) rotateX(50deg) rotateZ(-8deg);
+}
+.map-routes {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  overflow: visible;
+  transform: translateZ(23px);
+}
+.map-routes path {
+  fill: none;
+  stroke: var(--color-orange);
+  stroke-width: 2;
+  stroke-linecap: round;
+  stroke-dasharray: 5 6;
+  opacity: 0.9;
+  animation: routeFlow 1.1s linear infinite;
+}
+@keyframes routeFlow { to { stroke-dashoffset: -11; } }
+.map-city {
+  position: absolute;
+  width: 7px;
+  height: 7px;
+  margin: -3.5px 0 0 -3.5px;
+  border-radius: 50%;
+  background: #fff;
+  box-shadow: 0 0 8px 2px rgba(255, 255, 255, 0.55);
+  transform: translateZ(23px);
+}
+.cities-legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px 18px;
+  margin-top: var(--space-5);
+  font-size: 0.85rem;
+  color: var(--color-on-dark);
+}
+.cities-legend span { display: inline-flex; align-items: center; gap: 8px; }
+.cities-legend i { display: inline-block; flex-shrink: 0; }
+.lg-hub { width: 11px; height: 11px; border-radius: 50%; background: var(--color-orange); box-shadow: 0 0 10px 2px rgba(240, 98, 3, 0.7); }
+.lg-city { width: 8px; height: 8px; border-radius: 50%; background: #fff; box-shadow: 0 0 8px 2px rgba(255, 255, 255, 0.5); }
+.lg-route { width: 22px; height: 0; border-top: 2px dashed var(--color-orange); }
+
+@media (min-width: 901px) {
+  /* keep the map clear of the title on wide screens */
+  .cities-header .container > h1,
+  .cities-header .container > p { max-width: 560px; }
+}
+@media (max-width: 900px) {
+  .cities-header { min-height: 0; }
+  .cities-header .cta-map-body { left: 50%; width: 300px; }
+}
+
+/* ---------- Region cards ---------- */
+.cities-3d { background: linear-gradient(180deg, #f7f9fb, #ffffff 70%); }
+.cities-3d .section-head h2,
+.routes-3d .section-head h2 {
+  text-shadow: 0 2px 0 rgba(240, 98, 3, 0.28);
+}
+.cities-3d .grid { gap: 28px; align-items: start; }
+.cities-3d .region-card {
+  --accent: var(--color-navy-mid);
+  background: linear-gradient(160deg, #ffffff 60%, #f3f6f9);
+  border-color: #dfe5ec;
+  box-shadow:
+    2px 2px 0 #d5dce4, 4px 4px 0 #d5dce4, 6px 6px 0 #c2cad4, 8px 8px 0 #aeb8c4,
+    20px 24px 32px rgba(2, 28, 51, 0.10);
+}
+.cities-3d .region-card:nth-child(even) { --accent: var(--color-orange); }
+.cities-3d .region-card.tilt-3d:hover {
+  box-shadow:
+    2px 2px 0 #d5dce4, 4px 4px 0 #d5dce4, 6px 6px 0 #c2cad4, 8px 8px 0 #c2cad4,
+    10px 10px 0 #aeb8c4, 12px 12px 0 #aeb8c4,
+    28px 34px 40px rgba(2, 28, 51, 0.16);
+}
+.cities-3d .region-card::before {
+  content: "";
+  position: absolute;
+  left: 18px;
+  right: 18px;
+  top: -1px;
+  height: 4px;
+  border-radius: 0 0 4px 4px;
+  background: var(--accent);
+}
+.region-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: var(--space-4);
+}
+.cities-3d .region-card h4 { margin: 0; font-size: 1.1rem; color: var(--color-ink); }
+.region-count {
+  flex-shrink: 0;
+  padding: 3px 10px;
+  border-radius: 999px;
+  background: var(--color-orange-soft);
+  color: var(--color-orange-dark);
+  font-size: 0.75rem;
+  font-weight: 700;
+  box-shadow: 0 2px 0 #f2bd96;
+}
+.cities-3d .region-card ul { flex-direction: row; flex-wrap: wrap; gap: 8px; }
+.cities-3d .region-card li {
+  padding: 5px 11px;
+  border-radius: 999px;
+  background: #f3f6f9;
+  border: 1px solid #e2e6eb;
+  box-shadow: 0 2px 0 #d5dce4;
+  font-size: 0.82rem;
+  color: var(--color-ink);
+  transition: translate 150ms ease, box-shadow 150ms ease;
+}
+.cities-3d .region-card li:hover { translate: 0 -2px; box-shadow: 0 4px 0 #c2cad4; }
+.cities-3d .region-card li.is-hub {
+  background: var(--color-orange);
+  border-color: var(--color-orange);
+  color: #fff;
+  font-weight: 600;
+  box-shadow: 0 2px 0 #a84302;
+}
+.cities-3d .region-card li.is-hub::before { content: "📍 "; }
+
+/* ---------- Popular route cards ---------- */
+.route-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 26px;
+  list-style: none;
+}
+.route-card {
+  position: relative;
+  padding: var(--space-5);
+  border-radius: var(--radius-md);
+  border: 1px solid #dfe5ec;
+  background: linear-gradient(160deg, #ffffff 60%, #f3f6f9);
+  box-shadow:
+    2px 2px 0 #d5dce4, 4px 4px 0 #d5dce4, 6px 6px 0 #c2cad4, 8px 8px 0 #aeb8c4,
+    18px 22px 30px rgba(2, 28, 51, 0.10);
+}
+.route-card.tilt-3d:hover {
+  box-shadow:
+    2px 2px 0 #f8d7bf, 4px 4px 0 #f2bd96, 6px 6px 0 #e9a06b, 8px 8px 0 #cf5202,
+    24px 30px 36px rgba(240, 98, 3, 0.16);
+}
+.route-ends { display: flex; justify-content: space-between; gap: 12px; }
+.route-city {
+  display: flex;
+  flex-direction: column;
+  font-family: var(--font-heading);
+  font-weight: 700;
+  font-size: 1.15rem;
+  color: var(--color-ink);
+}
+.route-city small {
+  font-family: var(--font-body);
+  font-size: 0.7rem;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--color-muted);
+}
+.route-city--to { text-align: right; }
+.route-lane {
+  position: relative;
+  height: 40px;
+  margin: 10px 0 14px;
+}
+/* road strip with dashes and an orange dot at each end */
+.route-lane::before {
+  content: "";
+  position: absolute;
+  left: 6px;
+  right: 6px;
+  bottom: 2px;
+  height: 12px;
+  border-radius: 6px;
+  background:
+    repeating-linear-gradient(90deg, rgba(255, 255, 255, 0.85) 0 10px, transparent 10px 20px) 0 50% / 20px 2px repeat-x,
+    linear-gradient(180deg, #2a3a4b, #121c27);
+  box-shadow: 0 3px 0 #0b1219;
+}
+.route-lane::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 2px;
+  height: 12px;
+  background:
+    radial-gradient(circle, var(--color-orange) 0 5px, transparent 6px) 0 50% / 12px 12px no-repeat,
+    radial-gradient(circle, var(--color-orange) 0 5px, transparent 6px) 100% 50% / 12px 12px no-repeat;
+}
+.route-truck {
+  position: absolute;
+  bottom: 9px;
+  left: 0;
+  width: 50px;
+  z-index: 1;
+  filter: drop-shadow(0 3px 3px rgba(2, 28, 51, 0.35));
+  animation: routeDrive 4.2s ease-in-out infinite;
+}
+.route-truck svg { display: block; width: 100%; height: auto; }
+@keyframes routeDrive {
+  0% { left: 4px; }
+  85%, 100% { left: calc(100% - 54px); }
+}
+.route-time {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 12px;
+  border-radius: 999px;
+  background: var(--color-navy-soft);
+  color: var(--color-ink);
+  font-weight: 700;
+  font-size: 0.9rem;
+  box-shadow: 0 3px 0 #c9d3de;
+}
+.route-time small { font-weight: 500; color: var(--color-muted); font-size: 0.78rem; }
+
+@media (max-width: 900px) {
+  .route-grid { grid-template-columns: repeat(2, 1fr); }
+}
+@media (max-width: 640px) {
+  .route-grid { grid-template-columns: 1fr; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .map-routes path { animation: none; }
+  .route-truck { animation: none; left: calc(50% - 25px); }
+}

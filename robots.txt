@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+Disallow: /partials/
+Disallow: /quote-handler.php
+Disallow: /config.php
+
+Sitemap: https://movemyvehicle.in/sitemap.xml

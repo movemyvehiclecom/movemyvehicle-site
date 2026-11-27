@@ -1,0 +1,37 @@
+.vscode/sftp.json
+_ratelimit_store/
+*.log
+.DS_Store
+data/activity.json
+data/*.json
+.env
+data/payments.json
+pc/*.html
+pc/.*
+!pc/.htaccess
+
+# --- never on GitHub: secrets and private data ---
+config.php
+.env
+.env.*
+.vscode/
+data/office/
+data/*.json
+!data/seo/
+office/download/*.apk
+.claude/seo-agent/backups/
+.claude/seo-agent/logs/
+__pycache__/
+*.bak.json
+
+# --- not needed by the cloud SEO agent (the live site already has them) ---
+*.jpg
+*.jpeg
+*.png
+*.webp
+*.gif
+*.mp4
+*.apk
+assets/img/
+office/
+api/

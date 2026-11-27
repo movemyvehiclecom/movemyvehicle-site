@@ -1,0 +1,42 @@
+# Deploys SEO changes to movemyvehicle.in whenever main changes one of the deployable files.
+# The FTP login lives only in GitHub Secrets (FTP_HOST, FTP_USER, FTP_PASS): the AI agent never sees it.
+# deploy.py checks every page first, uploads with verification, and rolls the live site back on any failure.
+name: Deploy SEO changes
+on:
+  push:
+    branches: [main]
+    paths:
+      - "city.php"
+      - "route.php"
+      - "blog.php"
+      - "blog-post.php"
+      - "sitemap.php"
+      - "partials/page-cache.php"
+      - "partials/route-pages-data.php"
+      - "partials/haryana-data.php"
+      - "partials/locations-data.php"
+      - "partials/blog-data.php"
+      - ".claude/seo-agent/deploy.py"
+  workflow_dispatch:
+concurrency:
+  group: deploy
+  cancel-in-progress: false
+permissions:
+  contents: read
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - name: PHP
+        run: php -v || (sudo apt-get update && sudo apt-get install -y php-cli)
+      - name: Config without secrets
+        run: cp config.sample.php config.php
+      - name: Deploy (verified, auto-rollback)
+        env:
+          FTP_HOST: ${{ secrets.FTP_HOST }}
+          FTP_USER: ${{ secrets.FTP_USER }}
+          FTP_PASS: ${{ secrets.FTP_PASS }}
+          FTP_PORT: ${{ secrets.FTP_PORT }}
+        run: python3 -I .claude/seo-agent/deploy.py

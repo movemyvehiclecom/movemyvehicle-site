@@ -1,0 +1,6 @@
+__pycache__/
+logs/
+backups/
+.last_round
+.monitor_fails
+.last_fail

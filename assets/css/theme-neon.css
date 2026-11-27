@@ -1,0 +1,61 @@
+/* ==========================================================================
+   Cinematic touch — a light "open-world game poster" feel, ONLY on the big
+   banners (homepage hero + the dark header strip of inner pages).
+   Uses the site's own brand colours (navy + orange); nothing else on the
+   site is changed. Loaded from partials/header.php; remove that link to undo.
+   ========================================================================== */
+
+:root {
+  --font-display: 'Anton', Impact, 'Arial Narrow', sans-serif;
+  --cine-sunset: linear-gradient(180deg, #ffffff 0%, #ffd9bd 45%, #f06203 100%);
+}
+
+/* ---------- Homepage hero ---------- */
+/* warm dusk light rising behind the road, on top of the existing navy scrim */
+.cine-vignette {
+  background:
+    radial-gradient(ellipse 60% 45% at 50% 105%, rgba(240, 98, 3, 0.55), rgba(240, 98, 3, 0.18) 45%, transparent 70%),
+    linear-gradient(180deg, rgba(2, 28, 51, 0.88) 0%, rgba(2, 28, 51, 0.78) 55%, rgba(2, 28, 51, 0.6) 100%);
+}
+/* very faint film lines */
+.cine-hero::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  pointer-events: none;
+  background: repeating-linear-gradient(0deg, rgba(0, 0, 0, 0.12) 0 1px, transparent 1px 3px);
+}
+/* big poster-style title */
+.cine-title {
+  font-family: var(--font-display);
+  font-weight: 400;
+  letter-spacing: 0.04em;
+  transform: skewX(-7deg);
+}
+.cine-title .cine-line {
+  background: var(--cine-sunset);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  text-shadow: none;
+  filter: drop-shadow(0 5px 0 rgba(2, 28, 51, 0.6)) drop-shadow(0 0 22px rgba(240, 98, 3, 0.35));
+}
+
+/* ---------- Inner page header strip ---------- */
+.page-header {
+  background:
+    radial-gradient(ellipse 55% 70% at 50% 130%, rgba(240, 98, 3, 0.4), transparent 70%),
+    radial-gradient(ellipse at 50% -40%, rgba(47, 92, 134, 0.6), transparent 70%),
+    var(--color-primary-dark);
+}
+.page-header h1 {
+  font-family: var(--font-display);
+  font-weight: 400;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .cine-hero::after { display: none; }
+}

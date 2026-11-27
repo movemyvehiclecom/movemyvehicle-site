@@ -1,0 +1,11 @@
+# Saved copies of public pages (see partials/page-cache.php). Plain HTML only.
+AddDefaultCharset UTF-8
+<FilesMatch "\.html$">
+  <IfModule mod_headers.c>
+    Header set Cache-Control "public, max-age=60"
+    Header set X-Page-Cache "HIT"
+  </IfModule>
+</FilesMatch>
+<FilesMatch "^\.">
+  Require all denied
+</FilesMatch>

@@ -1,0 +1,72 @@
+# Local SEO agent log
+
+## 2026-11-25 — setup
+- Skill: `.claude/skills/local-seo/SKILL.md`; runner: `run.sh`; via `~/Library/LaunchAgents/com.movemyvehicle.seo.plist`.
+- `city.php` now supports optional per-city `local` sections, `faqs`, `title`, `desc`.
+- Keyword Planner list curated into `keywords.json` (existing pages, 13 new area pages, ~50 blog topics).
+- Deploy: automatic after each round (deploy.py: verified upload + live checks + auto-rollback). Runs at login and hourly; new round if last one is 6h+ old.
+
+## 2026-11-25 — round 1
+- Enriched: hisar, gurugram (Gurgaon title/desc, DLF phases, sectors), rohtak — 4 local sections + 3 FAQs each.
+- New page: faridabad. Blog: packers-and-movers-charges-explained.
+
+## 2026-11-25 — round 2 (logged afterwards; the session could not write here)
+- Enriched: karnal, panipat, ambala (ambala cantt / ambala city title+desc). New page: sohna. Blog: packers-and-movers-for-bike.
+- Pricing topics (price list, rate per km, per kg, calculator, "how much") marked done: same intent as the round 1 charges post.
+
+## 2026-11-26 — round 3 (partial)
+- API connection dropped mid-round twice; the round exited 1 with no blog post and no new page.
+- Before it dropped, it enriched zirakpur, panchkula, mohali, ludhiana (4 local sections + 3 FAQs each, desc overrides for zirakpur, panchkula, mohali). They were deployed at 10:52; local render and live checks passed.
+- Not done: jalandhar, amritsar, the blog post, the new area page.
+- state.json and log.md moved from .claude/seo-agent/ to data/seo/, because unattended runs cannot write under .claude/.
+
+## 2026-11-26 — manual: owner's Hisar + Mumbai keywords
+- Hisar: title/desc override; 4 new local sections (Sector 14 / Azad Nagar / Model Town, office & commercial, storage & warehousing, Hinglish ghar/saman shifting) and 4 FAQs (affordable small moves, storage, office, Hinglish).
+- New route pages via route.php + partials/route-pages-data.php: hisar-to-delhi, hisar-to-gurgaon (linked from the hisar and gurugram pages, in sitemap). Skill step 2c added for future route pages.
+- Mumbai hub: new title/desc; 7 local sections (house shifting, office relocation, car/bike, warehouse storage, international, charges/affordable, GST-registered) and 5 FAQs. city.php now renders `local` on region hubs too.
+- Enriched: andheri, powai, thane, navi-mumbai. New area pages: kandivali, mulund.
+- Owner confirmed: storage in Hisar and Mumbai, international moving, GST registration. Locality keywords (sector 14, azad nagar, model town) are covered inside city pages, not as separate thin pages.
+- Checks: php -l clean; all changed pages render with one h1 and valid JSON-LD, no PHP warnings; sitemap is valid XML with 126 URLs; deploy.py local_checks pass. Not deployed yet (needs owner OK).
+
+## 2026-11-26 — security hardening (manual)
+- Forms: per-IP rate limit (5 per 10 min, 20 per day), same-site Origin check, length caps, non-string input rejected; the homepage feed only shows clean place names (no digits or links); at most 300 reviews pending.
+- .htaccess: config.php and route.php blocked from direct access; backup/log/script/.md files blocked; only GET/HEAD/POST/OPTIONS allowed; CSP frame-ancestors/base-uri/object-src; COOP.
+- deploy.py: explicit FTPS with a verified Hostinger certificate; refuses to upload any file that contains a secret.
+- run.sh: the agent cannot read .env, .vscode, config.php, data/office or data/*.json, and cannot edit .htaccess, forms, payments, office or head-meta; no cat/grep/sed/curl/web tools. SKILL.md: prompt-injection rules.
+
+## 2026-11-26 — manual: every thin page enriched + growth mode
+- Enriched all 73 thin city pages: 15 Punjab (including the Amritsar hub city: title/desc, walled city, NRI storage), 29 Haryana, 2 tricity, 9 Goa, 8 Mumbai (with areas).
+- New area pages: manesar, palwal, mahendragarh, pinjore, new-chandigarh, kharghar, malad, dadar (linked from neighbouring pages' `near`).
+- All 89 city pages now have their own local sections and FAQs; no page is thin. Sitemap: 134 URLs. Deployed over FTPS (2 TLS retries, then verified).
+- Skill: growth mode (step 1b) once the queue is done: Search Console striking-distance queries from data/seo/gsc/*.csv, second pass on 3 cities a round with long-tail sections, long-tail writing rules, max one new URL of each kind per round. 12 more route pages queued in keywords.json.
+
+## 2026-11-26 — manual: real-search keyword gaps + IndexNow
+- Pulled 1,295 Google autocomplete suggestions for 94 pages (data/seo/suggest.json; suggest.py refreshes it every 14 days through run.sh).
+- Filled the real gaps: Kharghar sectors 10/12/15/18/19/20/21/34/35/36 plus a Malad-to-Kharghar cost FAQ; Gurugram Sector 53 and a local-shifting FAQ; Faridabad Sector 88; spelling variants Ferozepur, Bhayander, "Manesar, Gurgaon", Panjim local shifting; Panvel vs New Panvel FAQ.
+- 5 new route pages from the most-searched routes: amritsar-to-delhi, gurugram-to-bangalore, faridabad-to-bangalore, hisar-to-bangalore, panaji-to-bangalore. route.php now says "local team" only for hub cities. 6 more Bangalore routes queued.
+- IndexNow: key file in the site root; deploy.py submits every sitemap URL after each successful deploy (first ping: 139 URLs, HTTP 202).
+- Blog topics queued: car transport by train vs car carrier; packers and movers process step by step.
+- Owner kit with paste-ready text for Google Business Profile, posts, reviews and directories: .claude/seo-agent/OWNER-KIT.md
+
+## 2026-11-26 — automation + traffic hardening (manual)
+- run.sh: a failed round now retries after 1 hour (it used to wait 6 h), and failures raise a macOS notification. launchd starts it at login, every 15 min and on every network change; run.sh decides whether a round is due.
+- New uptime monitor (monitor.sh, launchd com.movemyvehicle.monitor, every 10 min): checks 5 key URLs and notifies after 2 failures in a row and again on recovery. Log: logs/monitor.log.
+- Full-page cache: city, route and blog pages are saved to /pc and served by .htaccess without PHP; deploy.py purges /pc after every upload. Verified X-Page-Cache: HIT live; query-string URLs and 404s are never cached; direct /pc/ access returns 403.
+- Load test: 300 requests at 30 concurrent, all 200 (median 0.5 s from this Mac).
+- Today's failed 10:01 round has been turned into a retry, due about 1 hour after 12:50.
+
+## 2026-11-27 — round 3 (growth mode, unattended)
+- No Search Console exports in `data/seo/gsc/` yet, so step 1b-a was skipped. Growth mode ran off `suggest.json` (autocomplete) instead; no page positions are known yet, so nothing could be compared against last round.
+- Second pass (3 cities, one new long-tail `local` section each):
+  - **hisar** — "Shifting in Hisar Sector 15, Sector 16-17, Sector 33 and Urban Estate" (fills the autocomplete gap "packers and movers hisar sector 16"; the existing sector section only covered 13, 14 and 9-11).
+  - **gurugram** — "Bike Transport from Gurgaon to Pune, Mumbai, Jaipur and Goa" (owner keywords "bike transport gurgaon to pune/mumbai/jaipur/goa" had no page section; the car section only mentioned bikes in passing).
+  - **rohtak** — "Packers and Movers Near Rohtak: Sampla, Kalanaur, Lakhan Majra and Meham" (targets "packers and movers near rohtak haryana" / "movers and packers near rohtak haryana", village pickups, no new thin pages).
+- New route page: **hisar-to-chandigarh** (`partials/route-pages-data.php`) — 245–265 km, next-day transit, delivery to Chandigarh, Mohali, Panchkula, Zirakpur and New Chandigarh, 4 sections (one Hinglish) and 4 FAQs. Linked automatically from the Hisar page and in the sitemap.
+- No new area page: every entry in `keywords.json` → `new_pages` is already in `new_pages_done`. Step 2b is finished until the owner adds more.
+- Blog: **packers-and-movers-process-step-by-step** — topic "packers and movers process step by step", 1,094 words, links to Hisar, Rohtak, Gurgaon, the new Hisar→Chandigarh route page and /get-quote.
+- Checks: `php -l` clean on haryana-data.php, route-pages-data.php, blog-data.php; hisar, gurugram, rohtak and hisar-to-chandigarh each render with exactly one `<h1>`, a `<title>`, valid JSON-LD and no PHP warnings; route title 57 chars, desc 152; blog renders, metaDesc 158; sitemap valid XML with 141 URLs including the new route page and post.
+- **Left undone (needs a run that can write under `.claude/`):** this round could not edit `keywords.json` or `OWNER-TODO.md` — the unattended sandbox denies writes to `.claude/`. To be added by hand:
+  - `route_pages.list`: `gurugram-to-chennai` ("packers and movers gurgaon to chennai", "car transport from gurgaon to chennai") and `gurugram-to-hyderabad` ("packers and movers gurgaon to hyderabad") — both showed up in Gurgaon autocomplete and have no page.
+  - `topics`: "cheapest way to transport a car" (from Rohtak autocomplete: "cheapest way to transport car", "ways to transport a car") and "types of packers and movers".
+- Owner task worth noting: Search Console exports (`Queries.csv`, `Pages.csv`) into `data/seo/gsc/` would let the next rounds work on striking-distance queries instead of autocomplete guesses.
+- No prompt-injection attempts found in the files read this round.
