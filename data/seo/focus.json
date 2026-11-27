@@ -1,0 +1,19 @@
+{
+  "_note": "Focus Keyword Sprint state. One keyword per 7-day sprint, one small step per day. Edited by the focus-keyword skill only.",
+  "queue": [
+    {"keyword": "packers and movers hisar", "page": "hisar"},
+    {"keyword": "packers and movers amritsar", "page": "amritsar"},
+    {"keyword": "packers and movers gurgaon", "page": "gurugram"},
+    {"keyword": "car transport hisar", "page": "hisar"},
+    {"keyword": "packers and movers ludhiana", "page": "ludhiana"},
+    {"keyword": "packers and movers chandigarh", "page": "chandigarh"},
+    {"keyword": "packers and movers jalandhar", "page": "jalandhar"},
+    {"keyword": "car transport amritsar", "page": "amritsar"},
+    {"keyword": "packers and movers hisar to delhi", "page": "hisar-to-delhi"},
+    {"keyword": "packers and movers mohali", "page": "mohali"},
+    {"keyword": "packers and movers panchkula", "page": "panchkula"},
+    {"keyword": "packers and movers rohtak", "page": "rohtak"}
+  ],
+  "current": null,
+  "history": []
+}

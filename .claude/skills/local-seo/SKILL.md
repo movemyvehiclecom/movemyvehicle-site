@@ -70,7 +70,7 @@ car and bike transport, offices in Amritsar (Punjab) and Hisar (Haryana, opposit
       question ("how much does it cost…", "can I send my car by train": add these to `topics` for blog posts).
       Skip other companies' names and unrelated meanings of "shifting".
    b. **Second pass on 3 city pages** (take the next 3 slugs of `queue` not in `second_pass`, then append
-      them): add one new `local` section or FAQ that targets a long-tail query nobody else answers well for
+      them; skip the slug in `data/seo/focus.json` → `current.page`, which the focus-keyword agent owns this week): add one new `local` section or FAQ that targets a long-tail query nobody else answers well for
       that city: a named locality or sector, a named nearby town, a "from <city> to <destination>" route
       with a realistic transit range, a student/transfer/NRI/office angle, or a Hinglish query
       ("<city> mein ghar shift karna", "<city> se bike bhejna"). Expand `areas` with real localities only.
