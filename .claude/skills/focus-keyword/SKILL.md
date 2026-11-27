@@ -49,7 +49,9 @@ per day, and the exact keyword at most **twice** in anything you add.
 ## The 7 days
 - **Day 1, audit (plus a title/desc fix if needed):** read the focus page's data (`title`, `desc`, `about`,
   `areas`, `local`, `faqs`, `near`) and how it renders. Write an audit to `data/seo/focus/<page>-<started>.md`:
-  Does the title contain the keyword (or its spelling variant, e.g. Gurgaon/Gurugram)? Is it ≤ 65 chars? Is the desc
+  If `data/seo/gsc/` has data, start with it: current position, impressions and CTR for the keyword and the page
+  (`QueryPages.csv`), whether Google has indexed the page (`index-status.json`), and which related queries already
+  bring impressions. Those are the cheapest wins. Then: does the title contain the keyword (or its spelling variant, e.g. Gurgaon/Gurugram)? Is it ≤ 65 chars? Is the desc
   120–160 chars with a reason to click? Does the first sentence of `about` answer the search? Which real
   localities, sectors, nearby towns, routes and questions (from `data/seo/suggest.json` for this page and from
   `keywords.json` → `existing[<page>]`) are not covered? Which pages link to it (`near` lists, blog links)? Then
@@ -87,8 +89,9 @@ per day, and the exact keyword at most **twice** in anything you add.
      description for Justdial, Sulekha, IndiaMART, Bing Places and Apple Business Connect, with that city's service
      areas. Use the name, phone and address exactly as on the website (from the rendered page), and never invent new ones.
   3b. When `gbp_verified` is true, also add a Business Profile post (100–150 words) and 2–3 Business Profile Q&A entries.
-  4. If the owner put Search Console exports in `data/seo/gsc/`, the keyword's position, clicks and impressions,
-     compared with any earlier report. Otherwise say exports are missing.
+  4. From `data/seo/gsc/` (pulled automatically every morning): the keyword's and the page's position, clicks
+     and impressions now vs. the sprint start (`gsc/history/<date>.csv`), related queries the page ranks for
+     (`QueryPages.csv`), and the page's index verdict (`index-status.json`). If the folder is empty, say so.
   Add one line to `.claude/seo-agent/OWNER-TODO.md` pointing at the report, and remove that keyword's line from the
   previous week if there is one. Then set `day` to 8 so tomorrow starts the next sprint.
 

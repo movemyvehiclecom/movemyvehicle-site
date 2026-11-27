@@ -42,7 +42,11 @@ car and bike transport, offices in Amritsar (Punjab) and Hisar (Haryana, opposit
 ## State
 - `data/seo/state.json`: `queue` (city slugs, priority order), `done`, `rounds`, `last_run`, `blog_topics_done`,
   `new_pages_done`, `route_pages_done`, `second_pass` (cities already given a growth-mode addition).
-- `data/seo/gsc/*.csv`: optional Search Console exports from the owner (step 1b-a). Read-only.
+- `data/seo/gsc/`: Search Console data, refreshed **automatically every morning** by GitHub Actions (`gsc.yml`)
+  once the owner's service account is connected. Read-only for you: `Queries.csv`, `Pages.csv`, `QueryPages.csv`
+  (which page ranks for which query), `history/<date>.csv` (daily query positions, for comparing progress) and
+  `index-status.json` (Google's index verdict per sitemap URL: `PASS` = indexed). If the folder is empty, the
+  connection is not set up yet: work from `suggest.json` as before.
 - `data/seo/log.md`: append one dated section per round.
 - `.claude/seo-agent/OWNER-TODO.md`: off-site tasks only the owner can do. Add to it if you find new ones; never duplicate.
 
@@ -55,14 +59,18 @@ car and bike transport, offices in Amritsar (Punjab) and Hisar (Haryana, opposit
    ("packers and movers sector 14 hisar", "car transport hisar to bangalore", "bike parcel from kharar")
    have less competition, so a page reaches page 1 for them first. That builds trust, which then lifts the
    broad keywords. Each round, in this order:
-   a. **Search Console data first.** If the owner has put exports in `data/seo/gsc/` (Search Console →
-      Performance → Export → CSV: `Queries.csv`, `Pages.csv`), read them. Pick up to 5 queries with
+   a0. **Pages Google has not indexed.** If `index-status.json` exists, take up to 2 sitemap URLs whose `verdict` is
+      not `PASS` (prefer "Discovered/Crawled - currently not indexed") and help Google value them: add the slug to
+      the `near` list of 1–2 real neighbouring cities, make sure the page has content that is clearly its own (not
+      near-duplicate of a sibling page), and link it from a relevant blog post if one fits. Log which URLs you helped.
+   a. **Search Console data first.** If `data/seo/gsc/Queries.csv` exists, read it (and `QueryPages.csv` to see
+      which page ranks for each query). Pick up to 5 queries with
       position **4–30** and at least 5 impressions that map to one of our pages ("striking distance").
       For each one, make the matching page answer that exact query naturally: put the phrase in an H3 or
       FAQ question, add a specific paragraph, and add a missing locality to `areas`. If a page has many
       impressions but CTR under 2%, rewrite its `title`/`desc` override to be more specific and clickable
       (locality + service + benefit, title ≤ 65, desc 120–160). Log each query, its page and its old position
-      in `log.md` so the next round can see what moved. Never touch a page whose query is already in position 1–3.
+      in `log.md`, and compare with the oldest file in `gsc/history/` to note what moved up or down. Never touch a page whose query is already in position 1–3.
    a2. **Real Google searches.** `data/seo/suggest.json` holds Google autocomplete suggestions per page slug,
       refreshed every 14 days. For the pages you touch this round, find suggestions the page does not answer yet:
       a locality or sector ("packers and movers kharghar sector 35"), a spelling variant ("ferozepur", "bhayander"),
@@ -123,7 +131,8 @@ Long-tail rules for every page you write or change:
    - Every FAQ must be a real question a customer asks, with a direct 1–3 sentence answer (these become
      FAQ rich results).
 
-4. **One blog post** (every round): pick the next keyword from `keywords.json` → `topics` not in
+4. **One blog post per day** (the main agent runs twice a day: write a post only if `partials/blog-data.php` has no
+   post dated today; otherwise skip this step and say so in the log). Pick the next keyword from `keywords.json` → `topics` not in
    `blog_topics_done`, and localise it to our regions where it fits (e.g. "bike transport charges from Hisar").
    When topics run out, use route keywords from the cities you just enriched (e.g. "car transport hisar to bangalore", "packers and movers ludhiana to delhi")
    or Hinglish local queries. Follow the exact array format of existing posts in `partials/blog-data.php`.
