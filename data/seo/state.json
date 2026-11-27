@@ -169,7 +169,7 @@
         "mira-bhayandar",
         "vasai-virar"
     ],
-    "rounds": 3,
+    "rounds": 4,
     "last_run": "2026-11-27",
     "blog_topics_done": [
         "packers and movers charges",
@@ -181,7 +181,8 @@
         "packers and movers for bike",
         "packers and movers for two wheeler",
         "packers and movers for scooty",
-        "packers and movers process step by step"
+        "packers and movers process step by step",
+        "car transport by train vs car carrier"
     ],
     "new_pages_done": [
         "faridabad",
@@ -206,11 +207,15 @@
         "hisar-to-bangalore",
         "panaji-to-bangalore",
         "hisar-to-chandigarh",
-        "chandigarh-to-delhi"
+        "chandigarh-to-delhi",
+        "ludhiana-to-delhi"
     ],
     "second_pass": [
         "hisar",
         "gurugram",
-        "rohtak"
+        "rohtak",
+        "karnal",
+        "panipat",
+        "ambala"
     ]
 }

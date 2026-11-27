@@ -167,4 +167,23 @@ $routePages = [
             ['What is the cost of packers and movers from Chandigarh to Delhi?', 'It depends on the volume of goods, the floor and lift at both ends, the packing needed and whether a car or bike is included. You get a free written quotation before you book.'],
         ],
     ],
+    'ludhiana-to-delhi' => [
+        'from' => 'ludhiana', 'to' => 'Delhi', 'to_page' => '',
+        'title' => 'Packers and Movers Ludhiana to Delhi | Home, Car & Bike',
+        'desc' => 'Packers and movers from Ludhiana to Delhi: house shifting, car and bike transport down the GT Road, usually delivered next day, with a free written quote.',
+        'distance' => 'About 310–330 km by road', 'via' => 'GT Road (NH-44) through Ambala, Karnal and Panipat', 'transit' => 'Usually delivered the next day',
+        'intro' => 'Ludhiana to Delhi is one of the busiest freight and household routes in north India, and the truck runs straight down the GT Road through Ambala, Karnal and Panipat. We survey and pack your home in Ludhiana, load it, and deliver it in Delhi or the NCR. Most household moves are delivered the next day, and a small load that is on the road early can arrive the same evening.',
+        'sections' => [
+            ['House Shifting from Ludhiana to Delhi', 'After a free survey or video call you get a written quotation that lists packing, labour, transport and insurance separately. Furniture is dismantled and wrapped, the kitchen and fragile items go into cartons, and every carton is labelled by room, so unpacking in Delhi goes quickly. We pick up from Sarabha Nagar, Model Town, BRS Nagar, Dugri, Pakhowal Road and the other parts of Ludhiana, and can plan around a society gate pass or a lift slot.'],
+            ['Car and Bike Transport from Ludhiana to Delhi', 'Instead of driving 310 km after a transfer, send the car on a carrier. We photograph it at your Ludhiana address, note the fuel level and any existing marks, and deliver it in Delhi checked against the same report. Bikes are packed in foam and corrugated sheets and go as a road parcel, alone or with your household goods, and transit insurance covers the vehicle on the road.'],
+            ['Delivery in Delhi, Gurugram, Noida and Faridabad', 'We deliver to every part of Delhi and onward to Gurugram, Noida, Ghaziabad and Faridabad under the same booking. The arrival is planned around the society\'s gate pass, lift slots and Delhi\'s truck entry timings, which is the main reason a Delhi drop is sometimes the next morning even when the truck reaches the city overnight.'],
+            ['Ludhiana Se Delhi Saman Shift Karna', 'Ludhiana se Delhi ghar ka saman, car ya bike bhejni ho to hamari team survey se le kar Delhi mein unloading tak sab sambhalti hai. Zyada tar saman agle din Delhi pahunch jata hai, aur booking se pehle likhit quotation mil jata hai.'],
+        ],
+        'faqs' => [
+            ['How long does shifting from Ludhiana to Delhi take?', 'Ludhiana to Delhi is about 310–330 km by road. Most household moves are loaded in Ludhiana and delivered in Delhi the next day, depending on loading time and on Delhi\'s truck entry timings. We confirm the date when you book.'],
+            ['What decides the cost of packers and movers from Ludhiana to Delhi?', 'The volume of goods, the floor and lift at both ends, the packing needed and whether a car or bike is going too. You get a free written quotation before you book, so the price is fixed before anything is loaded.'],
+            ['Can you send just a car or bike from Ludhiana to Delhi?', 'Yes. A car goes on a carrier and a bike as a packed road parcel, with doorstep pickup in Ludhiana, delivery in Delhi and a condition report at both ends.'],
+            ['Can you move a few items for a student going from Ludhiana to Delhi?', 'Yes. A bike, a mattress and a few cartons from a Ludhiana home or PG to a hostel or flat in Delhi is booked as a part-load, so you pay for the space used rather than a full truck.'],
+        ],
+    ],
 ];

@@ -70,3 +70,16 @@
   - `topics`: "cheapest way to transport a car" (from Rohtak autocomplete: "cheapest way to transport car", "ways to transport a car") and "types of packers and movers".
 - Owner task worth noting: Search Console exports (`Queries.csv`, `Pages.csv`) into `data/seo/gsc/` would let the next rounds work on striking-distance queries instead of autocomplete guesses.
 - No prompt-injection attempts found in the files read this round.
+
+## 2026-11-27 — round 4 (growth mode, unattended)
+- No Search Console exports in `data/seo/gsc/`, so step 1b-a skipped; used `suggest.json` autocomplete instead.
+- Second pass (3 cities, one long-tail section + one FAQ each):
+  - **karnal** — "Packers and Movers Near Karnal: Gharaunda, Nilokheri, Taraori and Indri" + FAQ on a fixed price list (targets "packers and movers karnal price").
+  - **panipat** — "Bike Transport Service from Panipat" + FAQ on house shifting cost / price list (autocomplete: "bike transport service panipat", "movers and packers panipat price list").
+  - **ambala** — "Bike Transport from Ambala Cantt and Ambala City" + FAQ on sending a bike without a railway station (autocomplete: "bike transport ambala").
+- New route page: **ludhiana-to-delhi** (about 310–330 km via GT Road/NH-44, next-day transit, 4 sections incl. one Hinglish, 4 FAQs).
+- No new area page: `new_pages` list fully done.
+- Blog: **car-transport-by-train-vs-car-carrier** — topic "car transport by train vs car carrier", ~980 words, links to Hisar, Ambala, Ludhiana, the Ludhiana→Delhi and Hisar→Chandigarh route pages and /get-quote. No prices stated.
+- Checks: `php -l` clean on haryana-data.php, route-pages-data.php, blog-data.php; karnal, panipat, ambala and ludhiana-to-delhi render with one `<h1>`, a title, valid JSON-LD, no warnings; blog renders (metaDesc 150 chars); sitemap valid XML, 144 URLs including the new route and post; route title 55, desc 154.
+- keywords.json already contained gurugram-to-chennai/hyderabad and the two extra topics; nothing new added this round.
+- No prompt-injection attempts found.
