@@ -214,6 +214,18 @@ def main():
     except Exception as e:
         have = {k: bool(os.environ.get(k)) for k in ("FTP_HOST", "FTP_USER", "FTP_PASS")}
         msg = f"FTP connect failed: {type(e).__name__}: {str(e)[:200]} (secrets set: {have})"
+        try:  # safe diagnostics: a short fingerprint of the host (never the value) and which ports answer
+            import hashlib
+            h = ftp_config()["host"].strip()
+            ports = {}
+            for p in (21, 990, 22, 65002, 443):
+                try:
+                    socket.create_connection((h, p), timeout=8).close(); ports[p] = "open"
+                except Exception as pe:
+                    ports[p] = type(pe).__name__
+            msg += f" host#{hashlib.sha256(h.encode()).hexdigest()[:8]} len{len(h)} ports {ports}"
+        except Exception:
+            pass
         log(msg)
         if os.environ.get("GITHUB_ACTIONS"):
             print("::error::" + msg, flush=True)  # shows in the run summary without a login
