@@ -208,7 +208,15 @@ def main():
     if leak:
         log("ABORT before upload: a password or secret key was found in", leak)
         return 5
-    f = connect()
+    try:
+        f = connect()
+    except Exception as e:
+        have = {k: bool(os.environ.get(k)) for k in ("FTP_HOST", "FTP_USER", "FTP_PASS")}
+        msg = f"FTP connect failed: {type(e).__name__}: {str(e)[:200]} (secrets set: {have})"
+        log(msg)
+        if os.environ.get("GITHUB_ACTIONS"):
+            print("::error::" + msg, flush=True)  # shows in the run summary without a login
+        return 6
     changed, backups = [], {}
     for p in ALLOW:
         local = open(os.path.join(ROOT, p), "rb").read()
