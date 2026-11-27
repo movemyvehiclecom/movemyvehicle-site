@@ -67,6 +67,8 @@ drc=$?
 echo "=== deploy exit $drc ===" >> "$LOG"
 if [ $drc -eq 0 ]; then
   echo "- $(date '+%Y-%m-%d %H:%M') deploy ok (log: logs/$(basename $LOG))" >> "$D/deploys.md"
+  # keep GitHub (used by the cloud agent) in step with what is live
+  git push -q origin main >> "$LOG" 2>&1 || echo "--- git push to GitHub failed" >> "$LOG"
 else
   echo "- $(date '+%Y-%m-%d %H:%M') DEPLOY FAILED code $drc, live site rolled back (log: logs/$(basename $LOG))" >> "$D/deploys.md"
   osascript -e 'display notification "Deploy failed, live site rolled back. See .claude/seo-agent/deploys.md" with title "MMV SEO agent"' 2>/dev/null
