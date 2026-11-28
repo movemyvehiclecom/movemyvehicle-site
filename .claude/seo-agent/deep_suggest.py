@@ -166,6 +166,52 @@ def rank(name, r, raw):
     print(f"{name}: {len(rows)} ranked, {len(todo)} not fully answered")
 
 
+ALIAS = {"gurugram": ["gurgaon", "gurugram"], "panaji": ["panjim", "panaji"], "margao": ["margao", "madgaon"],
+         "vasco-da-gama": ["vasco", "vasco da gama"], "firozpur": ["firozpur", "ferozepur"], "bhattu-kalan": ["bhattu", "bhattu kalan"],
+         "mira-bhayandar": ["mira road", "bhayandar"], "vasai-virar": ["vasai", "virar"], "new-chandigarh": ["new chandigarh", "mullanpur"]}
+# Cities that also get the a–z/0–9 expansion and route seeds
+MAJOR = {"hisar", "rohtak", "gurugram", "faridabad", "karnal", "panipat", "sonipat", "ambala", "sirsa", "bhiwani", "jind", "rewari",
+         "kurukshetra", "yamunanagar", "bahadurgarh", "panchkula", "zirakpur", "mohali", "panaji", "margao", "mapusa", "vasco-da-gama",
+         "amritsar", "ludhiana", "jalandhar", "patiala", "bathinda"}
+DEFAULT_INTO = ["delhi", "bangalore", "pune", "mumbai", "hyderabad", "gurgaon", "chandigarh", "noida", "jaipur", "kolkata",
+                "chennai", "ahmedabad", "goa", "lucknow"]
+
+
+def site_regions():
+    """Every region hub and its city pages, straight from the site data, so new pages are mined automatically."""
+    code = ('include "config.php"; include "partials/locations-data.php"; $o=[];'
+            ' foreach($locations as $r=>$x){ $c=[]; foreach(($x["cities"]??[]) as $s=>$v) $c[$s]=$v["name"]; $o[$r]=["name"=>$x["name"],"cities"=>$c]; }'
+            ' echo json_encode($o);')
+    out = subprocess.run(["php", "-r", code], cwd=ROOT, capture_output=True, text=True).stdout
+    regs = {}
+    for hub, x in json.loads(out).items():
+        places, pages, deep, frm = [x["name"].lower()], {}, [x["name"].lower()], [x["name"].lower()]
+        for slug, nm in x["cities"].items():
+            names = ALIAS.get(slug, [nm.lower().split(" & ")[0].split(" (")[0]])
+            for n in names:
+                places.append(n); pages[n] = slug
+            if slug in MAJOR:
+                deep.append(names[0]); frm.append(names[0])
+        regs[hub] = {"hub": hub, "broad": [x["name"].lower()], "places": places, "pages": pages,
+                     "deep_places": deep, "route_from": frm, "route_into": DEFAULT_INTO}
+    return regs
+
+
+def regions():
+    """Site regions merged with the hand-tuned ones in deep-keywords.json (config wins, site adds new pages)."""
+    cfg = json.load(open(CFG))["regions"]
+    auto = site_regions()
+    out = {}
+    for name in list(cfg) + [n for n in auto if n not in cfg]:
+        r = dict(auto.get(name, {}))
+        r.update(cfg.get(name, {}))
+        if name in auto and name in cfg:
+            r["places"] = list(dict.fromkeys(cfg[name].get("places", []) + auto[name]["places"]))
+            r["pages"] = {**auto[name]["pages"], **cfg[name].get("pages", {})}
+        out[name] = r
+    return out
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--budget", type=int, default=600, help="Google lookups per region")
@@ -174,7 +220,7 @@ def main():
     ap.add_argument("--import", dest="imp")
     a = ap.parse_args()
     os.makedirs(OUTDIR, exist_ok=True)
-    cfg = json.load(open(CFG))["regions"]
+    cfg = regions()
     today = time.strftime("%Y-%m-%d")
     for name, r in cfg.items():
         left = a.budget  # per region

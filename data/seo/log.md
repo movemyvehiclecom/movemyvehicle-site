@@ -122,3 +122,8 @@
 ## 2026-11-28 — manual: deep keywords for Punjab too
 - Added region `punjab` to `.claude/seo-agent/deep-keywords.json`: 59 places (all our Punjab cities plus Mohali, Zirakpur, Kharar, Dera Bassi, New Chandigarh, and towns such as Khanna, Barnala, Abohar, Nabha, Jagraon, Nakodar), 6,082 seed phrases, routes from Amritsar/Ludhiana/Jalandhar/Mohali/Patiala/Bathinda to 14 cities. Each region now gets its own 700-lookup daily budget; first Punjab batch runs at the next scheduled job (04:10 IST), the Mac's IP was still rate-limited by Google.
 - Skill step 1b-a3 now takes the top 3 uncovered entries of every region per round, and may add up to 2 ranked routes to `route_pages.list` and 1 real town to `new_pages` per round.
+
+## 2026-11-28 — manual: deep keywords for every region, automatically
+- deep_suggest.py now builds a region for every hub in `partials/locations-data.php` (haryana, punjab, chandigarh, goa, mumbai) from the city pages themselves, so any page or region added later is mined without anyone asking. `deep-keywords.json` only adds hand-tuned extras (Mumbai nodes, Punjab towns). About 22,400 seed phrases in all.
+- Daily budget 300 lookups per region (keeps GitHub Actions minutes low on the private repo): first full pass in about 15 days, then only 60-day refreshes.
+- Skill step 1b-a3: regions take turns, 2 regions per round (state.json `deep_next`), top 3 uncovered keywords from each.

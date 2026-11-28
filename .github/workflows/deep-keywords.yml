@@ -1,5 +1,5 @@
 # Deep long-tail keyword mining (owner's standing request): every small Google autocomplete search for the
-# regions in .claude/seo-agent/deep-keywords.json, a batch a day (Google rate-limits fast clients), ranked into
+# every region of the site (auto from partials/locations-data.php + .claude/seo-agent/deep-keywords.json), a batch a day per region (Google rate-limits fast clients), ranked into
 # data/seo/deep/. The local-seo agent answers the top uncovered ones every round (SKILL.md step 1b-a3).
 name: Deep keyword mining
 on:
@@ -9,7 +9,7 @@ on:
     inputs:
       budget:
         description: "Google lookups per region this run"
-        default: "700"
+        default: "300"
 concurrency:
   group: deep-keywords
 permissions:
@@ -22,7 +22,7 @@ jobs:
       - uses: actions/checkout@v4
       - run: php -v || (sudo apt-get update && sudo apt-get install -y php-cli)
       - run: cp config.sample.php config.php
-      - run: python3 -I .claude/seo-agent/deep_suggest.py --budget "${{ github.event.inputs.budget || '700' }}"
+      - run: python3 -I .claude/seo-agent/deep_suggest.py --budget "${{ github.event.inputs.budget || '300' }}"
       - name: Commit if changed
         run: |
           git config user.name "mmv-seo-bot"

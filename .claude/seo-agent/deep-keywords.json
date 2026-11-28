@@ -1,5 +1,5 @@
 {
-  "_note": "Regions for deep_suggest.py: every small (long-tail) Google autocomplete search for these places, fetched a batch a day by GitHub Actions (deep-keywords.yml), ranked into data/seo/deep/<region>-ranked.json and <region>-keywords.md. The local-seo agent works on the top uncovered ones every round. Add a region here to deep-mine it too; each region gets its own daily budget. 'pages' maps a place to the page slug that should answer it (first match wins; unmapped places go to 'hub').",
+  "_note": "Deep long-tail keyword mining (deep_suggest.py, run daily by .github/workflows/deep-keywords.yml). Every region hub of the site (haryana, punjab, chandigarh, goa, mumbai, and any added later) is mined AUTOMATICALLY from partials/locations-data.php: each city page's name and spellings, the bigger cities with a-z/0-9 expansions and routes. New pages are picked up on their own. Entries below only add hand-tuned extras for a region (localities, nodes, page mapping); they never need to exist for a region to be mined. 'pages' maps a place to the page that should answer it (first match wins; unmapped places go to 'hub').",
   "regions": {
     "mumbai": {
       "priority": true,
@@ -247,9 +247,6 @@
         "jalandhar",
         "patiala",
         "bathinda",
-        "mohali",
-        "zirakpur",
-        "kharar",
         "pathankot",
         "hoshiarpur",
         "phagwara",
@@ -313,7 +310,6 @@
         "amritsar",
         "ludhiana",
         "jalandhar",
-        "mohali",
         "patiala",
         "bathinda"
       ],

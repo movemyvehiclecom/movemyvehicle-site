@@ -78,10 +78,12 @@ car and bike transport, offices in Amritsar (Punjab) and Hisar (Haryana, opposit
       question ("how much does it cost…", "can I send my car by train": add these to `topics` for blog posts).
       Skip other companies' names and unrelated meanings of "shifting".
    a3. **Deep long-tail list (standing owner request, every round).** `data/seo/deep/<region>-ranked.json` holds
-      every moving-related Google autocomplete search for each region in `.claude/seo-agent/deep-keywords.json`
-      (Mumbai/Navi Mumbai/MMR and Punjab today; more may be added), refreshed daily by GitHub Actions, ranked best
-      first, each with the `page` slug that should answer it and `covered` (yes / partly / no). Each round take the
-      **top 3 entries of every region** with `covered` ≠ "yes", `type` ≠ "route", not in `state.json` → `deep_done`,
+      every moving-related Google autocomplete search for every region of the site (haryana, punjab, chandigarh,
+      goa, mumbai, and any region or page added later: they are mined automatically), refreshed daily by GitHub
+      Actions, ranked best first, each with the `page` slug that should answer it and `covered` (yes / partly / no).
+      Regions take turns: `state.json` → `deep_next` is the index into the sorted list of `*-ranked.json` files
+      that have entries (start at 0). Each round work on **2 regions** (that index and the next, wrapping around),
+      then advance `deep_next` by 2. From each, take the **top 3 entries** with `covered` ≠ "yes", `type` ≠ "route", not in `state.json` → `deep_done`,
       whose page exists and is not the focus page. Answer each on that page: a locality or sector goes into `areas`
       and a sentence in a fitting `local` section; a price/rates/charges or contact query becomes a real FAQ (never a
       price figure: explain what decides the cost and offer the free written quote; contact = `SITE_PHONE_DISPLAY`
