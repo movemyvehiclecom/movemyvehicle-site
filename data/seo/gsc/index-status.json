@@ -1,0 +1,878 @@
+{
+ "https://movemyvehicle.in/": {
+  "verdict": "PASS",
+  "coverage": "Submitted and indexed",
+  "lastCrawl": "2026-11-26T19:01:29Z",
+  "checked": "2026-11-28"
+ },
+ "https://movemyvehicle.in/blog": {
+  "verdict": "PASS",
+  "coverage": "Submitted and indexed",
+  "lastCrawl": "2026-11-16T23:07:36Z",
+  "checked": "2026-11-28"
+ },
+ "https://movemyvehicle.in/blog/bike-transport-guide": {
+  "verdict": "PASS",
+  "coverage": "Submitted and indexed",
+  "lastCrawl": "2026-11-17T16:21:32Z",
+  "checked": "2026-11-28"
+ },
+ "https://movemyvehicle.in/blog/car-bike-transport-ambala-haryana": {
+  "verdict": "PASS",
+  "coverage": "Submitted and indexed",
+  "lastCrawl": "2026-11-16T13:07:17Z",
+  "checked": "2026-11-28"
+ },
+ "https://movemyvehicle.in/blog/car-bike-transport-bhiwani-haryana": {
+  "verdict": "PASS",
+  "coverage": "Submitted and indexed",
+  "lastCrawl": "2026-11-16T15:35:14Z",
+  "checked": "2026-11-28"
+ },
+ "https://movemyvehicle.in/blog/car-bike-transport-chandigarh": {
+  "verdict": "PASS",
+  "coverage": "Submitted and indexed",
+  "lastCrawl": "2026-11-18T01:21:49Z",
+  "checked": "2026-11-28"
+ },
+ "https://movemyvehicle.in/blog/car-bike-transport-goa": {
+  "verdict": "PASS",
+  "coverage": "Submitted and indexed",
+  "lastCrawl": "2026-11-18T01:27:02Z",
+  "checked": "2026-11-28"
+ },
+ "https://movemyvehicle.in/blog/car-bike-transport-gurgaon": {
+  "verdict": "PASS",
+  "coverage": "Submitted and indexed",
+  "lastCrawl": "2026-11-17T21:23:29Z",
+  "checked": "2026-11-28"
+ },
+ "https://movemyvehicle.in/blog/car-bike-transport-hisar-haryana": {
+  "verdict": "PASS",
+  "coverage": "Submitted and indexed",
+  "lastCrawl": "2026-11-18T01:23:53Z",
+  "checked": "2026-11-28"
+ },
+ "https://movemyvehicle.in/blog/car-bike-transport-in-delhi": {
+  "verdict": "PASS",
+  "coverage": "Submitted and indexed",
+  "lastCrawl": "2026-11-18T01:21:19Z",
+  "checked": "2026-11-28"
+ },
+ "https://movemyvehicle.in/blog/car-bike-transport-karnal-haryana": {
+  "verdict": "PASS",
+  "coverage": "Submitted and indexed",
+  "lastCrawl": "2026-11-18T01:34:18Z",
+  "checked": "2026-11-28"
+ },
+ "https://movemyvehicle.in/blog/car-bike-transport-kurukshetra-haryana": {
+  "verdict": "PASS",
+  "coverage": "Submitted and indexed",
+  "lastCrawl": "2026-11-17T00:33:09Z",
+  "checked": "2026-11-28"
+ },
+ "https://movemyvehicle.in/blog/car-bike-transport-mumbai": {
+  "verdict": "PASS",
+  "coverage": "Submitted and indexed",
+  "lastCrawl": "2026-11-17T08:14:10Z",
+  "checked": "2026-11-28"
+ },
+ "https://movemyvehicle.in/blog/car-bike-transport-navi-mumbai": {
+  "verdict": "PASS",
+  "coverage": "Submitted and indexed",
+  "lastCrawl": "2026-11-17T09:25:10Z",
+  "checked": "2026-11-28"
+ },
+ "https://movemyvehicle.in/blog/car-bike-transport-panipat-haryana": {
+  "verdict": "PASS",
+  "coverage": "Submitted and indexed",
+  "lastCrawl": "2026-11-17T10:33:22Z",
+  "checked": "2026-11-28"
+ },
+ "https://movemyvehicle.in/blog/car-bike-transport-pune": {
+  "verdict": "PASS",
+  "coverage": "Submitted and indexed",
+  "lastCrawl": "2026-11-17T07:07:50Z",
+  "checked": "2026-11-28"
+ },
+ "https://movemyvehicle.in/blog/car-bike-transport-rohtak-haryana": {
+  "verdict": "PASS",
+  "coverage": "Submitted and indexed",
+  "lastCrawl": "2026-11-18T00:13:56Z",
+  "checked": "2026-11-28"
+ },
+ "https://movemyvehicle.in/blog/car-bike-transport-sirsa-haryana": {
+  "verdict": "PASS",
+  "coverage": "Submitted and indexed",
+  "lastCrawl": "2026-11-17T04:53:15Z",
+  "checked": "2026-11-28"
+ },
+ "https://movemyvehicle.in/blog/car-bike-transport-sonipat-haryana": {
+  "verdict": "PASS",
+  "coverage": "Submitted and indexed",
+  "lastCrawl": "2026-11-17T21:03:16Z",
+  "checked": "2026-11-28"
+ },
+ "https://movemyvehicle.in/blog/car-transport-by-train-vs-car-carrier": {
+  "verdict": "NEUTRAL",
+  "coverage": "Discovered - currently not indexed",
+  "lastCrawl": null,
+  "checked": "2026-11-28"
+ },
+ "https://movemyvehicle.in/blog/home-shifting-checklist": {
+  "verdict": "PASS",
+  "coverage": "Submitted and indexed",
+  "lastCrawl": "2026-11-17T07:53:19Z",
+  "checked": "2026-11-28"
+ },
+ "https://movemyvehicle.in/blog/how-to-choose-packers-and-movers": {
+  "verdict": "PASS",
+  "coverage": "Submitted and indexed",
+  "lastCrawl": "2026-11-18T01:25:56Z",
+  "checked": "2026-11-28"
+ },
+ "https://movemyvehicle.in/blog/office-shifting-guide": {
+  "verdict": "PASS",
+  "coverage": "Submitted and indexed",
+  "lastCrawl": "2026-11-16T21:38:53Z",
+  "checked": "2026-11-28"
+ },
+ "https://movemyvehicle.in/blog/open-vs-enclosed-car-carrier": {
+  "verdict": "PASS",
+  "coverage": "Submitted and indexed",
+  "lastCrawl": "2026-11-17T08:04:22Z",
+  "checked": "2026-11-28"
+ },
+ "https://movemyvehicle.in/blog/packers-and-movers-amritsar": {
+  "verdict": "PASS",
+  "coverage": "Submitted and indexed",
+  "lastCrawl": "2026-11-16T20:54:18Z",
+  "checked": "2026-11-28"
+ },
+ "https://movemyvehicle.in/blog/packers-and-movers-charges-explained": {
+  "verdict": "NEUTRAL",
+  "coverage": "Discovered - currently not indexed",
+  "lastCrawl": null,
+  "checked": "2026-11-28"
+ },
+ "https://movemyvehicle.in/blog/packers-and-movers-for-bike": {
+  "verdict": "NEUTRAL",
+  "coverage": "Discovered - currently not indexed",
+  "lastCrawl": null,
+  "checked": "2026-11-28"
+ },
+ "https://movemyvehicle.in/blog/packers-and-movers-for-car-shifting": {
+  "verdict": "NEUTRAL",
+  "coverage": "Discovered - currently not indexed",
+  "lastCrawl": null,
+  "checked": "2026-11-28"
+ },
+ "https://movemyvehicle.in/blog/packers-and-movers-process-step-by-step": {
+  "verdict": "PASS",
+  "coverage": "Submitted and indexed",
+  "lastCrawl": "2026-11-28T02:08:56Z",
+  "checked": "2026-11-28"
+ },
+ "https://movemyvehicle.in/blog/prepare-your-car-before-transport": {
+  "verdict": "PASS",
+  "coverage": "Submitted and indexed",
+  "lastCrawl": "2026-11-17T08:59:52Z",
+  "checked": "2026-11-28"
+ },
+ "https://movemyvehicle.in/cities": {
+  "verdict": "PASS",
+  "coverage": "Submitted and indexed",
+  "lastCrawl": "2026-11-16T18:05:36Z",
+  "checked": "2026-11-28"
+ },
+ "https://movemyvehicle.in/contact": {
+  "verdict": "PASS",
+  "coverage": "Submitted and indexed",
+  "lastCrawl": "2026-11-27T19:18:31Z",
+  "checked": "2026-11-28"
+ },
+ "https://movemyvehicle.in/gallery": {
+  "verdict": "PASS",
+  "coverage": "Submitted and indexed",
+  "lastCrawl": "2026-11-17T20:19:43Z",
+  "checked": "2026-11-28"
+ },
+ "https://movemyvehicle.in/get-quote": {
+  "verdict": "PASS",
+  "coverage": "Submitted and indexed",
+  "lastCrawl": "2026-11-16T12:48:16Z",
+  "checked": "2026-11-28"
+ },
+ "https://movemyvehicle.in/how-it-works": {
+  "verdict": "PASS",
+  "coverage": "Submitted and indexed",
+  "lastCrawl": "2026-11-17T08:40:49Z",
+  "checked": "2026-11-28"
+ },
+ "https://movemyvehicle.in/packers-and-movers-adampur": {
+  "verdict": "PASS",
+  "coverage": "Submitted and indexed",
+  "lastCrawl": "2026-11-16T13:36:03Z",
+  "checked": "2026-11-28"
+ },
+ "https://movemyvehicle.in/packers-and-movers-ambala": {
+  "verdict": "PASS",
+  "coverage": "Submitted and indexed",
+  "lastCrawl": "2026-11-17T10:41:26Z",
+  "checked": "2026-11-28"
+ },
+ "https://movemyvehicle.in/packers-and-movers-amritsar": {
+  "verdict": "PASS",
+  "coverage": "Submitted and indexed",
+  "lastCrawl": "2026-11-16T10:10:08Z",
+  "checked": "2026-11-28"
+ },
+ "https://movemyvehicle.in/packers-and-movers-amritsar-to-chandigarh": {
+  "verdict": "NEUTRAL",
+  "coverage": "Discovered - currently not indexed",
+  "lastCrawl": null,
+  "checked": "2026-11-28"
+ },
+ "https://movemyvehicle.in/packers-and-movers-amritsar-to-delhi": {
+  "verdict": "NEUTRAL",
+  "coverage": "Discovered - currently not indexed",
+  "lastCrawl": null,
+  "checked": "2026-11-28"
+ },
+ "https://movemyvehicle.in/packers-and-movers-andheri": {
+  "verdict": "PASS",
+  "coverage": "Submitted and indexed",
+  "lastCrawl": "2026-11-17T04:45:17Z",
+  "checked": "2026-11-28"
+ },
+ "https://movemyvehicle.in/packers-and-movers-bahadurgarh": {
+  "verdict": "PASS",
+  "coverage": "Submitted and indexed",
+  "lastCrawl": "2026-11-17T03:01:16Z",
+  "checked": "2026-11-28"
+ },
+ "https://movemyvehicle.in/packers-and-movers-bandra": {
+  "verdict": "PASS",
+  "coverage": "Submitted and indexed",
+  "lastCrawl": "2026-11-17T05:24:22Z",
+  "checked": "2026-11-28"
+ },
+ "https://movemyvehicle.in/packers-and-movers-barwala": {
+  "verdict": "PASS",
+  "coverage": "Submitted and indexed",
+  "lastCrawl": "2026-11-16T13:29:00Z",
+  "checked": "2026-11-28"
+ },
+ "https://movemyvehicle.in/packers-and-movers-batala": {
+  "verdict": "PASS",
+  "coverage": "Submitted and indexed",
+  "lastCrawl": "2026-11-17T08:19:04Z",
+  "checked": "2026-11-28"
+ },
+ "https://movemyvehicle.in/packers-and-movers-bathinda": {
+  "verdict": "PASS",
+  "coverage": "Submitted and indexed",
+  "lastCrawl": "2026-11-16T19:09:29Z",
+  "checked": "2026-11-28"
+ },
+ "https://movemyvehicle.in/packers-and-movers-bhattu-kalan": {
+  "verdict": "PASS",
+  "coverage": "Submitted and indexed",
+  "lastCrawl": "2026-11-16T14:19:26Z",
+  "checked": "2026-11-28"
+ },
+ "https://movemyvehicle.in/packers-and-movers-bhiwani": {
+  "verdict": "PASS",
+  "coverage": "Submitted and indexed",
+  "lastCrawl": "2026-11-16T12:31:35Z",
+  "checked": "2026-11-28"
+ },
+ "https://movemyvehicle.in/packers-and-movers-borivali": {
+  "verdict": "PASS",
+  "coverage": "Submitted and indexed",
+  "lastCrawl": "2026-11-17T06:48:54Z",
+  "checked": "2026-11-28"
+ },
+ "https://movemyvehicle.in/packers-and-movers-calangute": {
+  "verdict": "PASS",
+  "coverage": "Submitted and indexed",
+  "lastCrawl": "2026-11-17T09:56:22Z",
+  "checked": "2026-11-28"
+ },
+ "https://movemyvehicle.in/packers-and-movers-canacona": {
+  "verdict": "PASS",
+  "coverage": "Submitted and indexed",
+  "lastCrawl": "2026-11-17T10:05:22Z",
+  "checked": "2026-11-28"
+ },
+ "https://movemyvehicle.in/packers-and-movers-chandigarh": {
+  "verdict": "PASS",
+  "coverage": "Submitted and indexed",
+  "lastCrawl": "2026-11-16T12:16:36Z",
+  "checked": "2026-11-28"
+ },
+ "https://movemyvehicle.in/packers-and-movers-chandigarh-to-delhi": {
+  "verdict": "NEUTRAL",
+  "coverage": "Discovered - currently not indexed",
+  "lastCrawl": null,
+  "checked": "2026-11-28"
+ },
+ "https://movemyvehicle.in/packers-and-movers-charkhi-dadri": {
+  "verdict": "PASS",
+  "coverage": "Submitted and indexed",
+  "lastCrawl": "2026-11-17T10:09:26Z",
+  "checked": "2026-11-28"
+ },
+ "https://movemyvehicle.in/packers-and-movers-chembur": {
+  "verdict": "PASS",
+  "coverage": "Submitted and indexed",
+  "lastCrawl": "2026-11-17T04:50:15Z",
+  "checked": "2026-11-28"
+ },
+ "https://movemyvehicle.in/packers-and-movers-dabwali": {
+  "verdict": "PASS",
+  "coverage": "Submitted and indexed",
+  "lastCrawl": "2026-11-17T10:36:23Z",
+  "checked": "2026-11-28"
+ },
+ "https://movemyvehicle.in/packers-and-movers-dadar": {
+  "verdict": "NEUTRAL",
+  "coverage": "URL is unknown to Google",
+  "lastCrawl": null,
+  "checked": "2026-11-28"
+ },
+ "https://movemyvehicle.in/packers-and-movers-dera-bassi": {
+  "verdict": "PASS",
+  "coverage": "Submitted and indexed",
+  "lastCrawl": "2026-11-17T01:08:11Z",
+  "checked": "2026-11-28"
+ },
+ "https://movemyvehicle.in/packers-and-movers-ellenabad": {
+  "verdict": "PASS",
+  "coverage": "Submitted and indexed",
+  "lastCrawl": "2026-11-17T11:05:24Z",
+  "checked": "2026-11-28"
+ },
+ "https://movemyvehicle.in/packers-and-movers-faridabad": {
+  "verdict": "NEUTRAL",
+  "coverage": "Discovered - currently not indexed",
+  "lastCrawl": null,
+  "checked": "2026-11-28"
+ },
+ "https://movemyvehicle.in/packers-and-movers-faridabad-to-bangalore": {
+  "verdict": "NEUTRAL",
+  "coverage": "Discovered - currently not indexed",
+  "lastCrawl": null,
+  "checked": "2026-11-28"
+ },
+ "https://movemyvehicle.in/packers-and-movers-fatehabad": {
+  "verdict": "PASS",
+  "coverage": "Submitted and indexed",
+  "lastCrawl": "2026-11-16T12:53:02Z",
+  "checked": "2026-11-28"
+ },
+ "https://movemyvehicle.in/packers-and-movers-firozpur": {
+  "verdict": "PASS",
+  "coverage": "Submitted and indexed",
+  "lastCrawl": "2026-11-17T04:09:23Z",
+  "checked": "2026-11-28"
+ },
+ "https://movemyvehicle.in/packers-and-movers-goa": {
+  "verdict": "PASS",
+  "coverage": "Submitted and indexed",
+  "lastCrawl": "2026-11-16T11:10:08Z",
+  "checked": "2026-11-28"
+ },
+ "https://movemyvehicle.in/packers-and-movers-goregaon": {
+  "verdict": "PASS",
+  "coverage": "Submitted and indexed",
+  "lastCrawl": "2026-11-17T05:42:51Z",
+  "checked": "2026-11-28"
+ },
+ "https://movemyvehicle.in/packers-and-movers-gurdaspur": {
+  "verdict": "PASS",
+  "coverage": "Submitted and indexed",
+  "lastCrawl": "2026-11-17T16:28:53Z",
+  "checked": "2026-11-28"
+ },
+ "https://movemyvehicle.in/packers-and-movers-gurugram": {
+  "verdict": "PASS",
+  "coverage": "Submitted and indexed",
+  "lastCrawl": "2026-11-17T10:08:23Z",
+  "checked": "2026-11-28"
+ },
+ "https://movemyvehicle.in/packers-and-movers-gurugram-to-bangalore": {
+  "verdict": "NEUTRAL",
+  "coverage": "Discovered - currently not indexed",
+  "lastCrawl": null,
+  "checked": "2026-11-28"
+ },
+ "https://movemyvehicle.in/packers-and-movers-hansi": {
+  "verdict": "PASS",
+  "coverage": "Submitted and indexed",
+  "lastCrawl": "2026-11-16T12:31:28Z",
+  "checked": "2026-11-28"
+ },
+ "https://movemyvehicle.in/packers-and-movers-haryana": {
+  "verdict": "PASS",
+  "coverage": "Submitted and indexed",
+  "lastCrawl": "2026-11-16T10:48:55Z",
+  "checked": "2026-11-28"
+ },
+ "https://movemyvehicle.in/packers-and-movers-hisar": {
+  "verdict": "PASS",
+  "coverage": "Submitted and indexed",
+  "lastCrawl": "2026-11-16T10:18:16Z",
+  "checked": "2026-11-28"
+ },
+ "https://movemyvehicle.in/packers-and-movers-hisar-to-bangalore": {
+  "verdict": "NEUTRAL",
+  "coverage": "Discovered - currently not indexed",
+  "lastCrawl": null,
+  "checked": "2026-11-28"
+ },
+ "https://movemyvehicle.in/packers-and-movers-hisar-to-chandigarh": {
+  "verdict": "NEUTRAL",
+  "coverage": "Discovered - currently not indexed",
+  "lastCrawl": null,
+  "checked": "2026-11-28"
+ },
+ "https://movemyvehicle.in/packers-and-movers-hisar-to-delhi": {
+  "verdict": "NEUTRAL",
+  "coverage": "Discovered - currently not indexed",
+  "lastCrawl": null,
+  "checked": "2026-11-28"
+ },
+ "https://movemyvehicle.in/packers-and-movers-hisar-to-gurgaon": {
+  "verdict": "NEUTRAL",
+  "coverage": "Discovered - currently not indexed",
+  "lastCrawl": null,
+  "checked": "2026-11-28"
+ },
+ "https://movemyvehicle.in/packers-and-movers-hoshiarpur": {
+  "verdict": "PASS",
+  "coverage": "Submitted and indexed",
+  "lastCrawl": "2026-11-17T11:13:39Z",
+  "checked": "2026-11-28"
+ },
+ "https://movemyvehicle.in/packers-and-movers-jalandhar": {
+  "verdict": "PASS",
+  "coverage": "Submitted and indexed",
+  "lastCrawl": "2026-11-16T10:40:45Z",
+  "checked": "2026-11-28"
+ },
+ "https://movemyvehicle.in/packers-and-movers-jhajjar": {
+  "verdict": "PASS",
+  "coverage": "Submitted and indexed",
+  "lastCrawl": "2026-11-17T10:13:30Z",
+  "checked": "2026-11-28"
+ },
+ "https://movemyvehicle.in/packers-and-movers-jind": {
+  "verdict": "PASS",
+  "coverage": "Submitted and indexed",
+  "lastCrawl": "2026-11-16T17:54:02Z",
+  "checked": "2026-11-28"
+ },
+ "https://movemyvehicle.in/packers-and-movers-kaithal": {
+  "verdict": "PASS",
+  "coverage": "Submitted and indexed",
+  "lastCrawl": "2026-11-16T22:29:29Z",
+  "checked": "2026-11-28"
+ },
+ "https://movemyvehicle.in/packers-and-movers-kalyan": {
+  "verdict": "PASS",
+  "coverage": "Submitted and indexed",
+  "lastCrawl": "2026-11-17T00:24:09Z",
+  "checked": "2026-11-28"
+ },
+ "https://movemyvehicle.in/packers-and-movers-kandivali": {
+  "verdict": "NEUTRAL",
+  "coverage": "Discovered - currently not indexed",
+  "lastCrawl": null,
+  "checked": "2026-11-28"
+ },
+ "https://movemyvehicle.in/packers-and-movers-kapurthala": {
+  "verdict": "PASS",
+  "coverage": "Submitted and indexed",
+  "lastCrawl": "2026-11-17T00:11:24Z",
+  "checked": "2026-11-28"
+ },
+ "https://movemyvehicle.in/packers-and-movers-karnal": {
+  "verdict": "PASS",
+  "coverage": "Submitted and indexed",
+  "lastCrawl": "2026-11-17T09:52:21Z",
+  "checked": "2026-11-28"
+ },
+ "https://movemyvehicle.in/packers-and-movers-kharar": {
+  "verdict": "PASS",
+  "coverage": "Submitted and indexed",
+  "lastCrawl": "2026-11-16T20:10:57Z",
+  "checked": "2026-11-28"
+ },
+ "https://movemyvehicle.in/packers-and-movers-kharghar": {
+  "verdict": "NEUTRAL",
+  "coverage": "URL is unknown to Google",
+  "lastCrawl": null,
+  "checked": "2026-11-28"
+ },
+ "https://movemyvehicle.in/packers-and-movers-kurukshetra": {
+  "verdict": "PASS",
+  "coverage": "Submitted and indexed",
+  "lastCrawl": "2026-11-17T08:50:17Z",
+  "checked": "2026-11-28"
+ },
+ "https://movemyvehicle.in/packers-and-movers-loharu": {
+  "verdict": "PASS",
+  "coverage": "Submitted and indexed",
+  "lastCrawl": "2026-11-17T04:40:17Z",
+  "checked": "2026-11-28"
+ },
+ "https://movemyvehicle.in/packers-and-movers-ludhiana": {
+  "verdict": "PASS",
+  "coverage": "Submitted and indexed",
+  "lastCrawl": "2026-11-16T11:40:11Z",
+  "checked": "2026-11-28"
+ },
+ "https://movemyvehicle.in/packers-and-movers-ludhiana-to-delhi": {
+  "verdict": "NEUTRAL",
+  "coverage": "URL is unknown to Google",
+  "lastCrawl": null,
+  "checked": "2026-11-28"
+ },
+ "https://movemyvehicle.in/packers-and-movers-mahendragarh": {
+  "verdict": "NEUTRAL",
+  "coverage": "Discovered - currently not indexed",
+  "lastCrawl": null,
+  "checked": "2026-11-28"
+ },
+ "https://movemyvehicle.in/packers-and-movers-malad": {
+  "verdict": "NEUTRAL",
+  "coverage": "Discovered - currently not indexed",
+  "lastCrawl": null,
+  "checked": "2026-11-28"
+ },
+ "https://movemyvehicle.in/packers-and-movers-manesar": {
+  "verdict": "NEUTRAL",
+  "coverage": "URL is unknown to Google",
+  "lastCrawl": null,
+  "checked": "2026-11-28"
+ },
+ "https://movemyvehicle.in/packers-and-movers-mapusa": {
+  "verdict": "PASS",
+  "coverage": "Submitted and indexed",
+  "lastCrawl": "2026-11-17T10:01:23Z",
+  "checked": "2026-11-28"
+ },
+ "https://movemyvehicle.in/packers-and-movers-margao": {
+  "verdict": "PASS",
+  "coverage": "Submitted and indexed",
+  "lastCrawl": "2026-11-27T19:13:07Z",
+  "checked": "2026-11-28"
+ },
+ "https://movemyvehicle.in/packers-and-movers-meham": {
+  "verdict": "PASS",
+  "coverage": "Submitted and indexed",
+  "lastCrawl": "2026-11-16T19:49:25Z",
+  "checked": "2026-11-28"
+ },
+ "https://movemyvehicle.in/packers-and-movers-mira-bhayandar": {
+  "verdict": "PASS",
+  "coverage": "Submitted and indexed",
+  "lastCrawl": "2026-11-17T00:38:10Z",
+  "checked": "2026-11-28"
+ },
+ "https://movemyvehicle.in/packers-and-movers-moga": {
+  "verdict": "PASS",
+  "coverage": "Submitted and indexed",
+  "lastCrawl": "2026-11-17T01:14:11Z",
+  "checked": "2026-11-28"
+ },
+ "https://movemyvehicle.in/packers-and-movers-mohali": {
+  "verdict": "PASS",
+  "coverage": "Submitted and indexed",
+  "lastCrawl": "2026-11-16T10:51:56Z",
+  "checked": "2026-11-28"
+ },
+ "https://movemyvehicle.in/packers-and-movers-mulund": {
+  "verdict": "NEUTRAL",
+  "coverage": "Discovered - currently not indexed",
+  "lastCrawl": null,
+  "checked": "2026-11-28"
+ },
+ "https://movemyvehicle.in/packers-and-movers-mumbai": {
+  "verdict": "PASS",
+  "coverage": "Submitted and indexed",
+  "lastCrawl": "2026-11-16T10:33:15Z",
+  "checked": "2026-11-28"
+ },
+ "https://movemyvehicle.in/packers-and-movers-narnaul": {
+  "verdict": "PASS",
+  "coverage": "Submitted and indexed",
+  "lastCrawl": "2026-11-17T11:07:24Z",
+  "checked": "2026-11-28"
+ },
+ "https://movemyvehicle.in/packers-and-movers-narnaund": {
+  "verdict": "PASS",
+  "coverage": "Submitted and indexed",
+  "lastCrawl": "2026-11-16T13:14:25Z",
+  "checked": "2026-11-28"
+ },
+ "https://movemyvehicle.in/packers-and-movers-narwana": {
+  "verdict": "PASS",
+  "coverage": "Submitted and indexed",
+  "lastCrawl": "2026-11-16T22:40:27Z",
+  "checked": "2026-11-28"
+ },
+ "https://movemyvehicle.in/packers-and-movers-navi-mumbai": {
+  "verdict": "PASS",
+  "coverage": "Submitted and indexed",
+  "lastCrawl": "2026-11-16T14:11:38Z",
+  "checked": "2026-11-28"
+ },
+ "https://movemyvehicle.in/packers-and-movers-new-chandigarh": {
+  "verdict": "PASS",
+  "coverage": "Submitted and indexed",
+  "lastCrawl": "2026-11-28T04:18:09Z",
+  "checked": "2026-11-28"
+ },
+ "https://movemyvehicle.in/packers-and-movers-old-goa": {
+  "verdict": "PASS",
+  "coverage": "Submitted and indexed",
+  "lastCrawl": "2026-11-26T06:53:12Z",
+  "checked": "2026-11-28"
+ },
+ "https://movemyvehicle.in/packers-and-movers-palwal": {
+  "verdict": "NEUTRAL",
+  "coverage": "URL is unknown to Google",
+  "lastCrawl": null,
+  "checked": "2026-11-28"
+ },
+ "https://movemyvehicle.in/packers-and-movers-panaji": {
+  "verdict": "PASS",
+  "coverage": "Submitted and indexed",
+  "lastCrawl": "2026-11-17T10:03:22Z",
+  "checked": "2026-11-28"
+ },
+ "https://movemyvehicle.in/packers-and-movers-panaji-to-bangalore": {
+  "verdict": "NEUTRAL",
+  "coverage": "Discovered - currently not indexed",
+  "lastCrawl": null,
+  "checked": "2026-11-28"
+ },
+ "https://movemyvehicle.in/packers-and-movers-panchkula": {
+  "verdict": "PASS",
+  "coverage": "Submitted and indexed",
+  "lastCrawl": "2026-11-16T22:08:08Z",
+  "checked": "2026-11-28"
+ },
+ "https://movemyvehicle.in/packers-and-movers-panipat": {
+  "verdict": "PASS",
+  "coverage": "Submitted and indexed",
+  "lastCrawl": "2026-11-26T14:41:23Z",
+  "checked": "2026-11-28"
+ },
+ "https://movemyvehicle.in/packers-and-movers-panvel": {
+  "verdict": "PASS",
+  "coverage": "Submitted and indexed",
+  "lastCrawl": "2026-11-17T10:13:30Z",
+  "checked": "2026-11-28"
+ },
+ "https://movemyvehicle.in/packers-and-movers-pathankot": {
+  "verdict": "PASS",
+  "coverage": "Submitted and indexed",
+  "lastCrawl": "2026-11-17T06:23:28Z",
+  "checked": "2026-11-28"
+ },
+ "https://movemyvehicle.in/packers-and-movers-patiala": {
+  "verdict": "PASS",
+  "coverage": "Submitted and indexed",
+  "lastCrawl": "2026-11-16T20:46:18Z",
+  "checked": "2026-11-28"
+ },
+ "https://movemyvehicle.in/packers-and-movers-phagwara": {
+  "verdict": "PASS",
+  "coverage": "Submitted and indexed",
+  "lastCrawl": "2026-11-18T20:32:46Z",
+  "checked": "2026-11-28"
+ },
+ "https://movemyvehicle.in/packers-and-movers-pinjore": {
+  "verdict": "NEUTRAL",
+  "coverage": "Discovered - currently not indexed",
+  "lastCrawl": null,
+  "checked": "2026-11-28"
+ },
+ "https://movemyvehicle.in/packers-and-movers-ponda": {
+  "verdict": "PASS",
+  "coverage": "Submitted and indexed",
+  "lastCrawl": "2026-11-17T09:59:18Z",
+  "checked": "2026-11-28"
+ },
+ "https://movemyvehicle.in/packers-and-movers-porvorim": {
+  "verdict": "PASS",
+  "coverage": "Submitted and indexed",
+  "lastCrawl": "2026-11-17T09:54:21Z",
+  "checked": "2026-11-28"
+ },
+ "https://movemyvehicle.in/packers-and-movers-powai": {
+  "verdict": "PASS",
+  "coverage": "Submitted and indexed",
+  "lastCrawl": "2026-11-16T21:49:22Z",
+  "checked": "2026-11-28"
+ },
+ "https://movemyvehicle.in/packers-and-movers-punjab": {
+  "verdict": "PASS",
+  "coverage": "Submitted and indexed",
+  "lastCrawl": "2026-11-16T10:20:18Z",
+  "checked": "2026-11-28"
+ },
+ "https://movemyvehicle.in/packers-and-movers-rajpura": {
+  "verdict": "PASS",
+  "coverage": "Submitted and indexed",
+  "lastCrawl": "2026-11-17T13:14:13Z",
+  "checked": "2026-11-28"
+ },
+ "https://movemyvehicle.in/packers-and-movers-rania": {
+  "verdict": "PASS",
+  "coverage": "Submitted and indexed",
+  "lastCrawl": "2026-11-17T11:11:33Z",
+  "checked": "2026-11-28"
+ },
+ "https://movemyvehicle.in/packers-and-movers-ratia": {
+  "verdict": "PASS",
+  "coverage": "Submitted and indexed",
+  "lastCrawl": "2026-11-16T17:19:25Z",
+  "checked": "2026-11-28"
+ },
+ "https://movemyvehicle.in/packers-and-movers-rewari": {
+  "verdict": "PASS",
+  "coverage": "Submitted and indexed",
+  "lastCrawl": "2026-11-17T02:25:01Z",
+  "checked": "2026-11-28"
+ },
+ "https://movemyvehicle.in/packers-and-movers-rohtak": {
+  "verdict": "PASS",
+  "coverage": "Submitted and indexed",
+  "lastCrawl": "2026-11-17T00:08:21Z",
+  "checked": "2026-11-28"
+ },
+ "https://movemyvehicle.in/packers-and-movers-safidon": {
+  "verdict": "PASS",
+  "coverage": "Submitted and indexed",
+  "lastCrawl": "2026-11-16T22:20:13Z",
+  "checked": "2026-11-28"
+ },
+ "https://movemyvehicle.in/packers-and-movers-sangrur": {
+  "verdict": "PASS",
+  "coverage": "Submitted and indexed",
+  "lastCrawl": "2026-11-16T17:48:16Z",
+  "checked": "2026-11-28"
+ },
+ "https://movemyvehicle.in/packers-and-movers-sirsa": {
+  "verdict": "PASS",
+  "coverage": "Submitted and indexed",
+  "lastCrawl": "2026-11-16T20:48:53Z",
+  "checked": "2026-11-28"
+ },
+ "https://movemyvehicle.in/packers-and-movers-siwani": {
+  "verdict": "PASS",
+  "coverage": "Submitted and indexed",
+  "lastCrawl": "2026-11-16T16:17:57Z",
+  "checked": "2026-11-28"
+ },
+ "https://movemyvehicle.in/packers-and-movers-sohna": {
+  "verdict": "NEUTRAL",
+  "coverage": "Discovered - currently not indexed",
+  "lastCrawl": null,
+  "checked": "2026-11-28"
+ },
+ "https://movemyvehicle.in/packers-and-movers-sonipat": {
+  "verdict": "PASS",
+  "coverage": "Submitted and indexed",
+  "lastCrawl": "2026-11-17T10:49:14Z",
+  "checked": "2026-11-28"
+ },
+ "https://movemyvehicle.in/packers-and-movers-tarn-taran": {
+  "verdict": "PASS",
+  "coverage": "Submitted and indexed",
+  "lastCrawl": "2026-11-17T16:36:10Z",
+  "checked": "2026-11-28"
+ },
+ "https://movemyvehicle.in/packers-and-movers-thane": {
+  "verdict": "PASS",
+  "coverage": "Submitted and indexed",
+  "lastCrawl": "2026-11-16T11:35:29Z",
+  "checked": "2026-11-28"
+ },
+ "https://movemyvehicle.in/packers-and-movers-tohana": {
+  "verdict": "PASS",
+  "coverage": "Submitted and indexed",
+  "lastCrawl": "2026-11-17T01:23:14Z",
+  "checked": "2026-11-28"
+ },
+ "https://movemyvehicle.in/packers-and-movers-uklana": {
+  "verdict": "PASS",
+  "coverage": "Submitted and indexed",
+  "lastCrawl": "2026-11-16T21:17:47Z",
+  "checked": "2026-11-28"
+ },
+ "https://movemyvehicle.in/packers-and-movers-vasai-virar": {
+  "verdict": "PASS",
+  "coverage": "Submitted and indexed",
+  "lastCrawl": "2026-11-17T15:03:17Z",
+  "checked": "2026-11-28"
+ },
+ "https://movemyvehicle.in/packers-and-movers-vasco-da-gama": {
+  "verdict": "PASS",
+  "coverage": "Submitted and indexed",
+  "lastCrawl": "2026-11-17T10:00:22Z",
+  "checked": "2026-11-28"
+ },
+ "https://movemyvehicle.in/packers-and-movers-yamunanagar": {
+  "verdict": "PASS",
+  "coverage": "Submitted and indexed",
+  "lastCrawl": "2026-11-17T05:00:31Z",
+  "checked": "2026-11-28"
+ },
+ "https://movemyvehicle.in/packers-and-movers-zirakpur": {
+  "verdict": "PASS",
+  "coverage": "Submitted and indexed",
+  "lastCrawl": "2026-11-16T23:51:36Z",
+  "checked": "2026-11-28"
+ },
+ "https://movemyvehicle.in/payments": {
+  "verdict": "NEUTRAL",
+  "coverage": "Discovered - currently not indexed",
+  "lastCrawl": null,
+  "checked": "2026-11-28"
+ },
+ "https://movemyvehicle.in/privacy-policy": {
+  "verdict": "PASS",
+  "coverage": "Submitted and indexed",
+  "lastCrawl": "2026-11-17T06:02:34Z",
+  "checked": "2026-11-28"
+ },
+ "https://movemyvehicle.in/reviews": {
+  "verdict": "PASS",
+  "coverage": "Submitted and indexed",
+  "lastCrawl": "2026-11-16T22:23:18Z",
+  "checked": "2026-11-28"
+ },
+ "https://movemyvehicle.in/services": {
+  "verdict": "PASS",
+  "coverage": "Submitted and indexed",
+  "lastCrawl": "2026-11-17T01:14:12Z",
+  "checked": "2026-11-28"
+ },
+ "https://movemyvehicle.in/terms": {
+  "verdict": "PASS",
+  "coverage": "Submitted and indexed",
+  "lastCrawl": "2026-11-16T23:45:44Z",
+  "checked": "2026-11-28"
+ },
+ "https://movemyvehicle.in/track": {
+  "verdict": "PASS",
+  "coverage": "Submitted and indexed",
+  "lastCrawl": "2026-11-16T19:37:53Z",
+  "checked": "2026-11-28"
+ }
+}
