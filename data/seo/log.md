@@ -118,3 +118,7 @@
 - New route page: **navi-mumbai-to-bangalore** (950–1,000 km, Expressway + NH-48, 2–3 days, 4 sections incl. one Hinglish, 4 FAQs).
 - Queued in keywords.json: new area pages ulwe, vashi, cbd-belapur, nerul, airoli, ghatkopar, dombivli (one per round); Mumbai/Navi Mumbai/Thane routes moved to the front of route_pages (mumbai-to-delhi next) plus mumbai-to-pune, mumbai-to-goa, mumbai-to-kolkata; 4 Mumbai blog topics ahead of the generic ones.
 - Checks: php -l clean; 11 changed pages render with one h1, valid JSON-LD, no warnings; sitemap 147 URLs incl. the new route.
+
+## 2026-11-28 — manual: deep keywords for Punjab too
+- Added region `punjab` to `.claude/seo-agent/deep-keywords.json`: 59 places (all our Punjab cities plus Mohali, Zirakpur, Kharar, Dera Bassi, New Chandigarh, and towns such as Khanna, Barnala, Abohar, Nabha, Jagraon, Nakodar), 6,082 seed phrases, routes from Amritsar/Ludhiana/Jalandhar/Mohali/Patiala/Bathinda to 14 cities. Each region now gets its own 700-lookup daily budget; first Punjab batch runs at the next scheduled job (04:10 IST), the Mac's IP was still rate-limited by Google.
+- Skill step 1b-a3 now takes the top 3 uncovered entries of every region per round, and may add up to 2 ranked routes to `route_pages.list` and 1 real town to `new_pages` per round.

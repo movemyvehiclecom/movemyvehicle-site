@@ -111,7 +111,7 @@ STOP = set("packers and movers movers packers in from the for near me service se
 
 def rank(name, r, raw):
     places = sorted(r["places"], key=len, reverse=True)
-    place_re = re.compile(r"\b(" + "|".join(re.escape(p) for p in places + ["bombay"]) + r")\b")
+    place_re = re.compile(r"\b(" + "|".join(re.escape(p) for p in places + r.get("broad", [])) + r")\b")
     score, seen = collections.Counter(), collections.Counter()
     for seed, v in raw.items():
         for i, k in enumerate(v["s"]):
@@ -135,8 +135,8 @@ def rank(name, r, raw):
         if ctype == "route":
             pl = found[0]
         else:  # a locality beats the city it sits in ("ulwe navi mumbai" -> ulwe)
-            broad = ["mumbai", "bombay", "navi mumbai"]
-            pl = next((p for p in found if p not in broad), None) or ("navi mumbai" if "navi mumbai" in found else found[0])
+            broad = r.get("broad", [r["hub"]])
+            pl = next((p for p in found if p not in broad), None) or max(found, key=len)
         page = next((pg for key, pg in pages.items() if key in pl), r["hub"])
         if page not in texts:
             texts[page] = page_text(page) or data_txt
@@ -168,7 +168,7 @@ def rank(name, r, raw):
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("--budget", type=int, default=600)
+    ap.add_argument("--budget", type=int, default=600, help="Google lookups per region")
     ap.add_argument("--region")
     ap.add_argument("--rank-only", action="store_true")
     ap.add_argument("--import", dest="imp")
@@ -176,8 +176,8 @@ def main():
     os.makedirs(OUTDIR, exist_ok=True)
     cfg = json.load(open(CFG))["regions"]
     today = time.strftime("%Y-%m-%d")
-    left = a.budget
     for name, r in cfg.items():
+        left = a.budget  # per region
         if a.region and name != a.region:
             continue
         path = os.path.join(OUTDIR, f"{name}-raw.json")

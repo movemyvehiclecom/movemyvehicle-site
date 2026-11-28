@@ -78,18 +78,22 @@ car and bike transport, offices in Amritsar (Punjab) and Hisar (Haryana, opposit
       question ("how much does it cost…", "can I send my car by train": add these to `topics` for blog posts).
       Skip other companies' names and unrelated meanings of "shifting".
    a3. **Deep long-tail list (standing owner request, every round).** `data/seo/deep/<region>-ranked.json` holds
-      every moving-related Google autocomplete search for the regions in `.claude/seo-agent/deep-keywords.json`
-      (Mumbai + Navi Mumbai + Thane/MMR today), refreshed daily by GitHub Actions, ranked best first, each with
-      the `page` slug that should answer it and `covered` (yes / partly / no). Each round take the **top 5** entries
-      with `covered` ≠ "yes", `type` ≠ "route" (routes go through step 2c), not in `state.json` → `deep_done`, whose page
-      exists and is not the focus page. Answer each on that page: a locality or sector goes into `areas` and a
-      sentence in a fitting `local` section; a price/rates/charges or contact query becomes a real FAQ (never a
+      every moving-related Google autocomplete search for each region in `.claude/seo-agent/deep-keywords.json`
+      (Mumbai/Navi Mumbai/MMR and Punjab today; more may be added), refreshed daily by GitHub Actions, ranked best
+      first, each with the `page` slug that should answer it and `covered` (yes / partly / no). Each round take the
+      **top 3 entries of every region** with `covered` ≠ "yes", `type` ≠ "route", not in `state.json` → `deep_done`,
+      whose page exists and is not the focus page. Answer each on that page: a locality or sector goes into `areas`
+      and a sentence in a fitting `local` section; a price/rates/charges or contact query becomes a real FAQ (never a
       price figure: explain what decides the cost and offer the free written quote; contact = `SITE_PHONE_DISPLAY`
       in the data file, as existing FAQs do); a service query ("house shifting services <area>", "bike transport
       <area>") gets one specific sentence or FAQ. If a page already has an FAQ on that intent, extend it instead
       of adding a near-duplicate. Then append each keyword to `deep_done` and log it. Skip "contact number"
-      queries for other companies, and anything that is not about moving. When a locality with many entries has
-      no page of its own and is listed in `keywords.json` → `new_pages`, step 2b will create it.
+      queries for other companies, and anything that is not about moving.
+      Also, from the same lists: a `route` entry with a score in the region's top 100, starting from a place that
+      has our page, whose `<from>-to-<to>` slug is not in `route_pages.list` → add it there (at most 2 per round).
+      A town or locality with 5+ entries in the top 300 that has no page of its own and is a real separate town
+      (not a sector of a city we have) → add it to `keywords.json` → `new_pages` under its region (at most 1 per
+      round); step 2b creates it later.
    b. **Second pass on 3 city pages** (take the next 3 slugs of `queue` not in `second_pass`, then append
       them; skip the slug in `data/seo/focus.json` → `current.page`, which the focus-keyword agent owns this week): add one new `local` section or FAQ that targets a long-tail query nobody else answers well for
       that city: a named locality or sector, a named nearby town, a "from <city> to <destination>" route
