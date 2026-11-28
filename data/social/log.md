@@ -1,2 +1,0 @@
-# Instagram publish log
-
