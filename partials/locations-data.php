@@ -734,6 +734,8 @@ $locations['mumbai'] = [
             'faqs' => [
                 ['Do you move offices in Mindspace Malad?', 'Yes. We plan office moves for nights or weekends and label everything by seat.'],
                 ['How long does a move from Malad to Kandivali take?', 'Malad to Kandivali or Goregaon is a short run and is usually done the same day.'],
+                ['What is the cheapest way to shift from Malad to Kharghar?', 'If you are moving a full flat, a single dedicated truck booked for the day is usually the best value, because Malad to Kharghar is a one-day move. For a few items, a part-load costs less. Either way, a written quotation with every item listed avoids surprise charges on the day.'],
+                ['Do you cover Malad West and Malad East?', 'Yes. We shift flats on both sides, from Evershine Nagar, Orlem and Marve Road in Malad West to the societies along the Western Express Highway in Malad East.'],
             ],
         ],
         'borivali' => [
@@ -748,6 +750,8 @@ $locations['mumbai'] = [
             'faqs' => [
                 ['Do you move goods from Borivali to Ahmedabad or Surat?', 'Yes. Gujarat routes load easily from Borivali and are usually delivered within one to two days.'],
                 ['Do you cover Dahisar and IC Colony?', 'Yes. We pick up from every part of Borivali and Dahisar.'],
+                ['Is there a packers and movers price list for Borivali West?', 'No honest mover can give a fixed price list, because the cost depends on the volume, the floor and lift, the packing and the distance. We give a free written quotation for your Borivali West or East flat after a quick survey, so you know the full price before booking.'],
+                ['Do you shift flats in Gorai and Dahisar East and West?', 'Yes. Gorai, IC Colony, Shimpoli and Eksar in Borivali West, and both Dahisar East and Dahisar West, are all areas we pick up from.'],
             ],
         ],
         'kandivali' => [
@@ -812,6 +816,7 @@ $locations['mumbai'] = [
             'faqs' => [
                 ['How long does a move from Chembur to Navi Mumbai take?', 'Chembur to Vashi, Nerul or Kharghar is a short run and is usually done the same day.'],
                 ['Do you cover Ghatkopar, Kurla and Sion?', 'Yes. We pick up from all of these areas.'],
+                ['Do you shift flats in Kurla West, Kurla East and Tilak Nagar?', 'Yes. We cover Kurla West and East, Tilak Nagar, Chembur and Ghatkopar East and West. Many buildings here are older and without a lift, so we plan the crew size for the stairs.'],
             ],
         ],
         'mulund' => [
@@ -847,6 +852,8 @@ $locations['mumbai'] = [
                 ['Do you shift flats on Ghodbunder Road, Anand Nagar and Vartak Nagar?', 'Yes. We cover every part of Thane West, including Ghodbunder Road, Anand Nagar, Vartak Nagar, Majiwada, Manpada and Hiranandani Estate, and plan around each society\'s lift and timing rules.'],
                 ['Do you cover Thane East and Kalwa?', 'Yes. We pick up from Thane East, Kopri and Kalwa as well as Thane West, using a smaller vehicle where the road to the building is narrow.'],
                 ['How long does a move from Thane to Pune take?', 'Thane to Pune is usually loaded and delivered within about a day by road, depending on when loading finishes and the timing rules at the new building.'],
+                ['What are movers and packers rates in Thane West?', 'Rates in Thane depend on the size of the flat, the floor and lift at both ends, the packing and the distance, so there is no single price list. We survey the flat in person or by video call and give a written quotation with packing, labour, transport and insurance listed separately.'],
+                ['Do you shift from Thane to Bangalore or Hyderabad?', 'Yes. Thane to Bangalore or Hyderabad moves are usually delivered in 2–3 days by road, with the car or bike on a carrier if you are sending one too.'],
             ],
         ],
         'navi-mumbai' => [
@@ -860,18 +867,23 @@ $locations['mumbai'] = [
                 ['Kharghar, Ulwe and the Panvel Side', 'Kharghar has become one of the most popular nodes for families, and Ulwe is growing quickly around the new airport and the Atal Setu link to South Mumbai. Many people moving here are coming from Mumbai or Thane into a newly finished tower, where possession dates and society move-in rules matter. If your flat is not ready when the old one has to be vacated, we can hold your goods in storage and deliver them when you get the keys.'],
                 ['Office and IT Park Moves in Airoli, Ghansoli and Belapur', 'The Thane–Belapur Road corridor through Airoli, Ghansoli and Turbhe, and the business district at CBD Belapur, have a large number of IT and corporate offices. We plan office moves for nights or weekends, label workstations and IT equipment by seat, and coordinate goods lift access with the building so your team can work from the new address on the next working day.'],
                 ['Car and Bike Transport from Navi Mumbai', 'The Sion–Panvel Highway, Thane–Belapur Road and Palm Beach Road connect every node to the Mumbai–Pune Expressway and the highways north and south, so carriers can reach your society easily. We record the car\'s condition and fuel level before loading and move it on an open or closed carrier to Pune, Goa, Bengaluru, Delhi NCR or any other city. Bikes are packed and can travel with your household goods.'],
+                ['Packers and Movers in Vashi, Sanpada and Nerul', 'We shift flats in Vashi, Sanpada and Nerul every week, from the older CIDCO sectors near Vashi station to the societies around Nerul and Seawoods. Many of these buildings are mid-rise with no service lift, so we send enough hands for the stairs and plan where the truck will stand on the sector road. A move within Navi Mumbai is usually packed, moved and unloaded in a day, and moves to Mumbai, Thane or Pune leave easily over the Vashi bridge and the Sion–Panvel Highway.'],
+                ['Ulwe Sectors and CBD Belapur', 'Ulwe is one of the fastest-growing parts of Navi Mumbai, and we pick up and deliver in every Ulwe sector, Sector 8 and Sector 9 included, as well as the newer towers towards the airport side. CBD Belapur mixes offices with housing sectors, so for a family move there we plan around society timings, and for an office we work after hours. Tell us the sector, the society and the floor when you book and the quotation is made for that building.'],
+                ['Airoli, Ghansoli and Kopar Khairane by Sector', 'Airoli, Ghansoli and Kopar Khairane are planned in numbered sectors along Thane–Belapur Road. We cover every sector, Airoli Sector 3 and the sectors near the Airoli bridge included, and moves from here to Thane, Mulund or Mumbai are short same-day runs. For long routes, the truck joins the Sion–Panvel Highway or crosses towards Thane for the highways north.'],
             ],
             'faqs' => [
                 ['Which is the best way to shift from Mumbai to Kharghar or Ulwe?', 'Book the lift slot at both buildings in advance, keep the possession letter or society NOC ready for the new building, and get a written quotation that includes packing, labour, transport and insurance. Most Mumbai to Kharghar or Ulwe moves are finished in a single day.'],
                 ['Do you shift flats within Navi Mumbai, for example Vashi to Kharghar?', 'Yes. Local moves between nodes like Vashi, Nerul, Belapur, Kharghar, Airoli and Ulwe are regular bookings for us and are usually packed, moved and unloaded the same day.'],
                 ['Can you store my goods if my new flat in Navi Mumbai is not ready?', 'Yes. We pack and list your goods, keep them in storage for as long as you need, and deliver to your new flat when you get possession. Storage is charged by volume and duration and included in your quotation.'],
+                ['What do movers and packers in Navi Mumbai charge?', 'There is no fixed rate card. The charges depend on the volume (a few cartons, a 1 BHK or a 3 BHK), the floor and lift at both ends, the packing needed and the distance. You get a free written quotation that lists packing, labour, transport and insurance separately, so you can compare rates properly.'],
+                ['How do I contact packers and movers in Navi Mumbai for a quote?', 'Call or WhatsApp ' . SITE_PHONE_DISPLAY . ', or fill in the quote form with your node (Vashi, Nerul, Belapur, Kharghar, Ulwe, Airoli…) and your drop city. We call you back with a written quotation.'],
             ],
         ],
         'kharghar' => [
             'name' => 'Kharghar', 'district' => 'Raigad', 'hindi' => 'खारघर', 'group' => 'mmr', 'in' => 'Navi Mumbai',
             'about' => 'Kharghar is one of Navi Mumbai\'s most popular nodes, with Central Park, the golf course, the Kharghar hills and large residential sectors. We move flats, offices, cars and bikes from Kharghar to anywhere in Mumbai and India.',
             'near' => ['navi-mumbai', 'panvel', 'chembur'],
-            'areas' => ['Sector 2-7', 'Sector 10', 'Sector 12', 'Sector 15', 'Sector 18', 'Sector 19', 'Sector 20', 'Sector 21', 'Sector 34', 'Sector 35', 'Sector 36', 'Central Park', 'Utsav Chowk', 'Hiranandani Kharghar', 'Kharghar Hills'],
+            'areas' => ['Sector 2-7', 'Sector 10', 'Sector 12', 'Sector 15', 'Sector 18', 'Sector 19', 'Sector 20', 'Sector 21', 'Sector 34', 'Sector 35', 'Sector 36', 'Central Park', 'Utsav Chowk', 'Hiranandani Kharghar', 'Kharghar Hills', 'Sector 30'],
             'local' => [
                 ['Flat Shifting Across Kharghar\'s Sectors', 'Kharghar is planned in sectors, with older CIDCO buildings in the lower sectors and new high-rise societies further up towards the hills and around Central Park. We plan gate passes and lift slots in the towers and send extra hands for older buildings without a lift.'],
                 ['Moving Into a New Flat in Kharghar', 'Many people are moving into newly finished towers in Kharghar from Mumbai or Thane. If possession is delayed, we can keep your goods in storage and deliver them when you get the keys, so you are not paying for two moves.'],
@@ -882,13 +894,14 @@ $locations['mumbai'] = [
                 ['Can you store my goods until my Kharghar flat is ready?', 'Yes. We pack, list and store your goods and deliver them when you get possession.'],
                 ['Do you shift flats in Kharghar Sector 10, 15, 20 and 35?', 'Yes. We cover every Kharghar sector, from the older CIDCO buildings in Sector 10, 12 and 15 to the towers in Sector 18, 19, 20, 21 and 34 to 36. Tell us the sector, society and floor when you book.'],
                 ['What does a move from Malad or Mumbai to Kharghar cost?', 'It depends on the size of the flat, the floor and lift at both ends and how much packing is needed, not just the distance. You get a free written quotation that lists packing, labour, transport and insurance, and a move from Malad, Andheri or Thane to Kharghar is usually finished in a single day.'],
+                ['What are packers and movers rates in Kharghar?', 'The rate depends on the size of the flat, the floor and lift at both ends, the packing and the distance. We give a free written quotation for your sector and society, with packing, labour, transport and insurance listed separately.'],
             ],
         ],
         'panvel' => [
             'name' => 'Panvel', 'district' => 'Raigad', 'hindi' => 'पनवेल', 'group' => 'mmr', 'in' => 'Maharashtra',
             'about' => 'Panvel is a fast-growing city at the start of the Mumbai–Pune Expressway, close to the new Navi Mumbai airport. We handle home shifting and car and bike transport from Panvel, New Panvel, Kamothe and Kalamboli.',
             'near' => ['navi-mumbai', 'kalyan', 'kharghar'],
-            'areas' => ['Panvel', 'New Panvel', 'Kamothe', 'Kalamboli', 'Khanda Colony', 'Karanjade', 'Taloja'],
+            'areas' => ['Panvel', 'New Panvel', 'Kamothe', 'Kalamboli', 'Khanda Colony', 'Karanjade', 'Taloja', 'Taloja Phase 1', 'Taloja Phase 2'],
             'local' => [
                 ['Home Shifting in Panvel, New Panvel and Kamothe', 'Panvel has grown fast with new societies in New Panvel, Kamothe, Karanjade and Khanda Colony alongside the old town. Moves into new towers are planned around possession dates and society rules, and we can store goods if your flat is not ready.'],
                 ['Kalamboli, Taloja and Commercial Moves', 'Kalamboli\'s steel market and the Taloja industrial area mean a share of our Panvel work is commercial: machinery, stock and office set-ups, wrapped or crated and loaded with suitable equipment.'],
@@ -898,6 +911,8 @@ $locations['mumbai'] = [
                 ['How long does a move from Panvel to Pune take?', 'Panvel to Pune is a short run on the Expressway and is usually done the same day.'],
                 ['Do you cover Kamothe, Kalamboli and Taloja?', 'Yes. We pick up from every part of Panvel and the nodes around it.'],
                 ['Do you cover both Panvel and New Panvel?', 'Yes. New Panvel is the planned CIDCO node next to the old Panvel town, and we pick up from both, along with Kamothe, Kalamboli, Karanjade and Khanda Colony.'],
+                ['Do you shift flats in Taloja Phase 1 and Phase 2 and Karanjade?', 'Yes. Taloja Phase 1 and Phase 2, Karanjade, Kamothe and Kalamboli are all regular pickups for us. Many of the societies there are new towers, so we book the lift and the gate pass for your shifting day.'],
+                ['What do packers and movers in Panvel and Kamothe charge?', 'The price depends on the volume, the floors and lifts at both ends, the packing and the distance, not on a fixed rate card. You get a free written quotation before booking, with each charge listed.'],
             ],
         ],
         'kalyan' => [
@@ -912,6 +927,8 @@ $locations['mumbai'] = [
             'faqs' => [
                 ['Do you cover Ambernath, Badlapur and Ulhasnagar?', 'Yes. We pick up from all of these and every part of Kalyan and Dombivli.'],
                 ['How long does a move from Dombivli to Thane take?', 'Dombivli to Thane is a short run and is usually done the same day.'],
+                ['How do I book movers and packers in Dombivli East?', 'Call or WhatsApp ' . SITE_PHONE_DISPLAY . ', or fill in the quote form with your Dombivli East or West address and the drop city. We share a written quotation before you book.'],
+                ['Do you shift flats in Ambernath East and West and Badlapur East and West?', 'Yes. We pick up from both sides of the railway line in Ambernath and Badlapur, and from Kalyan West, Kalyan East and Ulhasnagar.'],
             ],
         ],
         'mira-bhayandar' => [
@@ -927,6 +944,8 @@ $locations['mumbai'] = [
             'faqs' => [
                 ['Do you move goods from Mira Road to Gujarat?', 'Yes. Gujarat routes load easily from Mira Road and Kashimira.'],
                 ['How long does a move from Mira Road to Thane take?', 'Mira Road to Thane via Ghodbunder Road is a short run, usually done the same day.'],
+                ['What are packers and movers charges in Mira Road?', 'Charges depend on how much you are moving, the floor and lift, the packing and where it is going. We give a free written quotation for your Mira Road East or Bhayandar flat with packing, labour, transport and insurance listed separately.'],
+                ['Do you offer house shifting services in Mira Road East?', 'Yes. We pack, move and unpack flats in Mira Road East, Kashimira, Shanti Nagar, Beverly Park and Bhayandar, and local moves to Borivali, Thane or Dahisar are usually done the same day.'],
             ],
         ],
         'vasai-virar' => [
@@ -969,6 +988,8 @@ $locations['mumbai'] = [
         ['How can I get affordable packers and movers in Mumbai without losing quality?', 'Ask for a written quotation with every item listed, book a part-load if you are moving only a few items, and avoid quotes that are far below the rest, because those are usually made up later on shifting day. Our quotation includes packing, labour, transport and insurance, so the price you agree is the price you pay.'],
         ['Are you a verified, registered company?', 'We are a GST-registered company and every move comes with a GST invoice, a written quotation, transit insurance on request and a Bilty (LR) number you can track on our website.'],
         ['How long does shifting from Mumbai to Delhi or Bengaluru take?', 'Mumbai to Pune is usually about one day, Bengaluru or Hyderabad 2–3 days, and Delhi NCR 3–4 days by road.'],
+        ['How do I transport my car from Mumbai to Delhi?', 'Book a car carrier: we collect the car from your society, photograph its condition and note the fuel level, load it on an open or closed carrier and deliver it to your Delhi NCR address, usually in 3–5 days. Keep the RC and insurance papers in the car and the fuel low.'],
+        ['Can I send my bike from Mumbai to Goa, Pune or Bangalore without booking it by train?', 'Yes. We pack the bike in foam and corrugated sheets and send it by road, door to door, so you do not have to handle a railway parcel booking. It can go on its own or with your household goods.'],
     ],
 ];
 

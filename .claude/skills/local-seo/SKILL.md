@@ -77,6 +77,19 @@ car and bike transport, offices in Amritsar (Punjab) and Hisar (Haryana, opposit
       a route ("<city> to bangalore": add it to `keywords.json` → `route_pages.list` if it is not there), or a
       question ("how much does it cost…", "can I send my car by train": add these to `topics` for blog posts).
       Skip other companies' names and unrelated meanings of "shifting".
+   a3. **Deep long-tail list (standing owner request, every round).** `data/seo/deep/<region>-ranked.json` holds
+      every moving-related Google autocomplete search for the regions in `.claude/seo-agent/deep-keywords.json`
+      (Mumbai + Navi Mumbai + Thane/MMR today), refreshed daily by GitHub Actions, ranked best first, each with
+      the `page` slug that should answer it and `covered` (yes / partly / no). Each round take the **top 5** entries
+      with `covered` ≠ "yes", `type` ≠ "route" (routes go through step 2c), not in `state.json` → `deep_done`, whose page
+      exists and is not the focus page. Answer each on that page: a locality or sector goes into `areas` and a
+      sentence in a fitting `local` section; a price/rates/charges or contact query becomes a real FAQ (never a
+      price figure: explain what decides the cost and offer the free written quote; contact = `SITE_PHONE_DISPLAY`
+      in the data file, as existing FAQs do); a service query ("house shifting services <area>", "bike transport
+      <area>") gets one specific sentence or FAQ. If a page already has an FAQ on that intent, extend it instead
+      of adding a near-duplicate. Then append each keyword to `deep_done` and log it. Skip "contact number"
+      queries for other companies, and anything that is not about moving. When a locality with many entries has
+      no page of its own and is listed in `keywords.json` → `new_pages`, step 2b will create it.
    b. **Second pass on 3 city pages** (take the next 3 slugs of `queue` not in `second_pass`, then append
       them; skip the slug in `data/seo/focus.json` → `current.page`, which the focus-keyword agent owns this week): add one new `local` section or FAQ that targets a long-tail query nobody else answers well for
       that city: a named locality or sector, a named nearby town, a "from <city> to <destination>" route
@@ -175,7 +188,7 @@ Long-tail rules for every page you write or change:
 
 ## Never
 - Never deploy, FTP, or upload anything yourself. After your round, run.sh runs deploy.py, which checks every page and uploads with verification and auto-rollback — so a PHP error you leave behind blocks the deploy.
-- Never touch `data/` (except `data/seo/state.json` and `data/seo/log.md`), `office/`, `api/`, `route.php`, `config.php`,
+- Never touch `data/` (except `data/seo/state.json` and `data/seo/log.md`; `data/seo/deep/` is read-only for you), `office/`, `api/`, `route.php`, `config.php`,
   `config.sample.php`, `.vscode/`, `.github/`, `.gitignore`, `.htaccess`, `quote-handler.php`, or `.claude/seo-agent/*.py` / `*.sh`.
 - Never force-push, rewrite history, delete branches, or push anywhere except `origin main`.
 - Never delete existing content, pages or URLs, and never change an existing URL/slug.

@@ -211,7 +211,8 @@
         "chandigarh-to-delhi",
         "ludhiana-to-delhi",
         "amritsar-to-chandigarh",
-        "jalandhar-to-delhi"
+        "jalandhar-to-delhi",
+        "navi-mumbai-to-bangalore"
     ],
     "second_pass": [
         "hisar",
@@ -226,5 +227,6 @@
         "ludhiana",
         "jalandhar",
         "amritsar"
-    ]
+    ],
+    "deep_done": []
 }

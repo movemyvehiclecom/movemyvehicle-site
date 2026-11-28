@@ -1,0 +1,29 @@
+{
+  "_note": "Regions for deep_suggest.py: every small (long-tail) Google autocomplete search for these places, fetched a batch a day by GitHub Actions (deep-keywords.yml), ranked into data/seo/deep/<region>-ranked.json and <region>-keywords.md. The local-seo agent works on the top uncovered ones every round. Add a region here to deep-mine it too. 'pages' maps a place to the page slug that should answer it (first match wins; unmapped places go to 'hub').",
+  "regions": {
+    "mumbai": {
+      "priority": true,
+      "hub": "mumbai",
+      "places": ["mumbai", "navi mumbai", "vashi", "nerul", "kharghar", "panvel", "new panvel", "belapur", "cbd belapur", "airoli", "ghansoli", "kopar khairane", "sanpada", "seawoods", "ulwe", "kamothe", "kalamboli", "taloja", "turbhe", "dronagiri", "karanjade", "thane", "ghodbunder road", "andheri", "bandra", "goregaon", "malad", "borivali", "kandivali", "dadar", "powai", "chembur", "mulund", "ghatkopar", "kurla", "vikhroli", "bhandup", "santacruz", "vile parle", "juhu", "jogeshwari", "dahisar", "worli", "lower parel", "colaba", "sion", "wadala", "mira road", "bhayandar", "virar", "vasai", "nalasopara", "kalyan", "dombivli", "ambernath", "badlapur", "ulhasnagar", "bhiwandi"],
+      "deep_places": ["mumbai", "navi mumbai", "thane", "vashi", "kharghar", "panvel", "andheri", "nerul", "ulwe", "airoli", "belapur", "borivali", "powai", "chembur", "malad", "ghatkopar", "dombivli", "kalyan", "mira road", "kandivali", "goregaon", "bandra", "mulund", "kamothe", "vasai", "virar"],
+      "pages": {
+        "kharghar": "kharghar",
+        "panvel": "panvel", "kamothe": "panvel", "kalamboli": "panvel", "taloja": "panvel", "karanjade": "panvel",
+        "navi mumbai": "navi-mumbai", "vashi": "navi-mumbai", "nerul": "navi-mumbai", "belapur": "navi-mumbai", "airoli": "navi-mumbai", "ghansoli": "navi-mumbai", "kopar khairane": "navi-mumbai", "sanpada": "navi-mumbai", "seawoods": "navi-mumbai", "ulwe": "navi-mumbai", "turbhe": "navi-mumbai", "dronagiri": "navi-mumbai",
+        "thane": "thane", "ghodbunder": "thane",
+        "andheri": "andheri", "jogeshwari": "andheri",
+        "bandra": "bandra", "santacruz": "bandra", "vile parle": "bandra", "juhu": "bandra",
+        "goregaon": "goregaon", "malad": "malad", "borivali": "borivali", "dahisar": "borivali", "kandivali": "kandivali",
+        "dadar": "dadar", "worli": "dadar", "parel": "dadar", "wadala": "dadar",
+        "powai": "powai", "vikhroli": "powai", "bhandup": "powai",
+        "chembur": "chembur", "ghatkopar": "chembur", "kurla": "chembur", "sion": "chembur",
+        "mulund": "mulund",
+        "mira road": "mira-bhayandar", "bhayandar": "mira-bhayandar",
+        "vasai": "vasai-virar", "virar": "vasai-virar", "nalasopara": "vasai-virar",
+        "kalyan": "kalyan", "dombivli": "kalyan", "ambernath": "kalyan", "badlapur": "kalyan", "ulhasnagar": "kalyan"
+      },
+      "route_from": ["mumbai", "navi mumbai", "thane"],
+      "route_into": ["delhi", "bangalore", "pune", "hyderabad", "gurgaon", "chandigarh", "goa", "chennai", "kolkata", "ahmedabad", "jaipur", "noida", "lucknow", "indore", "nagpur"]
+    }
+  }
+}
