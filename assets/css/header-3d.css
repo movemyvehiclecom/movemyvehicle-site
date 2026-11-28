@@ -120,7 +120,8 @@
   .brand { font-size: 1.05rem; gap: 7px; min-width: 0; }
   .brand > span:last-child { text-shadow: 0 2px 0 rgba(240, 98, 3, 0.28); }
   .brand-mark { width: 38px; height: 38px; }
-  .brand-badge { font-size: 0.58rem; padding: 2px 7px; white-space: nowrap; }
+  .brand-badge { font-size: 0.58rem; padding: 2px 7px; white-space: nowrap; max-width: 100%; overflow: hidden; text-overflow: ellipsis; }
+  .brand > span:last-child { min-width: 0; }
   .nav-cta { gap: 8px; }
   .nav-cta .btn-accent { padding: 10px 12px; font-size: 0.8rem; }
   .nav-toggle { width: 38px; height: 38px; }
@@ -136,3 +137,10 @@
 /* Pay link stands out in the nav (desktop bar and phone menu) */
 .nav-links a.nav-pay { color: var(--color-orange); font-weight: 700; }
 .nav-links a.nav-pay.active { color: var(--color-orange-dark); }
+
+/* Header badge: the full text on wide screens, a short one on phones so it never runs under "Get Quote" */
+.brand-badge .badge-short { display: none; }
+@media (max-width: 440px) {
+  .brand-badge .badge-full { display: none; }
+  .brand-badge .badge-short { display: inline; }
+}

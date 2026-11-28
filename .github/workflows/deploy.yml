@@ -16,6 +16,8 @@ on:
       - "partials/haryana-data.php"
       - "partials/locations-data.php"
       - "partials/blog-data.php"
+      - "partials/nav.php"
+      - "assets/css/header-3d.css"
       - ".claude/seo-agent/deploy.py"
   workflow_dispatch:
 concurrency:
