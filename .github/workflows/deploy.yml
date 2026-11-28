@@ -18,6 +18,8 @@ on:
       - "partials/blog-data.php"
       - "partials/nav.php"
       - "assets/css/header-3d.css"
+      - "partials/vehicle-icons.php"
+      - "assets/css/hiw-3d.css"
       - ".claude/seo-agent/deploy.py"
   workflow_dispatch:
 concurrency:

@@ -17,7 +17,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)
 # New dependencies first: city.php requires route-pages-data.php and route.php.
 ALLOW = ["partials/page-cache.php", "partials/route-pages-data.php", "route.php", "partials/haryana-data.php", "partials/locations-data.php", "partials/blog-data.php",
          "city.php", "blog-post.php", "blog.php", "sitemap.php",
-         "partials/nav.php", "assets/css/header-3d.css"]  # site header (owner-requested design fixes)
+         "partials/nav.php", "assets/css/header-3d.css", "partials/vehicle-icons.php", "assets/css/hiw-3d.css"]  # site header (owner-requested design fixes)
 # IndexNow (Bing, Yandex, Seznam…): the key file is public by design and lives in the site root.
 _KEYFILE = os.path.join(ROOT, ".claude/seo-agent/indexnow.key")
 INDEXNOW_KEY = open(_KEYFILE).read().strip() if os.path.exists(_KEYFILE) else ""
