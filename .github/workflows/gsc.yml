@@ -1,4 +1,4 @@
-# Pulls Search Console data every morning for the SEO agents (before the 09:00 IST round).
+# Pulls Search Console data every morning for the SEO agents (before the 09:00 IST round); saved only while the repo is private.
 # Needs the repository secret GSC_SA_JSON (service-account key added as a user in Search Console).
 name: Search Console data
 on:
