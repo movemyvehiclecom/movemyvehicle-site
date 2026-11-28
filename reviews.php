@@ -80,7 +80,11 @@ $serviceIcons = ['Car Transport' => '🚗', 'Bike Transport' => '🏍️', 'Home
 
       <div class="form-3d">
         <?php if (isset($_GET['sent'])): ?>
-          <div class="form-success">✅ Thank you! Your review has reached our team and will appear on this page once it's approved.</div>
+          <?php if (isset($_GET['live'])): ?>
+          <div class="form-success">✅ Thank you! Your review is now live on this page.</div>
+          <?php else: ?>
+          <div class="form-success">✅ Thank you! Your review has reached our team and will appear on this page shortly.</div>
+          <?php endif; ?>
         <?php elseif (isset($_GET['error'])): ?>
           <div class="form-error">⚠️ Please check the form — name, a valid phone number, service, rating and your review are required.</div>
         <?php endif; ?>

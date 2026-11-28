@@ -153,6 +153,8 @@ function admin_button($id, $action, $label, $class, $csrf, $confirm = '') {
           <span class="stars"><?php echo str_repeat('★', $rating) . str_repeat('☆', 5 - $rating); ?></span>
           · <?php echo htmlspecialchars($r['service']); ?><?php echo !empty($r['city']) ? ' · ' . htmlspecialchars($r['city']) : ''; ?>
           · <?php echo date('j M Y, g:i a', (int) $r['created']); ?>
+          <?php if (!empty($r['auto']) && $status === 'approved'): ?> · <em>published automatically</em><?php endif; ?>
+          <?php if (!empty($r['hold']) && $status === 'pending'): ?> · <strong>Held: <?php echo htmlspecialchars($r['hold']); ?></strong><?php endif; ?>
         </div>
         <div class="text"><?php echo htmlspecialchars($r['text']); ?></div>
         <div class="actions">

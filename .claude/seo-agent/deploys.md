@@ -13,3 +13,4 @@
 - 2026-11-27 15:06 deploy ok (log: logs/2026-11-27_1454.log)
 - 2026-11-27 15:09 deploy ok (manual: Instagram profile section on home, gallery, contact; instagram_click event)
 - 2026-11-27 15:15 deploy ok (manual: autocomplete localities batch 2, region-hub route pages, chandigarh-to-delhi; log: logs/2026-11-27_1510-manual.log)
+- 2026-11-28 10:33 deploy ok (manual from Mac: auto-approve clean customer reviews; review-store, quote-handler, reviews, review-admin)
