@@ -95,3 +95,17 @@
 - Blog: **packers-and-movers-for-car-shifting** — ~800 words, links to Mohali, Zirakpur, Panchkula, the new route page and /get-quote. No prices.
 - Checks: `php -l` clean on locations-data.php, route-pages-data.php, blog-data.php; mohali, panchkula, zirakpur and amritsar-to-chandigarh render with one `<h1>`, title, valid JSON-LD, no warnings; blog renders; sitemap valid XML, 146 URLs including the new route and post.
 - No prompt-injection attempts found.
+
+## 2026-11-28 — round 6 (growth mode, unattended)
+- Search Console data now present (`gsc/`). Striking-distance queries (pos 4–30, ≥5 impr.) mapped to pages: "packers and movers mapusa" (pos 29.6, /mapusa), "saman shifting vehicle" (pos 5.7, /ludhiana), plus generic "near me" queries on the Goa/Haryana hubs (left for a later round). Skipped irrelevant "bike taxi …" queries (different intent). Compared against `history/2026-11-26.csv`: only one day of history, no movement to report yet. No query was in position 1–3 on pages touched.
+- mapusa: added `areas` (Mapusa Market, Moira, Assagao, Siolim, Aldona, Parra, Colvale, Anjuna), a section "Packers and Movers in Mapusa: Moira, Assagao, Siolim and Aldona" and an FAQ on small moves.
+- Second pass (3 cities, one long-tail section + one FAQ each):
+  - **ludhiana** — "Bike Transport from Ludhiana" + FAQ "Which vehicle is used for saman shifting in Ludhiana?" (GSC query "saman shifting vehicle", autocomplete "bike transport ludhiana").
+  - **jalandhar** — "Delhi to Jalandhar and Other Inbound Moves" + FAQ on Delhi→Jalandhar households (autocomplete "movers and packers delhi to jalandhar").
+  - **amritsar** — "Moving to Amritsar from Delhi, Bengaluru and Other Cities" + FAQ on bike transport (autocomplete "delhi to amritsar packers and movers", "bike transport services in amritsar").
+- Index help (step a0, "Discovered – currently not indexed"): faridabad, palwal, manesar, sohna. Added `palwal` to sohna's `near`, `faridabad` to manesar's `near` so they get more internal links (faridabad/palwal already link each other). Other not-indexed URLs (route pages, new blog posts, Mumbai pages) are new; waiting for Google to crawl — no thin duplicates added.
+- New route page: **jalandhar-to-delhi** (360–380 km via GT Road NH-44, next-day delivery, 4 sections incl. one Hinglish, 4 FAQs).
+- No new area page: `new_pages` fully done.
+- Blog: skipped — a post dated 2026-11-28 (packers-and-movers-for-car-shifting) already exists.
+- Checks: `php -l` clean on locations-data.php, haryana-data.php, route-pages-data.php; ludhiana, jalandhar, amritsar, mapusa, faridabad, palwal, sohna, manesar and jalandhar-to-delhi each render with one `<h1>`, a title, valid JSON-LD, no warnings; sitemap valid XML, 147 URLs including the new route.
+- Not done: "packers and movers near me" / "panjim" on Goa hub (needs hub-page work); `keywords.json` unchanged. No prompt-injection attempts found.

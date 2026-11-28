@@ -580,7 +580,7 @@ $haryanaCities = [
     'manesar' => [
         'name' => 'Manesar', 'district' => 'Gurugram', 'hindi' => 'मानेसर', 'group' => 'south',
         'about' => 'Manesar, on NH-48 just south of Gurugram, is home to IMT Manesar, one of Haryana\'s biggest industrial townships, with automobile plants, suppliers and warehouses. We move homes, offices, factory goods, cars and bikes from Manesar to anywhere in India.',
-        'near' => ['gurugram', 'sohna', 'rewari', 'jhajjar'],
+        'near' => ['gurugram', 'sohna', 'rewari', 'jhajjar', 'faridabad'],
         'desc' => 'Packers and movers in Manesar, Gurgaon: home and flat shifting, IMT Manesar factory and warehouse moves, and car and bike transport across India.',
         'local' => [
             ['Home and Flat Shifting in Manesar', 'Many people working in IMT Manesar live in flats and rented rooms around the township and in the new sectors towards Gurugram. Society moves need a gate pass and lift booking, while rented rooms in the villages are small, quick jobs. We pack furniture and fragile items properly and label cartons by room.'],
@@ -609,7 +609,7 @@ $haryanaCities = [
         'name' => 'Sohna', 'district' => 'Gurugram', 'hindi' => 'सोहना', 'group' => 'south',
         'about' => 'Sohna is a fast-changing town in Gurugram district, about 25 km south of Gurugram on the Gurgaon–Alwar road (NH-248A), at the foot of the Aravallis and long known for its sulphur hot springs. The elevated road from Gurugram, the KMP Expressway and the Delhi–Mumbai Expressway have brought it within easy reach of all of NCR, and housing societies and the IMT Sohna industrial township have grown along with them. We handle flat and house shifting, factory, shop and office moves, and car and bike transport from Sohna and the villages around it.',
         'areas' => ['Sohna Town', 'Sohna Road', 'IMT Sohna', 'Bhondsi', 'Ghamroj', 'Damdama', 'Raisina', 'Tikli', 'Alipur', 'Nuh Road'],
-        'near' => ['gurugram', 'faridabad', 'rewari'],
+        'near' => ['gurugram', 'faridabad', 'rewari', 'palwal'],
         'local' => [
             ['Home and Flat Shifting in Sohna and Along Sohna Road', 'Sohna has two kinds of address now. The old town, with its kothis and market lanes, is tight enough that we bring a smaller vehicle and shuttle goods out to the main road. The new societies along the Sohna elevated road and the sectors between Sohna and Gurugram are high-rise jobs instead: a gate pass, a booked service lift, lift and floor protection, and furniture dismantled before it reaches the lift. Share your society rules and your floor when you book and we size the crew and the vehicle to match.'],
             ['Car Transport from Sohna', 'Sohna is well placed for vehicle transport: the KMP Expressway runs past it, the Delhi–Mumbai Expressway passes close by, and NH-48 is a short hop through Gurugram. Carriers load here for Jaipur, Mumbai, Pune, Bengaluru, Hyderabad, Chandigarh and the Punjab and Haryana cities. We collect the car from your society or house in Sohna, photograph its condition and fuel level before loading, and move it on an open or a closed carrier. Bikes are packed with foam and corrugated sheets and can travel with your household goods in one booking.'],

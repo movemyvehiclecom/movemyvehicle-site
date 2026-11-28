@@ -205,4 +205,23 @@ $routePages = [
             ['Can you send just a bike from Amritsar to Chandigarh?', 'Yes. A bike is packed and sent by road with transit insurance, either alone or with a household load, which is usually cheaper than booking it separately.'],
         ],
     ],
+    'jalandhar-to-delhi' => [
+        'from' => 'jalandhar', 'to' => 'Delhi', 'to_page' => '',
+        'title' => 'Packers and Movers Jalandhar to Delhi | Home, Car & Bike',
+        'desc' => 'Packers and movers from Jalandhar to Delhi: house shifting, car and bike transport down the GT Road, usually delivered next day, with a free written quote.',
+        'distance' => 'About 360–380 km by road', 'via' => 'GT Road (NH-44) through Ludhiana, Ambala, Karnal and Panipat', 'transit' => 'Usually delivered the next day',
+        'intro' => 'Jalandhar to Delhi runs straight down the GT Road, the same corridor that carries most of Punjab\'s freight to the capital. We survey and pack your home in Jalandhar, load it, and deliver it in Delhi or the NCR. Most household moves are delivered the next day, depending on the loading time and on Delhi\'s truck entry timings.',
+        'sections' => [
+            ['House Shifting from Jalandhar to Delhi', 'After a free survey or video call you get a written quotation that lists packing, labour, transport and insurance separately. Furniture is dismantled and wrapped, the kitchen and fragile items go into cartons, and every carton is labelled by room. We pick up from Model Town, Urban Estate, Jalandhar Cantt, Adarsh Nagar, Nakodar Road and the other parts of the city, and can plan around a society gate pass or a lift slot in Delhi.'],
+            ['Car and Bike Transport from Jalandhar to Delhi', 'Instead of driving the whole way after a transfer or a new job, send the car on a carrier. We photograph it at your Jalandhar address, note the fuel level and any existing marks, and deliver it in Delhi checked against the same report. Bikes are packed in foam and corrugated sheets and go as a road parcel, alone or with your household goods, and transit insurance covers the vehicle on the road.'],
+            ['Delivery in Delhi, Gurugram, Noida and Faridabad', 'We deliver to every part of Delhi and onward to Gurugram, Noida, Ghaziabad and Faridabad under the same booking. Delivery is planned around the society\'s gate pass, lift slots and Delhi\'s truck entry timings, which is why a drop is sometimes the next morning even when the truck reaches the city overnight.'],
+            ['Jalandhar Se Delhi Saman Shift Karna', 'Jalandhar se Delhi ghar ka saman, car ya bike bhejni ho to hamari team survey se le kar Delhi mein unloading tak sab sambhalti hai. Zyada tar saman agle din Delhi pahunch jata hai, aur booking se pehle likhit quotation mil jata hai.'],
+        ],
+        'faqs' => [
+            ['How long does shifting from Jalandhar to Delhi take?', 'Jalandhar to Delhi is about 360–380 km by road. Most household moves are loaded in Jalandhar and delivered in Delhi the next day, depending on loading time and on Delhi\'s truck entry timings. We confirm the date when you book.'],
+            ['What decides the cost of packers and movers from Jalandhar to Delhi?', 'The volume of goods, the floor and lift at both ends, the packing needed and whether a car or bike is going too. You get a free written quotation before you book, so the price is fixed before anything is loaded.'],
+            ['Can you send just a car or bike from Jalandhar to Delhi?', 'Yes. A car goes on a carrier and a bike as a packed road parcel, with doorstep pickup in Jalandhar, delivery in Delhi and a condition report at both ends.'],
+            ['Can you move a few items for a student going from Jalandhar to Delhi?', 'Yes. A bike, a mattress and a few cartons from a Jalandhar home or PG to a hostel or flat in Delhi is booked as a part-load, so you pay for the space used rather than a full truck.'],
+        ],
+    ],
 ];
