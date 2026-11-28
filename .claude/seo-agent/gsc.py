@@ -81,7 +81,7 @@ write("Pages.csv", ["Top pages", "Clicks", "Impressions", "CTR", "Position"],
 qp = rows(["query", "page"])
 write("QueryPages.csv", ["query", "page", "clicks", "impressions", "position"],
       [[r["keys"][0], r["keys"][1], r["clicks"], r["impressions"], round(r["position"], 1)] for r in qp])
-print(f"{len(qr)} queries, {len(pr)} pages, {start}..{end}")
+print(f"::notice::Search Console connected: {len(qr)} queries, {len(pr)} pages with impressions, {start}..{end}")
 
 # Sitemap (re)submit: tells Google to re-read it.
 r = s.put(API + q(site) + "/sitemaps/" + q(BASE + "/sitemap.xml"))
@@ -109,4 +109,4 @@ for u in todo[:150]:
 status = {u: v for u, v in status.items() if u in urls}
 json.dump(dict(sorted(status.items())), open(prev_path, "w"), indent=1)
 n_ok = sum(1 for v in status.values() if v.get("verdict") == "PASS")
-print(f"index status: {n_ok}/{len(urls)} sitemap URLs indexed")
+print(f"::notice::Index status: {n_ok} of {len(urls)} sitemap URLs indexed by Google")

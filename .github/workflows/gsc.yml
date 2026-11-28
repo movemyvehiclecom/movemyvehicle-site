@@ -23,13 +23,17 @@ jobs:
           GSC_SA_JSON: ${{ secrets.GSC_SA_JSON }}
         run: |
           if [ -z "$GSC_SA_JSON" ]; then echo "::notice::GSC_SA_JSON secret not set yet; skipping."; exit 0; fi
-          if [ "${{ github.event.repository.private }}" != "true" ]; then echo "::warning::Repository is public: Search Console data is not saved. Make the repo private."; exit 0; fi
           pip install -q google-auth requests
           python3 .claude/seo-agent/gsc.py
+          if [ "${{ github.event.repository.private }}" != "true" ]; then
+            echo "::warning::Repository is public, so the Search Console data was checked but not saved. Make the repo private."
+            rm -rf data/seo/gsc
+          fi
       - name: Commit if changed
         run: |
           git config user.name "mmv-seo-bot"
           git config user.email "actions@users.noreply.github.com"
+          [ -d data/seo/gsc ] || exit 0
           git add data/seo/gsc
           git diff --cached --quiet && exit 0
           git commit -m "Search Console data $(date -u +%F)"
