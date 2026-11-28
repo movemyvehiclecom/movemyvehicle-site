@@ -186,4 +186,23 @@ $routePages = [
             ['Can you move a few items for a student going from Ludhiana to Delhi?', 'Yes. A bike, a mattress and a few cartons from a Ludhiana home or PG to a hostel or flat in Delhi is booked as a part-load, so you pay for the space used rather than a full truck.'],
         ],
     ],
+    'amritsar-to-chandigarh' => [
+        'from' => 'amritsar', 'to' => 'Chandigarh', 'to_page' => '',
+        'title' => 'Packers and Movers Amritsar to Chandigarh | Home, Car & Bike',
+        'desc' => 'Packers and movers from Amritsar to Chandigarh: house shifting, car and bike transport, delivery in Mohali, Panchkula and Zirakpur too. Free written quote.',
+        'distance' => 'About 225–250 km by road', 'via' => 'Usually through Jalandhar and Ludhiana, then Kharar into the tricity', 'transit' => 'Usually delivered the same or next day',
+        'intro' => 'Amritsar to Chandigarh is a route we run often from our Amritsar office. The survey, packing and loading are done by our own team in Amritsar, and the truck heads down the highway through Jalandhar and Ludhiana into the tricity. Most household moves are loaded in Amritsar one day and unloaded in Chandigarh, Mohali, Panchkula or Zirakpur the same evening or next morning, depending on the load and the start time.',
+        'sections' => [
+            ['House Shifting from Amritsar to Chandigarh', 'A move starts with a free survey, after which you get a written quotation that lists packing, labour, transport and insurance separately. Furniture is dismantled and wrapped, the kitchen and fragile items go into cartons with bubble wrap, and every carton is labelled by room. The distance is short enough for the same truck and crew to load in Amritsar and unload at your new address, with no godown stop on the way.'],
+            ['Delivery in Chandigarh, Mohali, Panchkula and Zirakpur', 'Most people moving from Amritsar for work or a posting end up somewhere in the wider tricity, so we deliver to the Chandigarh sectors, Mohali and its phases, Panchkula, Zirakpur and New Chandigarh under one booking. Many societies need a gate pass or a booked lift; share those details when you book and we plan the arrival around them.'],
+            ['Car and Bike Transport from Amritsar to Chandigarh', 'If you would rather not drive 230 km after a move, the car can go on a carrier. We photograph it at your Amritsar address, note the fuel level and existing marks, and check it against the same report on delivery. Bikes and scooters are packed in foam and corrugated sheets and can travel with your household goods.'],
+            ['Amritsar Se Chandigarh Saman Shift Karna', 'Amritsar se Chandigarh, Mohali, Panchkula ya Zirakpur ghar ka saman bhejna ho, to hamari Amritsar team packing se unloading tak sab sambhalti hai. Zyada tar saman usi din ya agle din pahunch jata hai. Car aur bike bhi saath bhej sakte hain.'],
+        ],
+        'faqs' => [
+            ['How long does shifting from Amritsar to Chandigarh take?', 'Amritsar to Chandigarh is roughly 225–250 km by road. A household move loaded early can reach the tricity the same evening, and larger loads are usually delivered the next morning. We confirm the window when you book.'],
+            ['What decides the cost of packers and movers from Amritsar to Chandigarh?', 'The volume of goods, the floor and lift at both ends, how much packing is needed, and whether a car or bike is going too. You get a free written quotation after a survey or video call, so the price is fixed before you book.'],
+            ['Do you deliver to Mohali, Panchkula and Zirakpur as well?', 'Yes. Chandigarh, Mohali, Panchkula, Zirakpur and New Chandigarh are all covered in the same booking, with the arrival planned around your society rules.'],
+            ['Can you send just a bike from Amritsar to Chandigarh?', 'Yes. A bike is packed and sent by road with transit insurance, either alone or with a household load, which is usually cheaper than booking it separately.'],
+        ],
+    ],
 ];

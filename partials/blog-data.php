@@ -1007,4 +1007,61 @@ HTML
 <p>If you are comparing options for a particular route, <a href="/get-quote">get a free written quote</a> with your pickup city, drop city and the make and model of the car, and we will confirm the transit window and carrier type before anything is booked.</p>
 HTML
     ],
+    [
+        'slug' => 'packers-and-movers-for-car-shifting',
+        'title' => 'Packers and Movers for Car Shifting: How It Works and What to Check',
+        'excerpt' => 'Shifting a car to another city with packers and movers: how pickup, loading and delivery work, the documents you need, what decides the cost, and a handover checklist.',
+        'metaDesc' => 'Packers and movers for car shifting in India: how door-to-door pickup works, documents needed, what affects cost, insurance and a handover checklist.',
+        'keywords' => 'packers and movers for car shifting, car shifting, car shifting service, car transport service, car shifting charges, car carrier, shift car to another city',
+        'date' => '2026-11-28',
+        'readMins' => 5,
+        'content' => <<<'HTML'
+<p>When a job transfer or a family move takes you to another city, the car is often the hardest thing to plan for. Driving it 500 or 2,000 km yourself costs fuel, tolls, a few days of leave and wear on the car. Many people therefore ask packers and movers to shift the car along with the household goods. This guide explains how car shifting works, what you need to prepare and what to check before you hand the keys over.</p>
+
+<h2>What "car shifting" with packers and movers means</h2>
+<p>Car shifting means the company collects your car from your home or society, loads it on a car carrier (a multi-deck truck built for vehicles) and delivers it to an address in the new city. It is separate from the packing and loading of your furniture, but it is usually booked together so one team coordinates both and the car and the goods reach you around the same time.</p>
+<p>The car is not driven by the carrier crew over the long distance, so the odometer stays close to what it was when you handed it over. A short drive onto and off the carrier is normal and should be noted on the condition report.</p>
+
+<h2>How the process runs, step by step</h2>
+<ol>
+  <li><strong>Share the details.</strong> Give the pickup and drop city, the make and model of the car, and whether you need open or closed carrier transport. Use the <a href="/get-quote">quote page</a> or call the number on the site.</li>
+  <li><strong>Get a written quote.</strong> A proper quote lists the transport, loading, insurance and any extra charges separately, and states the transit window as a range.</li>
+  <li><strong>Pickup and inspection.</strong> The team photographs the car on all sides, records the fuel level, odometer and existing marks on a condition report, and you both sign it.</li>
+  <li><strong>Loading and transit.</strong> The car is secured on the carrier and travels by highway. You should receive a tracking or LR number and a contact for updates.</li>
+  <li><strong>Delivery and check.</strong> At the new address you compare the car with the pickup report before signing. Report any damage on the spot, in writing.</li>
+</ol>
+
+<h2>Documents you should keep ready</h2>
+<ul>
+  <li>Registration certificate (RC) copy and your photo ID.</li>
+  <li>Valid insurance policy copy of the car.</li>
+  <li>A copy of the transit insurance document from the transporter.</li>
+  <li>If the car is under a loan, a note of that to the transporter so the papers match.</li>
+</ul>
+<p>If you are moving to another state for good, remember that a car registered in one state can normally stay on the road in another for a limited period, after which re-registration or a no-objection certificate is needed. Check the current rule with the transport office, because we do not handle that part of the paperwork.</p>
+
+<h2>What decides the cost</h2>
+<p>We do not publish a fixed price, because it depends on the distance, the size of the car, open or closed carrier, how easy the pickup and drop addresses are for a large truck, and how full the carrier is on your route. A hatchback and an SUV are not priced alike, and a closed carrier costs more than an open one. Always compare written quotes for the same route and carrier type rather than a verbal figure.</p>
+
+<h2>Open or closed carrier?</h2>
+<p>An open carrier is the common choice and is fine for most cars; the car travels exposed to the road like any vehicle on a highway. A closed carrier keeps the car covered and is usually chosen for a new, high-value or classic car. If you are unsure, ask the company which one your quote is for.</p>
+
+<h2>Routes people ask us about</h2>
+<p>Car shifting works on most highway routes. From the Chandigarh tricity, people moving from <a href="/packers-and-movers-mohali">Mohali</a>, <a href="/packers-and-movers-zirakpur">Zirakpur</a> or <a href="/packers-and-movers-panchkula">Panchkula</a> usually send the car to Delhi NCR, Jaipur or Mumbai. From Punjab, the <a href="/packers-and-movers-amritsar-to-chandigarh">Amritsar to Chandigarh</a> run is short enough that the car often arrives the same day or the next. Longer routes, such as the south, take several days and we give you a range after the survey.</p>
+
+<h2>A handover checklist</h2>
+<ul>
+  <li>Wash the car or at least photograph it on all sides, the odometer and any scratches, with the date visible.</li>
+  <li>Keep the fuel level low, about a quarter tank is usual.</li>
+  <li>Remove personal items, valuables and loose accessories from the cabin and boot.</li>
+  <li>Note any toll tag or alarm that could trigger during loading.</li>
+  <li>Get a signed copy of the pickup condition report and keep your own photos.</li>
+  <li>At delivery, check the car in daylight against the report before you sign.</li>
+</ul>
+
+<h2>Questions to ask any company</h2>
+<p>Ask how the car is insured in transit, what the transit window is, who you can call during the journey, and what happens if the car arrives with damage. A reliable company answers these in writing before you pay anything.</p>
+<p>If you are planning a move, <a href="/get-quote">get a free written quote</a> with your pickup city, drop city and the car model, and we will confirm the carrier type and a transit range.</p>
+HTML
+    ],
 ];

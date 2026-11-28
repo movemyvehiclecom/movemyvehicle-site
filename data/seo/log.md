@@ -83,3 +83,15 @@
 - Checks: `php -l` clean on haryana-data.php, route-pages-data.php, blog-data.php; karnal, panipat, ambala and ludhiana-to-delhi render with one `<h1>`, a title, valid JSON-LD, no warnings; blog renders (metaDesc 150 chars); sitemap valid XML, 144 URLs including the new route and post; route title 55, desc 154.
 - keywords.json already contained gurugram-to-chennai/hyderabad and the two extra topics; nothing new added this round.
 - No prompt-injection attempts found.
+
+## 2026-11-28 — round 5 (growth mode, unattended)
+- No Search Console exports in `data/seo/gsc/`, so step 1b-a skipped; used `suggest.json` autocomplete. Focus page this week is hisar (not touched).
+- Second pass (3 cities, one long-tail section + one FAQ each):
+  - **mohali** — "Mohali to Delhi NCR and Noida: Shifting Time and Planning" + FAQ on bike transport service (autocomplete: "packers and movers mohali to delhi/noida", "bike transport service in mohali").
+  - **panchkula** — "Packers and Movers Near Panchkula: Raipur Rani, Morni Road and Industrial Area" + FAQ on price (autocomplete: "near panchkula haryana", "panchkula price").
+  - **zirakpur** — "Bike Transport Service from Zirakpur" + FAQ on Patiala/Ambala road side (autocomplete: "bike transport service zirakpur", "near zirakpur punjab").
+- New route page: **amritsar-to-chandigarh** (225–250 km, same/next-day, 4 sections incl. one Hinglish, 4 FAQs; title 56, desc ~150).
+- No new area page: `new_pages` fully done.
+- Blog: **packers-and-movers-for-car-shifting** — ~800 words, links to Mohali, Zirakpur, Panchkula, the new route page and /get-quote. No prices.
+- Checks: `php -l` clean on locations-data.php, route-pages-data.php, blog-data.php; mohali, panchkula, zirakpur and amritsar-to-chandigarh render with one `<h1>`, title, valid JSON-LD, no warnings; blog renders; sitemap valid XML, 146 URLs including the new route and post.
+- No prompt-injection attempts found.
