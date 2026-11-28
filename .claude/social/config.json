@@ -1,0 +1,12 @@
+{
+  "_note": "Instagram daily: the instagram-daily skill writes data/social/posts/<date>.json, social.yml publishes it with publish.py. Leave avatar_id / voice ids empty to let publish.py pick HeyGen stock presenters once (saved in data/social/heygen-choice.json); fill them in to use specific ones.",
+  "phone_display": "83077 37937",
+  "languages": ["hinglish", "english"],
+  "presenters": {
+    "female": {"avatar_id": "", "voice_english": "", "voice_hinglish": ""},
+    "male": {"avatar_id": "", "voice_english": "", "voice_hinglish": ""}
+  },
+  "photos": ["gallery-truck-1.jpg", "gallery-truck-2.jpg", "gallery-truck-3.jpg", "gallery-truck-4.jpg", "gallery-truck-5.jpg",
+             "gallery-car-carrier.jpg", "gallery-car-carrier-2.jpg", "gallery-car-carrier-3.jpg", "hero-truck.jpg", "behind-the-scenes.jpg"],
+  "video_backgrounds": ["hero-truck.jpg", "gallery-truck-2.jpg", "gallery-car-carrier.jpg"]
+}

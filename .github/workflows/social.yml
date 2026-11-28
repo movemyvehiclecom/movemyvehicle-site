@@ -1,0 +1,49 @@
+# Instagram daily: publishes data/social/posts/<date>.json (written each morning by the instagram-daily
+# cloud task) as one image post + one AI-presenter Reel. Runs when a post file is pushed, plus a daily
+# fallback that retries anything left unpublished. Needs secrets HEYGEN_API_KEY, IG_USER_ID, IG_ACCESS_TOKEN
+# (and the FTP ones the deploy already uses); until they exist it does nothing.
+name: Instagram daily post
+on:
+  push:
+    branches: [main]
+    paths: ["data/social/posts/**"]
+  schedule:
+    - cron: "30 7 * * *"   # 13:00 IST fallback
+  workflow_dispatch:
+concurrency:
+  group: social
+permissions:
+  contents: write
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    env:
+      HEYGEN_API_KEY: ${{ secrets.HEYGEN_API_KEY }}
+      IG_USER_ID: ${{ secrets.IG_USER_ID }}
+      IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+      IG_API_BASE: ${{ secrets.IG_API_BASE }}
+      FTP_HOST: ${{ secrets.FTP_HOST }}
+      FTP_USER: ${{ secrets.FTP_USER }}
+      FTP_PASS: ${{ secrets.FTP_PASS }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Secrets present?
+        id: ready
+        run: |
+          if [ -z "$HEYGEN_API_KEY" ] || [ -z "$IG_USER_ID" ] || [ -z "$IG_ACCESS_TOKEN" ]; then
+            echo "::notice::Instagram/HeyGen secrets not set yet; nothing posted."; echo "go=no" >> "$GITHUB_OUTPUT"
+          else echo "go=yes" >> "$GITHUB_OUTPUT"; fi
+      - if: steps.ready.outputs.go == 'yes'
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-noto-core fonts-noto-color-emoji >/dev/null
+      - if: steps.ready.outputs.go == 'yes'
+        run: python3 .claude/social/publish.py
+      - name: Save publish status
+        if: always() && steps.ready.outputs.go == 'yes'
+        run: |
+          git config user.name "mmv-social-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add data/social
+          git diff --cached --quiet && exit 0
+          git commit -m "Instagram post status $(date +%F)"
+          git pull --rebase origin main && git push origin HEAD:main
