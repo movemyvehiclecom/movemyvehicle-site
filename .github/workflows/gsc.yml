@@ -1,0 +1,40 @@
+# Pulls Search Console data every morning for the SEO agents (before the 09:00 IST round); saved only while the repo is private.
+# Needs the repository secret GSC_SA_JSON (service-account key added as a user in Search Console).
+name: Search Console data
+on:
+  schedule:
+    - cron: "30 0 * * *"   # 06:00 IST
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [".claude/seo-agent/gsc.py", ".github/workflows/gsc.yml"]
+concurrency:
+  group: gsc
+permissions:
+  contents: write
+jobs:
+  gsc:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - name: Pull Search Console data
+        env:
+          GSC_SA_JSON: ${{ secrets.GSC_SA_JSON }}
+        run: |
+          if [ -z "$GSC_SA_JSON" ]; then echo "::notice::GSC_SA_JSON secret not set yet; skipping."; exit 0; fi
+          pip install -q google-auth requests
+          python3 .claude/seo-agent/gsc.py
+          if [ "${{ github.event.repository.private }}" != "true" ]; then
+            echo "::warning::Repository is public, so the Search Console data was checked but not saved. Make the repo private."
+            rm -rf data/seo/gsc
+          fi
+      - name: Commit if changed
+        run: |
+          git config user.name "mmv-seo-bot"
+          git config user.email "actions@users.noreply.github.com"
+          [ -d data/seo/gsc ] || exit 0
+          git add data/seo/gsc
+          git diff --cached --quiet && exit 0
+          git commit -m "Search Console data $(date -u +%F)"
+          git pull --rebase origin main && git push origin HEAD:main

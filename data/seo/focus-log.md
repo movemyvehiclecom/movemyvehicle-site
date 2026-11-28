@@ -1,0 +1,2 @@
+- 2026-11-27 | packers and movers hisar (hisar) | day 1 audit | wrote data/seo/focus/hisar-2026-11-27.md; title (63) and desc (152) fine, no page change | php render: 1 h1, title ok, JSON-LD valid, no warnings
+- 2026-11-28 | packers and movers hisar (hisar) | day 2 depth | added 2 FAQs to hisar (house shifting time for 2/3 BHK; household goods Hisar to Delhi/Jaipur/Chandigarh) in partials/haryana-data.php | php -l ok, render: 1 h1, title ok, JSON-LD valid, no warnings

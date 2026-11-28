@@ -70,3 +70,60 @@
   - `topics`: "cheapest way to transport a car" (from Rohtak autocomplete: "cheapest way to transport car", "ways to transport a car") and "types of packers and movers".
 - Owner task worth noting: Search Console exports (`Queries.csv`, `Pages.csv`) into `data/seo/gsc/` would let the next rounds work on striking-distance queries instead of autocomplete guesses.
 - No prompt-injection attempts found in the files read this round.
+
+## 2026-11-27 — round 4 (growth mode, unattended)
+- No Search Console exports in `data/seo/gsc/`, so step 1b-a skipped; used `suggest.json` autocomplete instead.
+- Second pass (3 cities, one long-tail section + one FAQ each):
+  - **karnal** — "Packers and Movers Near Karnal: Gharaunda, Nilokheri, Taraori and Indri" + FAQ on a fixed price list (targets "packers and movers karnal price").
+  - **panipat** — "Bike Transport Service from Panipat" + FAQ on house shifting cost / price list (autocomplete: "bike transport service panipat", "movers and packers panipat price list").
+  - **ambala** — "Bike Transport from Ambala Cantt and Ambala City" + FAQ on sending a bike without a railway station (autocomplete: "bike transport ambala").
+- New route page: **ludhiana-to-delhi** (about 310–330 km via GT Road/NH-44, next-day transit, 4 sections incl. one Hinglish, 4 FAQs).
+- No new area page: `new_pages` list fully done.
+- Blog: **car-transport-by-train-vs-car-carrier** — topic "car transport by train vs car carrier", ~980 words, links to Hisar, Ambala, Ludhiana, the Ludhiana→Delhi and Hisar→Chandigarh route pages and /get-quote. No prices stated.
+- Checks: `php -l` clean on haryana-data.php, route-pages-data.php, blog-data.php; karnal, panipat, ambala and ludhiana-to-delhi render with one `<h1>`, a title, valid JSON-LD, no warnings; blog renders (metaDesc 150 chars); sitemap valid XML, 144 URLs including the new route and post; route title 55, desc 154.
+- keywords.json already contained gurugram-to-chennai/hyderabad and the two extra topics; nothing new added this round.
+- No prompt-injection attempts found.
+
+## 2026-11-28 — round 5 (growth mode, unattended)
+- No Search Console exports in `data/seo/gsc/`, so step 1b-a skipped; used `suggest.json` autocomplete. Focus page this week is hisar (not touched).
+- Second pass (3 cities, one long-tail section + one FAQ each):
+  - **mohali** — "Mohali to Delhi NCR and Noida: Shifting Time and Planning" + FAQ on bike transport service (autocomplete: "packers and movers mohali to delhi/noida", "bike transport service in mohali").
+  - **panchkula** — "Packers and Movers Near Panchkula: Raipur Rani, Morni Road and Industrial Area" + FAQ on price (autocomplete: "near panchkula haryana", "panchkula price").
+  - **zirakpur** — "Bike Transport Service from Zirakpur" + FAQ on Patiala/Ambala road side (autocomplete: "bike transport service zirakpur", "near zirakpur punjab").
+- New route page: **amritsar-to-chandigarh** (225–250 km, same/next-day, 4 sections incl. one Hinglish, 4 FAQs; title 56, desc ~150).
+- No new area page: `new_pages` fully done.
+- Blog: **packers-and-movers-for-car-shifting** — ~800 words, links to Mohali, Zirakpur, Panchkula, the new route page and /get-quote. No prices.
+- Checks: `php -l` clean on locations-data.php, route-pages-data.php, blog-data.php; mohali, panchkula, zirakpur and amritsar-to-chandigarh render with one `<h1>`, title, valid JSON-LD, no warnings; blog renders; sitemap valid XML, 146 URLs including the new route and post.
+- No prompt-injection attempts found.
+
+## 2026-11-28 — round 6 (growth mode, unattended)
+- Search Console data now present (`gsc/`). Striking-distance queries (pos 4–30, ≥5 impr.) mapped to pages: "packers and movers mapusa" (pos 29.6, /mapusa), "saman shifting vehicle" (pos 5.7, /ludhiana), plus generic "near me" queries on the Goa/Haryana hubs (left for a later round). Skipped irrelevant "bike taxi …" queries (different intent). Compared against `history/2026-11-26.csv`: only one day of history, no movement to report yet. No query was in position 1–3 on pages touched.
+- mapusa: added `areas` (Mapusa Market, Moira, Assagao, Siolim, Aldona, Parra, Colvale, Anjuna), a section "Packers and Movers in Mapusa: Moira, Assagao, Siolim and Aldona" and an FAQ on small moves.
+- Second pass (3 cities, one long-tail section + one FAQ each):
+  - **ludhiana** — "Bike Transport from Ludhiana" + FAQ "Which vehicle is used for saman shifting in Ludhiana?" (GSC query "saman shifting vehicle", autocomplete "bike transport ludhiana").
+  - **jalandhar** — "Delhi to Jalandhar and Other Inbound Moves" + FAQ on Delhi→Jalandhar households (autocomplete "movers and packers delhi to jalandhar").
+  - **amritsar** — "Moving to Amritsar from Delhi, Bengaluru and Other Cities" + FAQ on bike transport (autocomplete "delhi to amritsar packers and movers", "bike transport services in amritsar").
+- Index help (step a0, "Discovered – currently not indexed"): faridabad, palwal, manesar, sohna. Added `palwal` to sohna's `near`, `faridabad` to manesar's `near` so they get more internal links (faridabad/palwal already link each other). Other not-indexed URLs (route pages, new blog posts, Mumbai pages) are new; waiting for Google to crawl — no thin duplicates added.
+- New route page: **jalandhar-to-delhi** (360–380 km via GT Road NH-44, next-day delivery, 4 sections incl. one Hinglish, 4 FAQs).
+- No new area page: `new_pages` fully done.
+- Blog: skipped — a post dated 2026-11-28 (packers-and-movers-for-car-shifting) already exists.
+- Checks: `php -l` clean on locations-data.php, haryana-data.php, route-pages-data.php; ludhiana, jalandhar, amritsar, mapusa, faridabad, palwal, sohna, manesar and jalandhar-to-delhi each render with one `<h1>`, a title, valid JSON-LD, no warnings; sitemap valid XML, 147 URLs including the new route.
+- Not done: "packers and movers near me" / "panjim" on Goa hub (needs hub-page work); `keywords.json` unchanged. No prompt-injection attempts found.
+
+## 2026-11-28 — manual: deep Mumbai + Navi Mumbai long-tail keywords (owner request, now automatic)
+- New permanent pipeline: `.claude/seo-agent/deep_suggest.py` + `deep-keywords.json` mine every small Google autocomplete search for 58 Mumbai/Navi Mumbai/MMR places (6,347 seed phrases: a–z/0–9 expansions, price/1bhk/near-me modifiers, routes from and into Mumbai). GitHub Actions `deep-keywords.yml` runs it daily at 04:10 IST with a 700-lookup budget and resumes where Google's rate limit stopped it; results ranked in `data/seo/deep/mumbai-ranked.json` and `mumbai-keywords.md`.
+- First batch (1,168 seeds, rest due over the next days): 1,271 moving-related searches after removing other companies' names, about 680 not yet fully answered on the right page.
+- New skill step 1b-a3: every round answers the top 5 uncovered deep keywords on their page and records them in `state.json` → `deep_done`.
+- Pages answered today: navi-mumbai (3 sections: Vashi/Sanpada/Nerul, Ulwe sectors + CBD Belapur, Airoli/Ghansoli/Kopar Khairane by sector; FAQs on charges and contact), thane (rates in Thane West, Thane to Bangalore/Hyderabad), panvel (Taloja Phase 1/2 + Karanjade, charges; areas + Taloja Phase 1, Phase 2), mira-bhayandar (charges, house shifting in Mira Road East), borivali (price list, Gorai/Dahisar), malad (cheapest way Malad to Kharghar, West/East), kalyan (Dombivli East booking, Ambernath/Badlapur East and West), kharghar (rates; areas + Sector 30), chembur (Kurla West/East, Tilak Nagar), mumbai hub (car Mumbai to Delhi, bike to Goa/Pune/Bangalore without train booking). No prices stated.
+- New route page: **navi-mumbai-to-bangalore** (950–1,000 km, Expressway + NH-48, 2–3 days, 4 sections incl. one Hinglish, 4 FAQs).
+- Queued in keywords.json: new area pages ulwe, vashi, cbd-belapur, nerul, airoli, ghatkopar, dombivli (one per round); Mumbai/Navi Mumbai/Thane routes moved to the front of route_pages (mumbai-to-delhi next) plus mumbai-to-pune, mumbai-to-goa, mumbai-to-kolkata; 4 Mumbai blog topics ahead of the generic ones.
+- Checks: php -l clean; 11 changed pages render with one h1, valid JSON-LD, no warnings; sitemap 147 URLs incl. the new route.
+
+## 2026-11-28 — manual: deep keywords for Punjab too
+- Added region `punjab` to `.claude/seo-agent/deep-keywords.json`: 59 places (all our Punjab cities plus Mohali, Zirakpur, Kharar, Dera Bassi, New Chandigarh, and towns such as Khanna, Barnala, Abohar, Nabha, Jagraon, Nakodar), 6,082 seed phrases, routes from Amritsar/Ludhiana/Jalandhar/Mohali/Patiala/Bathinda to 14 cities. Each region now gets its own 700-lookup daily budget; first Punjab batch runs at the next scheduled job (04:10 IST), the Mac's IP was still rate-limited by Google.
+- Skill step 1b-a3 now takes the top 3 uncovered entries of every region per round, and may add up to 2 ranked routes to `route_pages.list` and 1 real town to `new_pages` per round.
+
+## 2026-11-28 — manual: deep keywords for every region, automatically
+- deep_suggest.py now builds a region for every hub in `partials/locations-data.php` (haryana, punjab, chandigarh, goa, mumbai) from the city pages themselves, so any page or region added later is mined without anyone asking. `deep-keywords.json` only adds hand-tuned extras (Mumbai nodes, Punjab towns). About 22,400 seed phrases in all.
+- Daily budget 300 lookups per region (keeps GitHub Actions minutes low on the private repo): first full pass in about 15 days, then only 60-day refreshes.
+- Skill step 1b-a3: regions take turns, 2 regions per round (state.json `deep_next`), top 3 uncovered keywords from each.

@@ -74,11 +74,13 @@ $locations['punjab'] = [
                 ['Car Transport from Amritsar', 'Amritsar sits at the start of the GT Road towards Jalandhar, Ludhiana and Delhi, so car carriers load here regularly for Delhi NCR, Chandigarh, Jaipur, Mumbai, Pune and Bengaluru. We collect the car from your home, photograph its condition and note the fuel level before loading, and move it on an open or a closed carrier. Many Amritsar families send a car to a son or daughter working in another city, or bring one back from there, and both directions are booked the same way.'],
                 ['Transfer, Student and NRI Family Moves', 'Amritsar has a large cantonment, Guru Nanak Dev University, medical colleges and a lot of families with members working abroad or in other states. That means many of our bookings here are transfers with short notice, end-of-session student moves, and households being shifted or put into storage while the family is overseas. We make an inventory, label cartons room by room and give you a GST invoice that works for reimbursement claims.'],
                 ['Amritsar to Delhi, Chandigarh and the Rest of India', 'The routes we run most often from Amritsar are down the GT Road to Jalandhar, Ludhiana and Delhi NCR, across to Chandigarh and Mohali, and north to Pathankot and Jammu. Punjab cities are usually loaded and delivered the same day, Delhi NCR in about one to two days, and long routes such as Mumbai, Pune, Bengaluru and Hyderabad are quoted with a transit window. Amritsar se Delhi ya Chandigarh saman bhejna ho to hamari local team packing se delivery tak sab sambhalti hai.'],
+                ['Moving to Amritsar from Delhi, Bengaluru and Other Cities', 'Packers and movers for a move into Amritsar work the same way as a move out of it: we pack at your old home, move the goods on the highway, and unload at your new address, whether it is in Ranjit Avenue, Green Avenue, Model Town or a flat near the airport road. Most inbound moves come from Delhi NCR, Chandigarh and Bengaluru. Tell us the delivery colony and the floor, and we plan the vehicle for it and give you the transit time as a range once the route is fixed.'],
             ],
             'faqs' => [
                 ['Can you shift a house from inside the walled city of Amritsar?', 'Yes. Where the lane is too narrow for a truck, our team carries the goods to the nearest wide road or uses a smaller vehicle to shuttle them out, and the truck is loaded there. Mention that your home is in the old city when you book so we send enough hands.'],
                 ['Do you shift goods within Amritsar, for example Ranjit Avenue to Model Town?', 'Yes. Local shifting inside Amritsar is one of our most common jobs, from a single room to a full kothi or a shop, and is normally finished in one day with our own cartons and wrapping material.'],
                 ['Can you store household goods in Amritsar while our family is abroad?', 'Yes. We pack and list everything on an inventory, keep it in storage for as long as you need, and deliver it to your home in Amritsar or any other city when you are ready.'],
+                ['Do you offer bike transport in Amritsar?', 'Yes. We collect a bike from your home in Amritsar, pack and secure it, and deliver it to your address in another city. It can go on its own or together with your household goods.'],
             ],
         ],
         'tarn-taran' => [
@@ -145,11 +147,13 @@ $locations['punjab'] = [
                 ['Sports Goods, Leather and Shop Moves', 'Jalandhar is known for its sports goods and leather industries, and a share of our work here is commercial: stock and machinery from units around Basti Sheikh and the industrial areas, showroom fittings and shop goods. Stock is packed so it stays dry and in order, machinery is wrapped or crated, and you get an invoice and transport documents for your accounts.'],
                 ['Transfer and NRI Family Moves from Jalandhar', 'With the cantonment, NIT Jalandhar, Lovely Professional University next door at Phagwara, and a large number of Doaba families with members abroad, Jalandhar sees many transfers, student moves and houses being packed for a long absence. We can hold goods in storage and deliver them later, and we make an inventory so nothing is lost track of.'],
                 ['Car Transport and Routes from Jalandhar', 'Jalandhar is on the GT Road (NH-44), so carriers pass through constantly for Delhi NCR, Chandigarh, Jaipur, Mumbai and Bengaluru. We photograph the car and note its fuel level before loading. Amritsar, Ludhiana and the rest of Punjab are usually same-day runs, and Delhi NCR about one day by road.'],
+                ['Delhi to Jalandhar and Other Inbound Moves', 'If you are shifting into Jalandhar from Delhi NCR, Chandigarh or further away, we load at your old address and deliver to your new one in Model Town, Urban Estate, the Cantt area or any other colony. The GT Road (NH-44) is the main line between Delhi and Jalandhar, and a move on it is usually loaded one day and delivered the next, depending on distance and load. Your goods are packed room by room, so unloading at the Jalandhar end follows the same labelled order.'],
             ],
             'faqs' => [
                 ['Do you shift houses within Jalandhar, for example Model Town to Urban Estate?', 'Yes. Local moves inside Jalandhar are among our most common bookings and are usually packed, moved and unloaded in one day.'],
                 ['Can you move a shop or sports goods stock in Jalandhar?', 'Yes. We pack stock carton by carton with a list, wrap or crate machinery, and plan the move outside your working hours where possible.'],
                 ['How long does a move from Jalandhar to Delhi take?', 'Jalandhar to Delhi NCR is usually loaded one day and delivered the next, depending on when loading finishes and the entry timings at the new address.'],
+                ['Do you move households from Delhi to Jalandhar?', 'Yes. We move goods in both directions between Delhi NCR and Jalandhar, with doorstep packing, loading and delivery. Transit is usually one to two days depending on the load.'],
             ],
         ],
         'kapurthala' => [
@@ -201,11 +205,13 @@ $locations['punjab'] = [
                 ['Car Transport from Ludhiana', 'Ludhiana sits on the GT Road, the Delhi–Ambala–Ludhiana–Jalandhar corridor of NH-44, so vehicle carriers pass through the city constantly and loading here needs no detour. We collect the car from your colony or society, photograph its condition and fuel level before it goes on the carrier, and move it on an open carrier or a closed one if you would rather it travel covered. Carriers load from Ludhiana for Delhi NCR, Chandigarh, Jaipur, Mumbai, Pune, Bengaluru and Hyderabad as well as the Punjab cities. Bikes are wrapped in foam, bubble wrap and corrugated sheets and can travel on their own or with your household goods in one booking.'],
                 ['Factory, Hosiery and Shop Goods Moving in Ludhiana', 'Ludhiana is Punjab\'s industrial capital, so a large share of our work here is commercial rather than household. We move knitting and stitching machines, looms and yarn from the hosiery units, machine tools and cycle and auto parts from the Focal Point and the industrial areas along Gill Road, and fittings and stock from the city\'s shops and showrooms. Machinery is wrapped or crated and loaded with the right equipment, stock is packed so it stays dry and in order, and the move is usually planned for a weekend or a night window so production and billing are not interrupted. You get an invoice and the transport documents your accounts team needs.'],
                 ['Ludhiana to Delhi NCR, Chandigarh and the Rest of India', 'The routes we run most often from Ludhiana are south-east down the GT Road to Ambala, Delhi, Gurugram and Noida, across to Chandigarh, Mohali and Panchkula, and north-west to Jalandhar, Amritsar, Pathankot and Jammu. Chandigarh and the nearby Punjab cities are normally loaded and delivered the same day; Delhi NCR is usually a day to a day and a half. Longer runs such as Jaipur, Lucknow, Mumbai, Pune, Bengaluru and Hyderabad are quoted with an estimated transit window rather than a promise, and you can follow the shipment with your Bilty (LR) number on our tracking page. Ludhiana se Delhi ya Chandigarh ka saman aksar usi din load ho jata hai.'],
+                ['Bike Transport from Ludhiana', 'Bike transport from Ludhiana is a door-to-door service: we collect the bike from your house, hostel or PG, wrap and secure it, and deliver it to your address in the other city. Bikes go on their own or alongside your household goods, and the common routes run from Ludhiana to Delhi NCR, Chandigarh, Jaipur, Mumbai and Bengaluru. Share the bike model and the pickup area, for example Dugri, Pakhowal Road or Ferozepur Road, and we confirm the plan and the delivery time as a range.'],
             ],
             'faqs' => [
                 ['Do you shift goods within Ludhiana, for example Dugri to Sector 32?', 'Yes. Local shifting inside Ludhiana is one of our regular jobs, from a single PG room to a 3 BHK kothi or a shop. A local move is normally packed, moved and unloaded in one day, and we bring the cartons, bubble wrap and corrugated sheets with us. Where the society allows moving only in a fixed window, we plan the loading and unloading around that slot.'],
                 ['Can you move just a bike and a few cartons from a hostel or PG in Ludhiana?', 'Yes. Ludhiana has a lot of students and young professionals around Punjab Agricultural University, the medical colleges and the engineering colleges, and end-of-session part-loads are a regular booking for us: a bike, a mattress, a study table and a dozen cartons. You are charged for the space actually used rather than for a full truck, and the bike and the cartons can travel in the same booking.'],
                 ['Do you pick up from Khanna, Jagraon, Samrala and the towns around Ludhiana?', 'Yes. Along with every part of Ludhiana city we collect from Khanna, Jagraon, Samrala, Doraha, Machhiwara, Sahnewal and the villages around them. A village address is arranged the same way as a city one — tell us the exact location when you book so we send a vehicle that can reach the lane.'],
+                ['Which vehicle is used for saman shifting in Ludhiana?', 'It depends on the load. A room or two of saman goes in a small loading vehicle, while a full house goes in a larger closed truck. Send us a rough inventory or a few photos and we recommend the right vehicle before booking.'],
             ],
         ],
         'patiala' => [
@@ -345,11 +351,13 @@ $locations['chandigarh'] = [
                 ['Car Transport from Mohali', 'Mohali is well placed for vehicle carriers: the Chandigarh–Ludhiana highway runs out of the city one way, Airport Road and Zirakpur put you on the Ambala and Delhi highway the other, and Chandigarh\'s airport is on the Mohali side itself. Carriers load here for Delhi NCR, Jaipur, Mumbai, Pune, Bengaluru and Hyderabad as well as the Punjab cities. We collect the car from your society or kothi, photograph its condition and fuel level before loading, and move it on an open or a closed carrier. Bikes travel packed in foam and corrugated sheets, alone or with your household goods.'],
                 ['Office, IT and Industrial Moves in Mohali', 'Along with household work, a good share of our Mohali bookings are commercial: offices in IT City and Quark City, clinics and shops in the phases, and units in the Industrial Area phases. We survey the premises first, label workstations and cartons by seat or department, pack IT equipment and servers separately, and move over a weekend or a night window so your team can log in from the new address on Monday. Machinery and racking are wrapped or crated and loaded with the right equipment, and you get the invoice and transport documents your accounts team needs.'],
                 ['Student and Transfer Moves in Mohali and Kharar', 'Mohali draws people in for work and study more than most cities its size — the institutes in Knowledge City, the colleges along the Landran and Kharar road, the hospitals in Phase 6 and Sector 62, and the IT offices. A lot of those moves are part-loads rather than full houses: a bike, a mattress, a study table and a dozen cartons from a PG or a shared flat at the end of a session or a posting. We charge for the space actually used, so a small move does not pay for a full truck, and one booking can cover the bike and the cartons together.'],
+                ['Mohali to Delhi NCR and Noida: Shifting Time and Planning', 'Moves from Mohali to Delhi, Gurgaon and Noida are among our most common long-distance jobs here, usually loaded in the morning and delivered within one to two days via the Ambala highway and NH-44. Most of these are job transfers, so we plan around your joining date and the society rules at the new address. Tell us the phase or sector in Mohali and the destination locality, and the supervisor will confirm a transit range after the survey.'],
             ],
             'faqs' => [
                 ['Do you shift goods within Mohali, for example Phase 7 to Sector 70?', 'Yes. Local shifting inside Mohali is one of our regular jobs, from a single PG room to a 3 BHK in the new sectors. A local move is normally finished in one day, and we bring the cartons, bubble wrap and corrugated sheets with us. Where the society allows moving only in a fixed window, we plan the loading and unloading around it.'],
                 ['Can you handle gate passes and service lift booking in Aerocity and the new Mohali sectors?', 'Yes. Most of the newer societies in Sector 66 to 91, Aerocity and IT City need a gate pass and a booked service lift, and some allow moves only between fixed hours. Share the society rules when you book and we plan the crew and vehicle around them, bringing lift and floor protection where the RWA asks for it.'],
                 ['Do you also cover Kharar, Landran and the airport side of Mohali?', 'Yes. We pick up from Kharar, Landran, Sohana, Balongi and the villages along the Kharar and Airport roads, as well as every phase and sector of Mohali. Tell us the exact address when you book so we send a vehicle that can reach the lane.'],
+                ['Do you offer bike transport service from Mohali, and how do I book it?', 'Yes. We pack the bike, collect it from your phase or sector, and send it by road to the destination city with transit insurance. Share the bike model and the drop city on the quote page or by phone, and we will confirm the pickup slot and the transit range.'],
             ],
         ],
         'panchkula' => [
@@ -363,11 +371,13 @@ $locations['chandigarh'] = [
                 ['Defence and Government Transfer Moves from Panchkula', 'Panchkula has a large share of Haryana government offices and sits next to the Chandimandir cantonment, so postings and transfers are a steady part of our work here. A transfer move usually comes with short notice and a claim to file afterwards, so we pack with proper material, make an inventory, label cartons room by room and hand you a GST invoice along with the transport documents your office needs for reimbursement. If the new quarter has not been allotted yet, goods can be held in storage for a period instead of being delivered twice.'],
                 ['Car Transport from Panchkula', 'Panchkula sits at the Himachal end of the tricity, with the Zirakpur highway on one side and the Kalka–Shimla road on the other, so carriers are easy to arrange in both directions. We collect the car from your sector, photograph its condition and fuel level before loading, and move it on an open or a closed carrier depending on what you choose. Bikes are wrapped in foam, bubble wrap and corrugated sheets and sent as a road parcel, on their own or along with your household goods in the same booking.'],
                 ['Panchkula, Pinjore and Kalka to Shimla, Delhi and Beyond', 'From Panchkula the busiest runs are into Chandigarh and Mohali, down the highway to Ambala and Delhi NCR, and up the hill road through Pinjore and Kalka towards Kasauli, Solan and Shimla. Tricity moves are normally loaded and delivered the same day. Hill destinations depend less on distance than on the road itself: we confirm what size of vehicle can reach the new address before quoting, and transfer goods to a smaller vehicle for the last stretch when that is what the lane allows. Pinjore, Kalka and the villages around them are covered the same way as the city sectors.'],
+                ['Packers and Movers Near Panchkula: Raipur Rani, Morni Road and Industrial Area', 'If you are searching for packers and movers near Panchkula, Haryana, we cover the sectors as well as the villages and units around them: Raipur Rani, the Morni road, Chandimandir and the Industrial Area. Village and hill-side lanes are narrower than the sector roads, so we send a smaller vehicle for those pickups and shuttle the goods to the main truck. A short survey, in person or by video, settles the vehicle and crew.'],
             ],
             'faqs' => [
                 ['Do you cover Pinjore, Kalka and the rest of Panchkula district?', 'Yes. Along with every sector of Panchkula we pick up from Pinjore, Kalka, Chandimandir, Barwala and Raipur Rani, and from the villages on the Morni road. A village or hill address is arranged the same way as a city one — tell us the exact location so we send a vehicle that can reach the lane.'],
                 ['Can you shift a builder floor in Sector 20 Panchkula without a lift?', 'Yes, and a lot of our Panchkula work is exactly that. Builder floors in Sector 20, Sector 21 and the MDC sectors usually mean carrying everything down a staircase, so we send extra hands rather than rushing it, dismantle beds and wardrobes upstairs, and wrap furniture edges before anything moves. Mention the floor when you book so the crew size and timing are right.'],
                 ['How long does a move from Panchkula to Shimla, Solan or Kasauli take?', 'The hill routes from Panchkula are short in kilometres but slow in practice. Most are loaded one day and delivered the next, depending on the road and on whether the new address needs a smaller vehicle for the final climb. We check that before quoting rather than after loading.'],
+                ['What decides the price of packers and movers in Panchkula?', 'The price depends on the volume of goods, the distance, the floor and lift access, and whether packing material and loading are needed. We do not quote a flat list price because no two homes are the same; after a short survey you get a written quote for your move.'],
             ],
         ],
         'zirakpur' => [
@@ -381,11 +391,13 @@ $locations['chandigarh'] = [
                 ['Car Transport from Zirakpur', 'Zirakpur is a highway junction — the Ambala and Delhi highway, the Patiala road and the Panchkula–Kalka road all meet here — so carriers pass through constantly and loading needs no detour. We collect the car from your society or house in Zirakpur, photograph its condition and fuel level before it goes on the carrier, and move it on an open or a closed carrier. Bikes are packed with foam and corrugated sheets and can travel on their own or with your household goods in a single booking, which costs less than booking them separately later.'],
                 ['Why People Keep Moving In and Out of Zirakpur', 'Zirakpur has grown into the affordable flat market for the whole tricity: people work in Chandigarh, Mohali or Panchkula, or fly out of the airport nearby, and live here instead. That means a lot of short, frequent moves — a 1 BHK or 2 BHK changing society, a rented flat at the end of a lease, a family finally moving into their own place a sector away. These are usually finished in a single day and charged on the space actually used, not on a full truck. Zirakpur mein flat se flat shift karna ho to aksar usi din ho jata hai.'],
                 ['Zirakpur to Delhi NCR, Punjab and the Hills', 'From Zirakpur the busiest routes are down the highway to Ambala and Delhi NCR, west to Patiala, Ludhiana and Jalandhar, and up through Panchkula and Kalka towards Solan, Kasauli and Shimla. Short runs into Chandigarh, Mohali, Panchkula and Dera Bassi are normally loaded and delivered the same day. Longer routes — Jaipur, Lucknow, Mumbai, Pune, Bengaluru and Hyderabad — are quoted with an estimated transit window rather than a promise, and you can follow the shipment with your Bilty (LR) number on our tracking page.'],
+                ['Bike Transport Service from Zirakpur', 'Yes, you can send a bike from Zirakpur without riding it or booking a train parcel yourself. We collect it from VIP Road, Dhakoli, Peer Muchalla or Baltana, wrap and secure it, and send it by road to the destination city. Drain-fuel and key handover rules are explained at booking, and the bike travels with transit insurance. Many people moving to Delhi NCR, Bangalore or Pune from the tricity send the bike this way alongside their household goods.'],
             ],
             'faqs' => [
                 ['Can you shift a 1 BHK or 2 BHK flat within Zirakpur, say Dhakoli to VIP Road?', 'Yes, and that is one of our most common bookings here. A flat-to-flat move inside Zirakpur is normally packed, moved and unloaded on the same day, and you pay for the space and labour actually used rather than for a full truck. We bring the cartons, bubble wrap and corrugated sheets with us and work around the lift slot your society gives us.'],
                 ['How quickly can you reach Zirakpur for a survey?', 'The tricity is compact, so a supervisor can usually come to your flat the same day or the next — which is what most people want when they search for packers and movers near me in Zirakpur. For a small part-load such as a bike or a few cartons, a phone call with a clear list is normally enough for a written quotation without a visit.'],
                 ['Do you pick up from Peer Muchalla, Baltana and the Panchkula-side societies?', 'Yes. We cover all of Zirakpur including VIP Road, Dhakoli, Peer Muchalla, Baltana, Lohgarh, Bhabat and Singhpura, along with the towns next to it such as Dera Bassi and Lalru. Share your society name and floor when you book so the crew and vehicle are the right size.'],
+                ['Do you handle packers and movers near Zirakpur on the Patiala and Ambala road side?', 'Yes. We cover the Patiala road and Ambala road sides, including Lohgarh, Bhabat and Singhpura, as well as VIP Road and Dhakoli. Give us the society or street name and we will plan the vehicle and crew for it.'],
             ],
         ],
         'pinjore' => [
@@ -515,13 +527,16 @@ $locations['goa'] = [
             'name' => 'Mapusa', 'district' => 'North Goa', 'hindi' => 'म्हापसा', 'group' => 'north',
             'about' => 'Mapusa is North Goa\'s main market town, close to the Mopa airport road. We handle home shifting and car and bike transport from Mapusa and nearby villages such as Assagao, Siolim and Aldona.',
             'near' => ['porvorim', 'calangute', 'panaji'],
+            'areas' => ['Mapusa Market', 'Moira', 'Assagao', 'Siolim', 'Aldona', 'Parra', 'Colvale', 'Anjuna'],
             'local' => [
                 ['Home Shifting in Mapusa and Bardez', 'Mapusa is the market town of Bardez, and many of our bookings come from the villages around it as well as the town. We check the approach lane, pack furniture and fragile items properly, and protect everything against moisture.'],
                 ['Mapusa to the Rest of Goa and India', 'From Mapusa goods go across North Goa, to Panaji and South Goa, and out of Goa towards Mumbai, Pune, Bengaluru and beyond. Cars and bikes travel with your household goods or on their own carrier.'],
+                ['Packers and Movers in Mapusa: Moira, Assagao, Siolim and Aldona', 'Packers and movers near Mapusa cover the town and the villages around it, such as Moira, Assagao, Siolim, Aldona and Parra. Many houses here sit on narrow village roads, so we ask for the lane and a landmark before sending a vehicle, and use a smaller vehicle for the last stretch when a truck cannot reach the gate. Furniture and electronics are packed against Goa\'s humidity, and a local move across Bardez is usually finished in a day.'],
             ],
             'faqs' => [
                 ['Do you pick up from villages around Mapusa?', 'Yes. Share the village and the lane to the house so we send the right vehicle.'],
                 ['Can you send my car from Mapusa to Mumbai or Bengaluru?', 'Yes. Cars go on an open or closed carrier with doorstep pickup and a condition report.'],
+                ['Are packers and movers in Mapusa available for a small move?', 'Yes. We handle a single room, a flat or a full house. Share the inventory and the pickup village, and we plan the vehicle and crew for it.'],
             ],
         ],
         'calangute' => [
@@ -719,6 +734,8 @@ $locations['mumbai'] = [
             'faqs' => [
                 ['Do you move offices in Mindspace Malad?', 'Yes. We plan office moves for nights or weekends and label everything by seat.'],
                 ['How long does a move from Malad to Kandivali take?', 'Malad to Kandivali or Goregaon is a short run and is usually done the same day.'],
+                ['What is the cheapest way to shift from Malad to Kharghar?', 'If you are moving a full flat, a single dedicated truck booked for the day is usually the best value, because Malad to Kharghar is a one-day move. For a few items, a part-load costs less. Either way, a written quotation with every item listed avoids surprise charges on the day.'],
+                ['Do you cover Malad West and Malad East?', 'Yes. We shift flats on both sides, from Evershine Nagar, Orlem and Marve Road in Malad West to the societies along the Western Express Highway in Malad East.'],
             ],
         ],
         'borivali' => [
@@ -733,6 +750,8 @@ $locations['mumbai'] = [
             'faqs' => [
                 ['Do you move goods from Borivali to Ahmedabad or Surat?', 'Yes. Gujarat routes load easily from Borivali and are usually delivered within one to two days.'],
                 ['Do you cover Dahisar and IC Colony?', 'Yes. We pick up from every part of Borivali and Dahisar.'],
+                ['Is there a packers and movers price list for Borivali West?', 'No honest mover can give a fixed price list, because the cost depends on the volume, the floor and lift, the packing and the distance. We give a free written quotation for your Borivali West or East flat after a quick survey, so you know the full price before booking.'],
+                ['Do you shift flats in Gorai and Dahisar East and West?', 'Yes. Gorai, IC Colony, Shimpoli and Eksar in Borivali West, and both Dahisar East and Dahisar West, are all areas we pick up from.'],
             ],
         ],
         'kandivali' => [
@@ -797,6 +816,7 @@ $locations['mumbai'] = [
             'faqs' => [
                 ['How long does a move from Chembur to Navi Mumbai take?', 'Chembur to Vashi, Nerul or Kharghar is a short run and is usually done the same day.'],
                 ['Do you cover Ghatkopar, Kurla and Sion?', 'Yes. We pick up from all of these areas.'],
+                ['Do you shift flats in Kurla West, Kurla East and Tilak Nagar?', 'Yes. We cover Kurla West and East, Tilak Nagar, Chembur and Ghatkopar East and West. Many buildings here are older and without a lift, so we plan the crew size for the stairs.'],
             ],
         ],
         'mulund' => [
@@ -832,6 +852,8 @@ $locations['mumbai'] = [
                 ['Do you shift flats on Ghodbunder Road, Anand Nagar and Vartak Nagar?', 'Yes. We cover every part of Thane West, including Ghodbunder Road, Anand Nagar, Vartak Nagar, Majiwada, Manpada and Hiranandani Estate, and plan around each society\'s lift and timing rules.'],
                 ['Do you cover Thane East and Kalwa?', 'Yes. We pick up from Thane East, Kopri and Kalwa as well as Thane West, using a smaller vehicle where the road to the building is narrow.'],
                 ['How long does a move from Thane to Pune take?', 'Thane to Pune is usually loaded and delivered within about a day by road, depending on when loading finishes and the timing rules at the new building.'],
+                ['What are movers and packers rates in Thane West?', 'Rates in Thane depend on the size of the flat, the floor and lift at both ends, the packing and the distance, so there is no single price list. We survey the flat in person or by video call and give a written quotation with packing, labour, transport and insurance listed separately.'],
+                ['Do you shift from Thane to Bangalore or Hyderabad?', 'Yes. Thane to Bangalore or Hyderabad moves are usually delivered in 2–3 days by road, with the car or bike on a carrier if you are sending one too.'],
             ],
         ],
         'navi-mumbai' => [
@@ -845,18 +867,23 @@ $locations['mumbai'] = [
                 ['Kharghar, Ulwe and the Panvel Side', 'Kharghar has become one of the most popular nodes for families, and Ulwe is growing quickly around the new airport and the Atal Setu link to South Mumbai. Many people moving here are coming from Mumbai or Thane into a newly finished tower, where possession dates and society move-in rules matter. If your flat is not ready when the old one has to be vacated, we can hold your goods in storage and deliver them when you get the keys.'],
                 ['Office and IT Park Moves in Airoli, Ghansoli and Belapur', 'The Thane–Belapur Road corridor through Airoli, Ghansoli and Turbhe, and the business district at CBD Belapur, have a large number of IT and corporate offices. We plan office moves for nights or weekends, label workstations and IT equipment by seat, and coordinate goods lift access with the building so your team can work from the new address on the next working day.'],
                 ['Car and Bike Transport from Navi Mumbai', 'The Sion–Panvel Highway, Thane–Belapur Road and Palm Beach Road connect every node to the Mumbai–Pune Expressway and the highways north and south, so carriers can reach your society easily. We record the car\'s condition and fuel level before loading and move it on an open or closed carrier to Pune, Goa, Bengaluru, Delhi NCR or any other city. Bikes are packed and can travel with your household goods.'],
+                ['Packers and Movers in Vashi, Sanpada and Nerul', 'We shift flats in Vashi, Sanpada and Nerul every week, from the older CIDCO sectors near Vashi station to the societies around Nerul and Seawoods. Many of these buildings are mid-rise with no service lift, so we send enough hands for the stairs and plan where the truck will stand on the sector road. A move within Navi Mumbai is usually packed, moved and unloaded in a day, and moves to Mumbai, Thane or Pune leave easily over the Vashi bridge and the Sion–Panvel Highway.'],
+                ['Ulwe Sectors and CBD Belapur', 'Ulwe is one of the fastest-growing parts of Navi Mumbai, and we pick up and deliver in every Ulwe sector, Sector 8 and Sector 9 included, as well as the newer towers towards the airport side. CBD Belapur mixes offices with housing sectors, so for a family move there we plan around society timings, and for an office we work after hours. Tell us the sector, the society and the floor when you book and the quotation is made for that building.'],
+                ['Airoli, Ghansoli and Kopar Khairane by Sector', 'Airoli, Ghansoli and Kopar Khairane are planned in numbered sectors along Thane–Belapur Road. We cover every sector, Airoli Sector 3 and the sectors near the Airoli bridge included, and moves from here to Thane, Mulund or Mumbai are short same-day runs. For long routes, the truck joins the Sion–Panvel Highway or crosses towards Thane for the highways north.'],
             ],
             'faqs' => [
                 ['Which is the best way to shift from Mumbai to Kharghar or Ulwe?', 'Book the lift slot at both buildings in advance, keep the possession letter or society NOC ready for the new building, and get a written quotation that includes packing, labour, transport and insurance. Most Mumbai to Kharghar or Ulwe moves are finished in a single day.'],
                 ['Do you shift flats within Navi Mumbai, for example Vashi to Kharghar?', 'Yes. Local moves between nodes like Vashi, Nerul, Belapur, Kharghar, Airoli and Ulwe are regular bookings for us and are usually packed, moved and unloaded the same day.'],
                 ['Can you store my goods if my new flat in Navi Mumbai is not ready?', 'Yes. We pack and list your goods, keep them in storage for as long as you need, and deliver to your new flat when you get possession. Storage is charged by volume and duration and included in your quotation.'],
+                ['What do movers and packers in Navi Mumbai charge?', 'There is no fixed rate card. The charges depend on the volume (a few cartons, a 1 BHK or a 3 BHK), the floor and lift at both ends, the packing needed and the distance. You get a free written quotation that lists packing, labour, transport and insurance separately, so you can compare rates properly.'],
+                ['How do I contact packers and movers in Navi Mumbai for a quote?', 'Call or WhatsApp ' . SITE_PHONE_DISPLAY . ', or fill in the quote form with your node (Vashi, Nerul, Belapur, Kharghar, Ulwe, Airoli…) and your drop city. We call you back with a written quotation.'],
             ],
         ],
         'kharghar' => [
             'name' => 'Kharghar', 'district' => 'Raigad', 'hindi' => 'खारघर', 'group' => 'mmr', 'in' => 'Navi Mumbai',
             'about' => 'Kharghar is one of Navi Mumbai\'s most popular nodes, with Central Park, the golf course, the Kharghar hills and large residential sectors. We move flats, offices, cars and bikes from Kharghar to anywhere in Mumbai and India.',
             'near' => ['navi-mumbai', 'panvel', 'chembur'],
-            'areas' => ['Sector 2-7', 'Sector 10', 'Sector 12', 'Sector 15', 'Sector 18', 'Sector 19', 'Sector 20', 'Sector 21', 'Sector 34', 'Sector 35', 'Sector 36', 'Central Park', 'Utsav Chowk', 'Hiranandani Kharghar', 'Kharghar Hills'],
+            'areas' => ['Sector 2-7', 'Sector 10', 'Sector 12', 'Sector 15', 'Sector 18', 'Sector 19', 'Sector 20', 'Sector 21', 'Sector 34', 'Sector 35', 'Sector 36', 'Central Park', 'Utsav Chowk', 'Hiranandani Kharghar', 'Kharghar Hills', 'Sector 30'],
             'local' => [
                 ['Flat Shifting Across Kharghar\'s Sectors', 'Kharghar is planned in sectors, with older CIDCO buildings in the lower sectors and new high-rise societies further up towards the hills and around Central Park. We plan gate passes and lift slots in the towers and send extra hands for older buildings without a lift.'],
                 ['Moving Into a New Flat in Kharghar', 'Many people are moving into newly finished towers in Kharghar from Mumbai or Thane. If possession is delayed, we can keep your goods in storage and deliver them when you get the keys, so you are not paying for two moves.'],
@@ -867,13 +894,14 @@ $locations['mumbai'] = [
                 ['Can you store my goods until my Kharghar flat is ready?', 'Yes. We pack, list and store your goods and deliver them when you get possession.'],
                 ['Do you shift flats in Kharghar Sector 10, 15, 20 and 35?', 'Yes. We cover every Kharghar sector, from the older CIDCO buildings in Sector 10, 12 and 15 to the towers in Sector 18, 19, 20, 21 and 34 to 36. Tell us the sector, society and floor when you book.'],
                 ['What does a move from Malad or Mumbai to Kharghar cost?', 'It depends on the size of the flat, the floor and lift at both ends and how much packing is needed, not just the distance. You get a free written quotation that lists packing, labour, transport and insurance, and a move from Malad, Andheri or Thane to Kharghar is usually finished in a single day.'],
+                ['What are packers and movers rates in Kharghar?', 'The rate depends on the size of the flat, the floor and lift at both ends, the packing and the distance. We give a free written quotation for your sector and society, with packing, labour, transport and insurance listed separately.'],
             ],
         ],
         'panvel' => [
             'name' => 'Panvel', 'district' => 'Raigad', 'hindi' => 'पनवेल', 'group' => 'mmr', 'in' => 'Maharashtra',
             'about' => 'Panvel is a fast-growing city at the start of the Mumbai–Pune Expressway, close to the new Navi Mumbai airport. We handle home shifting and car and bike transport from Panvel, New Panvel, Kamothe and Kalamboli.',
             'near' => ['navi-mumbai', 'kalyan', 'kharghar'],
-            'areas' => ['Panvel', 'New Panvel', 'Kamothe', 'Kalamboli', 'Khanda Colony', 'Karanjade', 'Taloja'],
+            'areas' => ['Panvel', 'New Panvel', 'Kamothe', 'Kalamboli', 'Khanda Colony', 'Karanjade', 'Taloja', 'Taloja Phase 1', 'Taloja Phase 2'],
             'local' => [
                 ['Home Shifting in Panvel, New Panvel and Kamothe', 'Panvel has grown fast with new societies in New Panvel, Kamothe, Karanjade and Khanda Colony alongside the old town. Moves into new towers are planned around possession dates and society rules, and we can store goods if your flat is not ready.'],
                 ['Kalamboli, Taloja and Commercial Moves', 'Kalamboli\'s steel market and the Taloja industrial area mean a share of our Panvel work is commercial: machinery, stock and office set-ups, wrapped or crated and loaded with suitable equipment.'],
@@ -883,6 +911,8 @@ $locations['mumbai'] = [
                 ['How long does a move from Panvel to Pune take?', 'Panvel to Pune is a short run on the Expressway and is usually done the same day.'],
                 ['Do you cover Kamothe, Kalamboli and Taloja?', 'Yes. We pick up from every part of Panvel and the nodes around it.'],
                 ['Do you cover both Panvel and New Panvel?', 'Yes. New Panvel is the planned CIDCO node next to the old Panvel town, and we pick up from both, along with Kamothe, Kalamboli, Karanjade and Khanda Colony.'],
+                ['Do you shift flats in Taloja Phase 1 and Phase 2 and Karanjade?', 'Yes. Taloja Phase 1 and Phase 2, Karanjade, Kamothe and Kalamboli are all regular pickups for us. Many of the societies there are new towers, so we book the lift and the gate pass for your shifting day.'],
+                ['What do packers and movers in Panvel and Kamothe charge?', 'The price depends on the volume, the floors and lifts at both ends, the packing and the distance, not on a fixed rate card. You get a free written quotation before booking, with each charge listed.'],
             ],
         ],
         'kalyan' => [
@@ -897,6 +927,8 @@ $locations['mumbai'] = [
             'faqs' => [
                 ['Do you cover Ambernath, Badlapur and Ulhasnagar?', 'Yes. We pick up from all of these and every part of Kalyan and Dombivli.'],
                 ['How long does a move from Dombivli to Thane take?', 'Dombivli to Thane is a short run and is usually done the same day.'],
+                ['How do I book movers and packers in Dombivli East?', 'Call or WhatsApp ' . SITE_PHONE_DISPLAY . ', or fill in the quote form with your Dombivli East or West address and the drop city. We share a written quotation before you book.'],
+                ['Do you shift flats in Ambernath East and West and Badlapur East and West?', 'Yes. We pick up from both sides of the railway line in Ambernath and Badlapur, and from Kalyan West, Kalyan East and Ulhasnagar.'],
             ],
         ],
         'mira-bhayandar' => [
@@ -912,6 +944,8 @@ $locations['mumbai'] = [
             'faqs' => [
                 ['Do you move goods from Mira Road to Gujarat?', 'Yes. Gujarat routes load easily from Mira Road and Kashimira.'],
                 ['How long does a move from Mira Road to Thane take?', 'Mira Road to Thane via Ghodbunder Road is a short run, usually done the same day.'],
+                ['What are packers and movers charges in Mira Road?', 'Charges depend on how much you are moving, the floor and lift, the packing and where it is going. We give a free written quotation for your Mira Road East or Bhayandar flat with packing, labour, transport and insurance listed separately.'],
+                ['Do you offer house shifting services in Mira Road East?', 'Yes. We pack, move and unpack flats in Mira Road East, Kashimira, Shanti Nagar, Beverly Park and Bhayandar, and local moves to Borivali, Thane or Dahisar are usually done the same day.'],
             ],
         ],
         'vasai-virar' => [
@@ -954,6 +988,8 @@ $locations['mumbai'] = [
         ['How can I get affordable packers and movers in Mumbai without losing quality?', 'Ask for a written quotation with every item listed, book a part-load if you are moving only a few items, and avoid quotes that are far below the rest, because those are usually made up later on shifting day. Our quotation includes packing, labour, transport and insurance, so the price you agree is the price you pay.'],
         ['Are you a verified, registered company?', 'We are a GST-registered company and every move comes with a GST invoice, a written quotation, transit insurance on request and a Bilty (LR) number you can track on our website.'],
         ['How long does shifting from Mumbai to Delhi or Bengaluru take?', 'Mumbai to Pune is usually about one day, Bengaluru or Hyderabad 2–3 days, and Delhi NCR 3–4 days by road.'],
+        ['How do I transport my car from Mumbai to Delhi?', 'Book a car carrier: we collect the car from your society, photograph its condition and note the fuel level, load it on an open or closed carrier and deliver it to your Delhi NCR address, usually in 3–5 days. Keep the RC and insurance papers in the car and the fuel low.'],
+        ['Can I send my bike from Mumbai to Goa, Pune or Bangalore without booking it by train?', 'Yes. We pack the bike in foam and corrugated sheets and send it by road, door to door, so you do not have to handle a railway parcel booking. It can go on its own or with your household goods.'],
     ],
 ];
 

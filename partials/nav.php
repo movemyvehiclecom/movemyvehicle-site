@@ -14,7 +14,7 @@
       <span class="brand-mark"><?php require __DIR__ . '/logo-mark.php'; ?></span>
       <span>
         <?php echo htmlspecialchars(SITE_NAME); ?>
-        <small class="brand-badge"><?php echo htmlspecialchars(SITE_BADGE); ?></small>
+        <small class="brand-badge"><span class="badge-full"><?php echo htmlspecialchars(SITE_BADGE); ?></span><span class="badge-short">Packers &amp; Movers</span></small>
       </span>
     </a>
 

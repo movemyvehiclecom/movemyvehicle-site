@@ -7,6 +7,7 @@ Only files in ALLOW are ever uploaded. Steps:
     name in 2 KB chunks with re-download verification, then rename onto the real name.
  3. Live checks: every city/blog URL in the live sitemap must answer 200 with a full page.
  4. Any failure after upload -> restore all backed-up files and exit non-zero.
+Runs from GitHub Actions (repository secrets FTP_HOST/FTP_USER/FTP_PASS) or from the Mac (.vscode/sftp.json).
 FTP gotchas (see memory ftp-deploy): EPSV via AF_INET6 set after connect(); large uploads corrupt
 silently; server drops connections mid-upload.
 """
@@ -15,7 +16,8 @@ import ftplib, io, json, os, re, socket, ssl, subprocess, sys, time, urllib.requ
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 # New dependencies first: city.php requires route-pages-data.php and route.php.
 ALLOW = ["partials/page-cache.php", "partials/route-pages-data.php", "route.php", "partials/haryana-data.php", "partials/locations-data.php", "partials/blog-data.php",
-         "city.php", "blog-post.php", "blog.php", "sitemap.php"]
+         "city.php", "blog-post.php", "blog.php", "sitemap.php",
+         "partials/nav.php", "assets/css/header-3d.css", "partials/vehicle-icons.php", "assets/css/hiw-3d.css"]  # site header (owner-requested design fixes)
 # IndexNow (Bing, Yandex, Seznam…): the key file is public by design and lives in the site root.
 _KEYFILE = os.path.join(ROOT, ".claude/seo-agent/indexnow.key")
 INDEXNOW_KEY = open(_KEYFILE).read().strip() if os.path.exists(_KEYFILE) else ""
@@ -208,7 +210,27 @@ def main():
     if leak:
         log("ABORT before upload: a password or secret key was found in", leak)
         return 5
-    f = connect()
+    try:
+        f = connect()
+    except Exception as e:
+        have = {k: bool(os.environ.get(k)) for k in ("FTP_HOST", "FTP_USER", "FTP_PASS")}
+        msg = f"FTP connect failed: {type(e).__name__}: {str(e)[:200]} (secrets set: {have})"
+        try:  # safe diagnostics: a short fingerprint of the host (never the value) and which ports answer
+            import hashlib
+            h = ftp_config()["host"].strip()
+            ports = {}
+            for p in (21, 990, 22, 65002, 443):
+                try:
+                    socket.create_connection((h, p), timeout=8).close(); ports[p] = "open"
+                except Exception as pe:
+                    ports[p] = type(pe).__name__
+            msg += f" host#{hashlib.sha256(h.encode()).hexdigest()[:8]} len{len(h)} ports {ports}"
+        except Exception:
+            pass
+        log(msg)
+        if os.environ.get("GITHUB_ACTIONS"):
+            print("::error::" + msg, flush=True)  # shows in the run summary without a login
+        return 6
     changed, backups = [], {}
     for p in ALLOW:
         local = open(os.path.join(ROOT, p), "rb").read()

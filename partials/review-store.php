@@ -61,18 +61,60 @@ function mmv_load_reviews() {
     return mmv_json_read(MMV_REVIEWS_FILE);
 }
 
-// Saves a new review as "pending". Returns the new review's id, or false.
+// Why a review should wait for a manual check instead of going live at once ('' = publish now).
+// Every star rating is published the same way; only spam and abuse signals hold a review back.
+function mmv_review_hold_reason(array $review, array $existing) {
+    $text = (string) ($review['text'] ?? '');
+    $all = ($review['name'] ?? '') . ' ' . ($review['city'] ?? '') . ' ' . $text;
+    if (mb_strlen(trim($text)) < 8) return 'very short';
+    if (preg_match('~https?://|www\.|\b[a-z0-9-]+\.(com|in|net|org|xyz|co|io|info|biz|site|online|top|ru|cn)\b~i', $all)) return 'contains a link';
+    if (preg_match('~[A-Z0-9._%+-]+@[A-Z0-9.-]+\.[A-Z]{2,}~i', $all)) return 'contains an e-mail address';
+    if (preg_match('~(\d[\s\-().]*){7,}~', $all)) return 'contains a phone number';
+    if (preg_match('~[<>{}]|\[url|\[link~i', $all)) return 'contains code or markup';
+    if (preg_match('~(.)\1{7,}~u', $text)) return 'repeated characters';
+    $bad = ['fuck', 'shit', 'bitch', 'bastard', 'asshole', 'porn', 'sex', 'casino', 'betting', 'crypto', 'bitcoin', 'loan',
+            'viagra', 'madarchod', 'bhenchod', 'behenchod', 'chutiya', 'chutiye', 'gandu', 'randi', 'harami', 'kamina',
+            'bsdk', 'mc ', 'bc ', 'lodu', 'lund'];
+    $lower = ' ' . mb_strtolower($all) . ' ';
+    foreach ($bad as $w) {
+        if (mb_strpos($lower, ' ' . $w) !== false) return 'possible abuse or spam word';
+    }
+    $norm = function ($s) { return preg_replace('/\s+/', ' ', mb_strtolower(trim((string) $s))); };
+    $mineKey = $review['phone_key'] ?? '';
+    foreach ($existing as $r) {
+        if ($norm($r['text'] ?? '') === $norm($text)) return 'same text as an earlier review';
+        if ($mineKey !== '' && ($r['phone_key'] ?? '') === $mineKey && ($r['status'] ?? '') === 'approved'
+            && ($review['created'] ?? time()) - (int) ($r['created'] ?? 0) < 30 * 86400) return 'second review from the same phone within 30 days';
+    }
+    return '';
+}
+
+// Saves a new review. Clean reviews are published at once ("approved", auto => true);
+// ones with spam/abuse signals wait as "pending" for /review-admin.
+// Returns ['id' => ..., 'status' => ..., 'hold' => reason] or false.
 function mmv_add_review(array $review) {
     $review['id'] = bin2hex(random_bytes(6));
-    $review['status'] = 'pending';
     $review['created'] = time();
-    $ok = mmv_json_update(MMV_REVIEWS_FILE, function ($all) use ($review) {
+    $saved = null;
+    $ok = mmv_json_update(MMV_REVIEWS_FILE, function ($all) use ($review, &$saved) {
+        $reason = mmv_review_hold_reason($review, $all);
+        $review['status'] = $reason === '' ? 'approved' : 'pending';
+        $review['auto'] = $reason === '';
+        if ($reason !== '') $review['hold'] = $reason;
         // At most 300 reviews waiting for approval, so spam can't fill the disk
         $pending = count(array_filter($all, function ($r) { return ($r['status'] ?? '') === 'pending'; }));
-        if ($pending < 300) $all[] = $review;
+        // and at most 30 auto-published reviews a day, so a flood still needs a human look
+        $today = count(array_filter($all, function ($r) { return !empty($r['auto']) && (int) ($r['created'] ?? 0) > time() - 86400; }));
+        if ($review['status'] === 'approved' && $today >= 30) {
+            $review['status'] = 'pending'; $review['auto'] = false; $review['hold'] = 'more than 30 reviews today';
+        }
+        if ($review['status'] === 'approved' || $pending < 300) {
+            $all[] = $review;
+            $saved = ['id' => $review['id'], 'status' => $review['status'], 'hold' => $review['hold'] ?? ''];
+        }
         return $all;
     });
-    return $ok ? $review['id'] : false;
+    return $ok && $saved ? $saved : false;
 }
 
 function mmv_set_review_status($id, $status) {

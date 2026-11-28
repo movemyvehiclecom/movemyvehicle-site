@@ -179,13 +179,15 @@ if (!empty($errors)) {
     exit;
 }
 
-// Reviews are saved as "pending" until approved on /review-admin. A review is
-// marked verified when its phone number has sent us a quote/contact enquiry.
+// Clean reviews go live at once; reviews with spam/abuse signals wait on /review-admin
+// (see mmv_review_hold_reason). A review is marked verified when its phone number has
+// sent us a quote/contact enquiry.
 $reviewVerified = false;
 $reviewSaved = false;
+$reviewResult = false;
 if ($formType === 'review') {
     $reviewVerified = mmv_is_known_phone($phone);
-    $reviewSaved = mmv_add_review([
+    $reviewResult = mmv_add_review([
         'name' => mb_substr($name, 0, 60),
         'city' => mb_substr($reviewCity, 0, 60),
         'service' => $reviewService,
@@ -193,7 +195,8 @@ if ($formType === 'review') {
         'text' => mb_substr($message, 0, 1500),
         'phone_key' => mmv_phone_key($phone),
         'verified' => $reviewVerified,
-    ]) !== false;
+    ]);
+    $reviewSaved = $reviewResult !== false;
 } else {
     mmv_remember_phone($phone);
 }
@@ -239,9 +242,13 @@ if ($formType === 'review') {
     $bodyLines[] = 'Rating: ' . str_repeat('★', $reviewRating) . str_repeat('☆', 5 - $reviewRating) . ' (' . $reviewRating . '/5)';
     $bodyLines[] = 'Verified customer: ' . ($reviewVerified ? 'YES — this phone number has enquired with us before' : 'No match — this phone number has not enquired before, please check');
     $bodyLines[] = '';
-    $bodyLines[] = $reviewSaved
-        ? 'Approve or reject it here: https://movemyvehicle.in/review-admin'
-        : 'Could not save automatically (data folder not writable). To publish, add it to partials/reviews-data.php.';
+    if (!$reviewSaved) {
+        $bodyLines[] = 'Could not save automatically (data folder not writable). To publish, add it to partials/reviews-data.php.';
+    } elseif ($reviewResult['status'] === 'approved') {
+        $bodyLines[] = 'PUBLISHED automatically on https://movemyvehicle.in/reviews. To remove it: https://movemyvehicle.in/review-admin';
+    } else {
+        $bodyLines[] = 'HELD for a check (' . $reviewResult['hold'] . '). Approve or reject it here: https://movemyvehicle.in/review-admin';
+    }
 }
 
 $bodyLines[] = '';
@@ -309,5 +316,5 @@ if ($formType === 'quote' && public_place($pickupCity) !== '') {
     ]);
 }
 
-header('Location: ' . $redirectPage . '?sent=1');
+header('Location: ' . $redirectPage . '?sent=1' . ($reviewResult && $reviewResult['status'] === 'approved' ? '&live=1' : ''));
 exit;

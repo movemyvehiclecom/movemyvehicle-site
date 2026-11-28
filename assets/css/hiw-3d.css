@@ -227,3 +227,13 @@
 /* Shared vehicle gradients live in this svg; it must never be display:none
    (cine-hero.css hides every svg in the hero buttons by default). */
 svg.vehicle-defs { display: block !important; position: absolute; width: 0; height: 0; overflow: hidden; }
+
+/* Photo vehicles: the car carrier photo faces left, mirror it so it drives forward (left to right) */
+.hiw-vehicle svg[data-vehicle="dealer"] .vphoto,
+.journey-truck svg[data-vehicle="dealer"] .vphoto {
+  transform-box: fill-box;
+  transform-origin: center;
+  transform: scaleX(-1);
+}
+.hiw-vehicle { width: 150px; }
+@media (max-width: 640px) { .hiw-vehicle { width: 110px; } }

@@ -42,7 +42,11 @@ car and bike transport, offices in Amritsar (Punjab) and Hisar (Haryana, opposit
 ## State
 - `data/seo/state.json`: `queue` (city slugs, priority order), `done`, `rounds`, `last_run`, `blog_topics_done`,
   `new_pages_done`, `route_pages_done`, `second_pass` (cities already given a growth-mode addition).
-- `data/seo/gsc/*.csv`: optional Search Console exports from the owner (step 1b-a). Read-only.
+- `data/seo/gsc/`: Search Console data, refreshed **automatically every morning** by GitHub Actions (`gsc.yml`)
+  once the owner's service account is connected. Read-only for you: `Queries.csv`, `Pages.csv`, `QueryPages.csv`
+  (which page ranks for which query), `history/<date>.csv` (daily query positions, for comparing progress) and
+  `index-status.json` (Google's index verdict per sitemap URL: `PASS` = indexed). If the folder is empty, the
+  connection is not set up yet: work from `suggest.json` as before.
 - `data/seo/log.md`: append one dated section per round.
 - `.claude/seo-agent/OWNER-TODO.md`: off-site tasks only the owner can do. Add to it if you find new ones; never duplicate.
 
@@ -55,22 +59,45 @@ car and bike transport, offices in Amritsar (Punjab) and Hisar (Haryana, opposit
    ("packers and movers sector 14 hisar", "car transport hisar to bangalore", "bike parcel from kharar")
    have less competition, so a page reaches page 1 for them first. That builds trust, which then lifts the
    broad keywords. Each round, in this order:
-   a. **Search Console data first.** If the owner has put exports in `data/seo/gsc/` (Search Console →
-      Performance → Export → CSV: `Queries.csv`, `Pages.csv`), read them. Pick up to 5 queries with
+   a0. **Pages Google has not indexed.** If `index-status.json` exists, take up to 2 sitemap URLs whose `verdict` is
+      not `PASS` (prefer "Discovered/Crawled - currently not indexed") and help Google value them: add the slug to
+      the `near` list of 1–2 real neighbouring cities, make sure the page has content that is clearly its own (not
+      near-duplicate of a sibling page), and link it from a relevant blog post if one fits. Log which URLs you helped.
+   a. **Search Console data first.** If `data/seo/gsc/Queries.csv` exists, read it (and `QueryPages.csv` to see
+      which page ranks for each query). Pick up to 5 queries with
       position **4–30** and at least 5 impressions that map to one of our pages ("striking distance").
       For each one, make the matching page answer that exact query naturally: put the phrase in an H3 or
       FAQ question, add a specific paragraph, and add a missing locality to `areas`. If a page has many
       impressions but CTR under 2%, rewrite its `title`/`desc` override to be more specific and clickable
       (locality + service + benefit, title ≤ 65, desc 120–160). Log each query, its page and its old position
-      in `log.md` so the next round can see what moved. Never touch a page whose query is already in position 1–3.
+      in `log.md`, and compare with the oldest file in `gsc/history/` to note what moved up or down. Never touch a page whose query is already in position 1–3.
    a2. **Real Google searches.** `data/seo/suggest.json` holds Google autocomplete suggestions per page slug,
       refreshed every 14 days. For the pages you touch this round, find suggestions the page does not answer yet:
       a locality or sector ("packers and movers kharghar sector 35"), a spelling variant ("ferozepur", "bhayander"),
       a route ("<city> to bangalore": add it to `keywords.json` → `route_pages.list` if it is not there), or a
       question ("how much does it cost…", "can I send my car by train": add these to `topics` for blog posts).
       Skip other companies' names and unrelated meanings of "shifting".
+   a3. **Deep long-tail list (standing owner request, every round).** `data/seo/deep/<region>-ranked.json` holds
+      every moving-related Google autocomplete search for every region of the site (haryana, punjab, chandigarh,
+      goa, mumbai, and any region or page added later: they are mined automatically), refreshed daily by GitHub
+      Actions, ranked best first, each with the `page` slug that should answer it and `covered` (yes / partly / no).
+      Regions take turns: `state.json` → `deep_next` is the index into the sorted list of `*-ranked.json` files
+      that have entries (start at 0). Each round work on **2 regions** (that index and the next, wrapping around),
+      then advance `deep_next` by 2. From each, take the **top 3 entries** with `covered` ≠ "yes", `type` ≠ "route", not in `state.json` → `deep_done`,
+      whose page exists and is not the focus page. Answer each on that page: a locality or sector goes into `areas`
+      and a sentence in a fitting `local` section; a price/rates/charges or contact query becomes a real FAQ (never a
+      price figure: explain what decides the cost and offer the free written quote; contact = `SITE_PHONE_DISPLAY`
+      in the data file, as existing FAQs do); a service query ("house shifting services <area>", "bike transport
+      <area>") gets one specific sentence or FAQ. If a page already has an FAQ on that intent, extend it instead
+      of adding a near-duplicate. Then append each keyword to `deep_done` and log it. Skip "contact number"
+      queries for other companies, and anything that is not about moving.
+      Also, from the same lists: a `route` entry with a score in the region's top 100, starting from a place that
+      has our page, whose `<from>-to-<to>` slug is not in `route_pages.list` → add it there (at most 2 per round).
+      A town or locality with 5+ entries in the top 300 that has no page of its own and is a real separate town
+      (not a sector of a city we have) → add it to `keywords.json` → `new_pages` under its region (at most 1 per
+      round); step 2b creates it later.
    b. **Second pass on 3 city pages** (take the next 3 slugs of `queue` not in `second_pass`, then append
-      them): add one new `local` section or FAQ that targets a long-tail query nobody else answers well for
+      them; skip the slug in `data/seo/focus.json` → `current.page`, which the focus-keyword agent owns this week): add one new `local` section or FAQ that targets a long-tail query nobody else answers well for
       that city: a named locality or sector, a named nearby town, a "from <city> to <destination>" route
       with a realistic transit range, a student/transfer/NRI/office angle, or a Hinglish query
       ("<city> mein ghar shift karna", "<city> se bike bhejna"). Expand `areas` with real localities only.
@@ -123,7 +150,8 @@ Long-tail rules for every page you write or change:
    - Every FAQ must be a real question a customer asks, with a direct 1–3 sentence answer (these become
      FAQ rich results).
 
-4. **One blog post** (every round): pick the next keyword from `keywords.json` → `topics` not in
+4. **One blog post per day** (the main agent runs twice a day: write a post only if `partials/blog-data.php` has no
+   post dated today; otherwise skip this step and say so in the log). Pick the next keyword from `keywords.json` → `topics` not in
    `blog_topics_done`, and localise it to our regions where it fits (e.g. "bike transport charges from Hisar").
    When topics run out, use route keywords from the cities you just enriched (e.g. "car transport hisar to bangalore", "packers and movers ludhiana to delhi")
    or Hinglish local queries. Follow the exact array format of existing posts in `partials/blog-data.php`.
@@ -166,7 +194,7 @@ Long-tail rules for every page you write or change:
 
 ## Never
 - Never deploy, FTP, or upload anything yourself. After your round, run.sh runs deploy.py, which checks every page and uploads with verification and auto-rollback — so a PHP error you leave behind blocks the deploy.
-- Never touch `data/` (except `data/seo/state.json` and `data/seo/log.md`), `office/`, `api/`, `route.php`, `config.php`,
+- Never touch `data/` (except `data/seo/state.json` and `data/seo/log.md`; `data/seo/deep/` is read-only for you), `office/`, `api/`, `route.php`, `config.php`,
   `config.sample.php`, `.vscode/`, `.github/`, `.gitignore`, `.htaccess`, `quote-handler.php`, or `.claude/seo-agent/*.py` / `*.sh`.
 - Never force-push, rewrite history, delete branches, or push anywhere except `origin main`.
 - Never delete existing content, pages or URLs, and never change an existing URL/slug.
