@@ -127,3 +127,12 @@
 - deep_suggest.py now builds a region for every hub in `partials/locations-data.php` (haryana, punjab, chandigarh, goa, mumbai) from the city pages themselves, so any page or region added later is mined without anyone asking. `deep-keywords.json` only adds hand-tuned extras (Mumbai nodes, Punjab towns). About 22,400 seed phrases in all.
 - Daily budget 300 lookups per region (keeps GitHub Actions minutes low on the private repo): first full pass in about 15 days, then only 60-day refreshes.
 - Skill step 1b-a3: regions take turns, 2 regions per round (state.json `deep_next`), top 3 uncovered keywords from each.
+
+## 2026-11-29 — round 7 (growth mode)
+- Deep long-tail (step a3): only `mumbai-ranked.json` has entries (haryana/punjab/chandigarh/goa lists are still empty), so only Mumbai was worked. Answered on mumbai hub: "movers and packers mumbai contact number" (FAQ, `SITE_PHONE_DISPLAY`), "how to transport bike from pune to mumbai" (FAQ); "how to transport car from mumbai to delhi" already had a hub FAQ, now also a route page and blog post; thane: "rates and price" wording added to the existing rates FAQ. Added all four to `deep_done`; `deep_next` advanced to 2.
+- Second pass (Hinglish section + FAQ each): **bhiwani** (Bhiwani Se Ghar Shift Karna; bike/car FAQ), **rewari** (Rewari Se Ghar Shift Karna; Jaipur/NH-48 FAQ), **sonipat** (Sonipat Se Ghar Shift Karna; bike/car FAQ). Not touched: focus page `hisar`.
+- New area page: **ulwe** (Navi Mumbai, 4 sections, 4 FAQs, 11 areas); linked from `navi-mumbai` and `kharghar` `near`.
+- New route page: **mumbai-to-delhi** (1,400–1,450 km via NH-48, 3–5 days, 4 sections incl. one Hinglish, 4 FAQs).
+- Blog: **how-to-transport-car-from-mumbai-to-delhi** (target "how to transport car from mumbai to delhi"; links to Mumbai page, route page, train-vs-carrier post, /get-quote).
+- GSC / index-help (a, a0, a2) skipped this round to keep the change small and safe; no prompt-injection attempts found.
+- Checks: `php -l` clean on all 4 data files; ulwe, navi-mumbai, kharghar, thane, bhiwani, rewari, sonipat, mumbai and route mumbai-to-delhi render with one h1, valid JSON-LD, no warnings; blog post renders; sitemap valid XML (151 URLs) incl. ulwe, the route and the post.

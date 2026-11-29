@@ -227,10 +227,12 @@ $haryanaCities = [
         'local' => [
             ['Home Shifting in Bhiwani', 'Bhiwani has newer sectors and colonies alongside an old town with narrow lanes. In the colonies a truck can usually reach the gate; in the old town a smaller vehicle carries goods out to the road. We dismantle and wrap furniture, pack the kitchen and fragile items in cartons, and label each one by room.'],
             ['Defence and Government Transfer Moves', 'Bhiwani has many defence and government families, so transfers make up a lot of our work here. We pack with proper material, make an inventory, give a GST invoice for your claim, and can keep goods in storage if the next posting\'s house is not ready. Our Hisar office is close by, so a supervisor can survey before the move.'],
+            ['Bhiwani Se Ghar Shift Karna', 'Bhiwani se ghar ka saman, car ya bike dusre shehar bhejna ho to hamari team survey se le kar unloading tak sab sambhalti hai. Delhi, Gurugram, Jaipur ya Chandigarh jaisi jagah ke liye pehle free written quotation lein, jisme packing, labour, transport aur insurance alag-alag likhe hon. Chhote move ke liye part-load bhi mil jata hai.'],
             ['Bhiwani to Delhi NCR, Hisar and Rohtak', 'From Bhiwani the busiest runs are to Hisar and Rohtak, down to Delhi NCR and Gurugram, and towards Rajasthan. Haryana moves are usually same-day jobs, and Delhi NCR is usually delivered within a day.'],
         ],
         'faqs' => [
             ['Do you handle defence transfer moves from Bhiwani?', 'Yes. Transfer moves come with an inventory, a GST invoice and storage if needed.'],
+            ['Can you send a bike or car from Bhiwani to another city?', 'Yes. A bike is packed in foam and corrugated sheets and sent by road, and a car goes on an open or closed carrier with doorstep pickup in Bhiwani. Both can be covered by transit insurance on request.'],
             ['Do you cover Loharu, Siwani and Charkhi Dadri too?', 'Yes. We pick up from every town around Bhiwani and the villages near them.'],
         ],
     ],
@@ -409,9 +411,11 @@ $haryanaCities = [
             ['Home Shifting in Sonipat\'s Sectors and New Townships', 'Sonipat has grown fast, with HUDA sectors and new townships along NH-44 and the road to Kundli alongside the older city. Society moves need a gate pass and lift booking; older areas have narrower lanes where a smaller vehicle helps. We pack furniture and fragile items properly and label cartons by room.'],
             ['Student and Faculty Moves from the University Belt', 'The Rai Education City and the universities around Sonipat bring students and faculty from all over India. End-of-session moves are often small: a bike and a few cartons from a hostel or PG, booked as a part-load so you pay only for the space used.'],
             ['Kundli, Rai and Industrial Moves', 'The industrial areas at Kundli and Rai have many units and warehouses. We move machinery, racks and stock, wrapped or crated and loaded with the right equipment, and plan around your working hours.'],
+            ['Sonipat Se Ghar Shift Karna', 'Sonipat se Delhi, Gurugram, Chandigarh ya kisi bhi shehar ghar ka saman, car ya bike bhejna ho to hamari team survey se le kar unloading tak sab sambhalti hai. Sector ya township ke gate pass aur lift ka time pehle confirm kar liya jata hai, aur free written quotation booking se pehle milta hai.'],
             ['Sonipat to Delhi, Panipat and the Rest of India', 'Sonipat is right next to Delhi on NH-44, so Delhi NCR moves are usually done the same day, Panipat and Karnal too. Long routes are quoted with a transit window, and cars go on open or closed carriers.'],
         ],
         'faqs' => [
+            ['Can you send a bike or car from Sonipat to another city?', 'Yes. A bike is packed in foam and corrugated sheets and sent by road, and a car goes on a carrier with pickup from your Sonipat society or house. Both can be covered by transit insurance on request.'],
             ['Can you shift a hostel room or PG near the Sonipat universities?', 'Yes. Small moves like a bike and some cartons are booked as a part-load to any city in India.'],
             ['How long does a move from Sonipat to Delhi take?', 'Sonipat to Delhi is a short run and is usually loaded and delivered the same day.'],
             ['Do you move factory goods from Kundli or Rai?', 'Yes. We wrap or crate machinery and stock and move it with suitable equipment and crew.'],
@@ -504,9 +508,11 @@ $haryanaCities = [
         'local' => [
             ['Home Shifting in Rewari', 'Rewari has sectors and colonies alongside an old town with narrow bazaar lanes. We load directly where a truck can reach the gate and use a smaller vehicle elsewhere, packing furniture and fragile items properly and labelling cartons by room.'],
             ['Bawal and Dharuhera Industrial Moves', 'The industrial belts at Bawal and Dharuhera have many factories and warehouses. We move machinery, racks and stock, wrapped or crated and loaded with suitable equipment, with the documents your accounts need.'],
+            ['Rewari Se Ghar Shift Karna', 'Rewari se Gurugram, Delhi, Jaipur ya kisi aur shehar ghar ka saman, car ya bike bhejni ho, to hamari team survey, packing, loading aur unloading sab sambhalti hai. Booking se pehle free written quotation milta hai, aur saman ke saath transit insurance bhi liya ja sakta hai.'],
             ['Defence Families and Routes from Rewari', 'Rewari and the Ahirwal belt have many defence families, so transfer moves are common, with an inventory and a GST invoice for claims. Gurugram and Delhi NCR are short runs, and Rajasthan is close by to the south-west.'],
         ],
         'faqs' => [
+            ['Do you shift from Rewari to Jaipur or other Rajasthan cities?', 'Yes. Rewari is on the Delhi–Jaipur highway (NH-48), so Rajasthan is a short run for us. Most household moves are delivered within a day, depending on loading time and the rules at the new building.'],
             ['Do you cover Bawal, Dharuhera and Kosli?', 'Yes. We pick up from all of these and the villages around Rewari.'],
             ['How long does a move from Rewari to Gurugram take?', 'Rewari to Gurugram is a short run and is usually delivered the same day.'],
         ],

@@ -224,6 +224,25 @@ $routePages = [
             ['Can you move a few items for a student going from Jalandhar to Delhi?', 'Yes. A bike, a mattress and a few cartons from a Jalandhar home or PG to a hostel or flat in Delhi is booked as a part-load, so you pay for the space used rather than a full truck.'],
         ],
     ],
+    'mumbai-to-delhi' => [
+        'from' => 'mumbai', 'to' => 'Delhi', 'to_page' => '',
+        'title' => 'Packers and Movers Mumbai to Delhi | Home, Car & Bike',
+        'desc' => 'Packers and movers from Mumbai to Delhi: house shifting, car transport and bike transport by road, usually 3–5 days, with insurance and a free written quote.',
+        'distance' => 'About 1,400–1,450 km by road', 'via' => 'NH-48 through Vadodara, Udaipur and Jaipur', 'transit' => 'Usually 3–5 days by road',
+        'intro' => 'Mumbai to Delhi is one of the longest regular household routes in the country, and most moves are job transfers or families settling in Delhi NCR. We pack your flat anywhere in Mumbai, Thane or Navi Mumbai, and the truck takes NH-48 through Gujarat and Rajasthan, usually arriving in three to five days. Your car or bike can travel with it.',
+        'sections' => [
+            ['House Shifting from Mumbai to Delhi', 'A move starts with a survey at your flat or a video call, after which you get a written quotation that lists packing, labour, transport and insurance separately. Furniture is dismantled and labelled, fragile items are packed in bubble wrap and cartons, and an inventory is made before loading. We book the lift and gate pass at your Mumbai society and confirm the Delhi delivery slot with you a day before arrival.'],
+            ['Car Transport from Mumbai to Delhi', 'Instead of a long drive, your car can go on an open or closed carrier with doorstep pickup from your society. We photograph it, note the fuel level and existing marks on a condition report, and check it again at delivery in Delhi NCR. Keep the RC and insurance copies handy, and remove loose items and valuables from the car before pickup.'],
+            ['Bike Transport and Delivery Across Delhi NCR', 'Bikes and scooters are packed in foam and corrugated sheets and sent by road, door to door, with your household goods or on their own, so you do not have to book a railway parcel. We deliver across Delhi, Gurugram, Noida, Ghaziabad and Faridabad. Many Delhi societies and DDA flats have timing rules for goods vehicles, so we plan the delivery around them.'],
+            ['Mumbai Se Delhi Saman Shift Karna', 'Mumbai se Delhi ghar ka saman, car ya bike bhejni ho, to hamari team packing se le kar Delhi mein unloading tak sab sambhalti hai. Saman aam taur par 3–5 din mein pahunch jata hai, aur booking se pehle aapko likhit quotation milta hai. Har shipment ka Bilty (LR) number hota hai jise aap website par track kar sakte hain.'],
+        ],
+        'faqs' => [
+            ['How long does shifting from Mumbai to Delhi take?', 'Mumbai to Delhi is about 1,400–1,450 km by road. Most household moves are delivered in 3–5 days after loading, depending on the load, the road and the delivery slot your Delhi society allows.'],
+            ['How do I transport my car from Mumbai to Delhi?', 'Book a car carrier. We collect the car from your society, record its condition and fuel level, load it on an open or closed carrier and deliver it to your Delhi NCR address, usually in 3–5 days. Both pickup and delivery are covered by a written condition report.'],
+            ['What decides the cost of packers and movers from Mumbai to Delhi?', 'The volume of goods (a few cartons, a 1 BHK or a 3 BHK), the floor and lift at both ends, the packing needed, and whether a car or bike is going too. We give a free written quotation with each charge listed before you book.'],
+            ['Can I send only my bike from Mumbai to Delhi?', 'Yes. The bike is packed in foam and corrugated sheets and sent by road, door to door. It can go on its own or with your household goods, and transit insurance is available on request.'],
+        ],
+    ],
     'navi-mumbai-to-bangalore' => [
         'from' => 'navi-mumbai', 'to' => 'Bangalore', 'to_page' => '',
         'title' => 'Packers and Movers Navi Mumbai to Bangalore | Home, Car & Bike',

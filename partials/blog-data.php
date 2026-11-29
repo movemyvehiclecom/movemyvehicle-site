@@ -1064,4 +1064,56 @@ HTML
 <p>If you are planning a move, <a href="/get-quote">get a free written quote</a> with your pickup city, drop city and the car model, and we will confirm the carrier type and a transit range.</p>
 HTML
     ],
+    [
+        'slug' => 'how-to-transport-car-from-mumbai-to-delhi',
+        'title' => 'How to Transport a Car from Mumbai to Delhi: Options, Documents and Checklist',
+        'excerpt' => 'Sending a car from Mumbai to Delhi: carrier or driving, how pickup and delivery work, documents to keep ready, how long it takes and what decides the cost.',
+        'metaDesc' => 'How to transport a car from Mumbai to Delhi: car carrier vs driving, documents, transit time, what affects cost and a pickup and delivery checklist.',
+        'keywords' => 'how to transport car from mumbai to delhi, car transport mumbai to delhi, mumbai to delhi car transport cost, car carrier mumbai to delhi, packers and movers mumbai to delhi',
+        'date' => '2026-11-29',
+        'readMins' => 5,
+        'content' => <<<'HTML'
+<p>Mumbai to Delhi is about 1,400–1,450 km by road, a long enough drive that most people moving between the two cities look for another way to get the car across. This guide explains the realistic options, how a car carrier booking works, the documents to keep ready and what decides the price. We do not quote a fixed rate here, because the cost depends on your car and your dates.</p>
+
+<h2>Your options for taking a car from Mumbai to Delhi</h2>
+<ul>
+  <li><strong>Drive it yourself.</strong> Doable over two to three days on NH-48, but you pay for fuel, tolls, food and a night or two on the road, take leave from work and add kilometres and wear to the car.</li>
+  <li><strong>Hire a driver.</strong> Cheaper in effort, but the car is still on the road for days and you are trusting a stranger with it.</li>
+  <li><strong>Send it by car carrier.</strong> The car is collected from your society, loaded on a multi-deck carrier and delivered to your Delhi NCR address, usually in three to five days. For most families moving with a flat load of goods, this is the simplest option.</li>
+  <li><strong>Send it by train.</strong> Possible, but it adds loading and unloading at stations and a separate pickup on each side. Our blog post on <a href="/blog/car-transport-by-train-vs-car-carrier">train vs car carrier</a> compares the two.</li>
+</ul>
+
+<h2>How a car carrier booking works</h2>
+<ol>
+  <li><strong>Share the details.</strong> Give your pickup area in Mumbai (or Thane or Navi Mumbai), the Delhi NCR drop address, the make and model of the car and whether you want an open or closed carrier.</li>
+  <li><strong>Get a written quote.</strong> A good quotation lists transport, loading, insurance and any extra charges separately and gives the transit time as a range.</li>
+  <li><strong>Pickup and inspection.</strong> The team photographs the car on every side and records the fuel level, odometer and existing marks on a condition report that you both sign.</li>
+  <li><strong>Transit.</strong> The car travels on NH-48 through Gujarat and Rajasthan. You should have a tracking or LR number and a contact for updates.</li>
+  <li><strong>Delivery and check.</strong> At the Delhi address you compare the car with the pickup report before you sign. Note any damage on the spot, in writing.</li>
+</ol>
+
+<h2>Open or closed carrier?</h2>
+<p>An open carrier is the usual and more economical choice for most cars. A closed carrier shields the car from dust, rain and stones, and is worth considering for a new, luxury or vintage car. Ask which type is quoted, because the two are priced differently.</p>
+
+<h2>Documents and preparation</h2>
+<ul>
+  <li>Registration certificate (RC) copy and your photo ID.</li>
+  <li>Copy of the car's insurance policy and of the transit insurance from the transporter.</li>
+  <li>A note to the transporter if the car is under a loan, so the papers match.</li>
+  <li>Keep fuel low (a quarter of a tank is usual), remove valuables and loose items, and keep one set of keys.</li>
+  <li>Note that a car registered in Maharashtra and used in Delhi may need re-registration after a long stay; check the current rule with the transport authority.</li>
+</ul>
+
+<h2>How long does it take?</h2>
+<p>Most carrier moves from Mumbai to Delhi NCR are delivered in three to five days after loading, depending on how full the carrier is, the road and weather, and the delivery slot your Delhi society allows. Treat any promised date as a range, not a guarantee, and ask who you can call during the journey.</p>
+
+<h2>What decides the cost</h2>
+<p>There is no standard price list. The cost depends on the size and type of the car (a hatchback and an SUV take different space), open or closed carrier, pickup and drop locations, how full the carrier is on your dates, and the insurance cover you choose. Compare written quotations that list each item rather than phone estimates, and be careful with a quote far below the rest, because extras are often added on delivery day.</p>
+
+<h2>Moving the household too?</h2>
+<p>If you are shifting a flat as well, booking the car, the bike and the household goods together means one team, one invoice and one set of tracking numbers. See our page on <a href="/packers-and-movers-mumbai-to-delhi">packers and movers from Mumbai to Delhi</a>, or start from the <a href="/packers-and-movers-mumbai">Mumbai page</a> if you are in Thane or Navi Mumbai.</p>
+
+<p>Ready to plan? <a href="/get-quote">Get a free written quote</a> with your pickup area, Delhi drop address and the car model, and we will confirm the carrier type and transit range before anything is booked.</p>
+HTML
+    ],
 ];

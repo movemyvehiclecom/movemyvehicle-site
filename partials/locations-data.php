@@ -852,7 +852,7 @@ $locations['mumbai'] = [
                 ['Do you shift flats on Ghodbunder Road, Anand Nagar and Vartak Nagar?', 'Yes. We cover every part of Thane West, including Ghodbunder Road, Anand Nagar, Vartak Nagar, Majiwada, Manpada and Hiranandani Estate, and plan around each society\'s lift and timing rules.'],
                 ['Do you cover Thane East and Kalwa?', 'Yes. We pick up from Thane East, Kopri and Kalwa as well as Thane West, using a smaller vehicle where the road to the building is narrow.'],
                 ['How long does a move from Thane to Pune take?', 'Thane to Pune is usually loaded and delivered within about a day by road, depending on when loading finishes and the timing rules at the new building.'],
-                ['What are movers and packers rates in Thane West?', 'Rates in Thane depend on the size of the flat, the floor and lift at both ends, the packing and the distance, so there is no single price list. We survey the flat in person or by video call and give a written quotation with packing, labour, transport and insurance listed separately.'],
+                ['What are movers and packers rates and price in Thane West?', 'Rates in Thane depend on the size of the flat, the floor and lift at both ends, the packing and the distance, so there is no single price list. We survey the flat in person or by video call and give a written quotation with packing, labour, transport and insurance listed separately.'],
                 ['Do you shift from Thane to Bangalore or Hyderabad?', 'Yes. Thane to Bangalore or Hyderabad moves are usually delivered in 2–3 days by road, with the car or bike on a carrier if you are sending one too.'],
             ],
         ],
@@ -861,7 +861,7 @@ $locations['mumbai'] = [
             'about' => 'Navi Mumbai is a planned city of nodes like Vashi, Nerul, Kharghar and Belapur, with a growing IT and business base. We move flats, offices, cars and bikes from every node of Navi Mumbai to anywhere in India.',
             'desc' => 'Packers and movers in Navi Mumbai: flat shifting in Vashi, Nerul, Kharghar, Belapur, Airoli and Ulwe, office moves, and car and bike transport across India.',
             'areas' => ['Vashi', 'Sanpada', 'Nerul', 'Seawoods', 'CBD Belapur', 'Kharghar', 'Ulwe', 'Airoli', 'Ghansoli', 'Kopar Khairane', 'Turbhe', 'Kamothe', 'Kalamboli'],
-            'near' => ['panvel', 'thane', 'chembur', 'kharghar'],
+            'near' => ['panvel', 'thane', 'chembur', 'kharghar', 'ulwe'],
             'local' => [
                 ['Flat Shifting Across Navi Mumbai\'s Nodes', 'Navi Mumbai is planned in nodes, and each one moves a little differently. Vashi, Sanpada and Nerul have many older CIDCO buildings and mid-rise societies, often without a service lift, so the crew is sized for the stairs. Kharghar, Seawoods and the newer parts of Ulwe and Belapur are mostly high-rise societies that need a gate pass and a booked lift. We plan around those rules, dismantle and wrap furniture, pack the kitchen and fragile items in cartons, and label each carton by room.'],
                 ['Kharghar, Ulwe and the Panvel Side', 'Kharghar has become one of the most popular nodes for families, and Ulwe is growing quickly around the new airport and the Atal Setu link to South Mumbai. Many people moving here are coming from Mumbai or Thane into a newly finished tower, where possession dates and society move-in rules matter. If your flat is not ready when the old one has to be vacated, we can hold your goods in storage and deliver them when you get the keys.'],
@@ -882,7 +882,7 @@ $locations['mumbai'] = [
         'kharghar' => [
             'name' => 'Kharghar', 'district' => 'Raigad', 'hindi' => 'खारघर', 'group' => 'mmr', 'in' => 'Navi Mumbai',
             'about' => 'Kharghar is one of Navi Mumbai\'s most popular nodes, with Central Park, the golf course, the Kharghar hills and large residential sectors. We move flats, offices, cars and bikes from Kharghar to anywhere in Mumbai and India.',
-            'near' => ['navi-mumbai', 'panvel', 'chembur'],
+            'near' => ['navi-mumbai', 'panvel', 'chembur', 'ulwe'],
             'areas' => ['Sector 2-7', 'Sector 10', 'Sector 12', 'Sector 15', 'Sector 18', 'Sector 19', 'Sector 20', 'Sector 21', 'Sector 34', 'Sector 35', 'Sector 36', 'Central Park', 'Utsav Chowk', 'Hiranandani Kharghar', 'Kharghar Hills', 'Sector 30'],
             'local' => [
                 ['Flat Shifting Across Kharghar\'s Sectors', 'Kharghar is planned in sectors, with older CIDCO buildings in the lower sectors and new high-rise societies further up towards the hills and around Central Park. We plan gate passes and lift slots in the towers and send extra hands for older buildings without a lift.'],
@@ -895,6 +895,25 @@ $locations['mumbai'] = [
                 ['Do you shift flats in Kharghar Sector 10, 15, 20 and 35?', 'Yes. We cover every Kharghar sector, from the older CIDCO buildings in Sector 10, 12 and 15 to the towers in Sector 18, 19, 20, 21 and 34 to 36. Tell us the sector, society and floor when you book.'],
                 ['What does a move from Malad or Mumbai to Kharghar cost?', 'It depends on the size of the flat, the floor and lift at both ends and how much packing is needed, not just the distance. You get a free written quotation that lists packing, labour, transport and insurance, and a move from Malad, Andheri or Thane to Kharghar is usually finished in a single day.'],
                 ['What are packers and movers rates in Kharghar?', 'The rate depends on the size of the flat, the floor and lift at both ends, the packing and the distance. We give a free written quotation for your sector and society, with packing, labour, transport and insurance listed separately.'],
+            ],
+        ],
+        'ulwe' => [
+            'name' => 'Ulwe', 'district' => 'Raigad', 'hindi' => 'उलवे', 'group' => 'mmr', 'in' => 'Navi Mumbai',
+            'about' => 'Ulwe is a fast-growing node of Navi Mumbai near the Atal Setu link and the new airport, with many new high-rise societies. We move flats, cars and bikes from Ulwe sectors to anywhere in Mumbai and India.',
+            'desc' => 'Packers and movers in Ulwe, Navi Mumbai: flat shifting in Sector 8, Sector 9 and other Ulwe sectors, storage till possession, plus car and bike transport across India.',
+            'near' => ['navi-mumbai', 'panvel', 'kharghar'],
+            'areas' => ['Ulwe Sector 5', 'Ulwe Sector 8', 'Ulwe Sector 9', 'Ulwe Sector 10', 'Ulwe Sector 17', 'Ulwe Sector 19', 'Ulwe Sector 21', 'Ulwe Railway Station', 'Bamandongri', 'Targhar', 'Dronagiri Road'],
+            'local' => [
+                ['Packers and Movers in Ulwe Sector 8 and Sector 9', 'We shift flats in every Ulwe sector, including Sector 8 and Sector 9, where most buildings are new high-rise societies. These need a gate pass, a booked service lift and sometimes a fixed moving window, so we confirm the rules with your society before the day. Many people here are moving in from Mumbai, Thane or Kharghar, and a local move from one of these into Ulwe is usually packed, moved and unloaded in a single day.'],
+                ['Storage Until Your Ulwe Flat Is Ready', 'Possession dates in new Ulwe projects often slip, and the old flat may have to be vacated first. We pack and list your goods, keep them in storage for as long as you need and deliver to your Ulwe flat when you get the keys, so you pay for one move and not two. Storage is charged by volume and duration and is listed separately in your written quotation.'],
+                ['Ulwe to Mumbai, Pune and Beyond', 'Ulwe is close to the Atal Setu link towards South Mumbai and to the Sion–Panvel Highway, so Mumbai, Thane and Pune are easy runs, and Goa and Bengaluru load from nearby Panvel. We also move cars and bikes from Ulwe: the car goes on an open or closed carrier and the bike is packed in foam and corrugated sheets. Every shipment has a Bilty (LR) number you can track on our website.'],
+                ['Ulwe Mein Ghar Shift Karna', 'Ulwe mein naye flat mein ghar shift karna ho, ya Ulwe se Mumbai, Pune ya kisi aur shehar jana ho, hamari team packing se unloading tak sab sambhalti hai. Society ke gate pass aur lift ka time pehle confirm kar liya jata hai, aur booking se pehle free written quotation milta hai.'],
+            ],
+            'faqs' => [
+                ['Do you shift flats in Ulwe Sector 8 and Sector 9?', 'Yes. We cover every Ulwe sector, including Sector 8 and Sector 9. Tell us the society, sector and floor when you book so we plan the lift slot, the vehicle and the crew.'],
+                ['Can you keep my goods in storage until my Ulwe flat is ready?', 'Yes. We pack, list and store your goods and deliver them to your Ulwe flat when you get possession. Storage is charged by volume and duration.'],
+                ['What do packers and movers in Ulwe charge?', 'There is no fixed rate card. The charges depend on the size of the flat, the floor and lift at both ends, the packing needed and the distance. You get a free written quotation that lists packing, labour, transport and insurance separately.'],
+                ['How long does a move from Mumbai or Thane to Ulwe take?', 'A move from Mumbai or Thane to Ulwe is usually packed, moved and unloaded the same day, depending on the size of the flat and the lift slots at both buildings.'],
             ],
         ],
         'panvel' => [
@@ -989,6 +1008,8 @@ $locations['mumbai'] = [
         ['Are you a verified, registered company?', 'We are a GST-registered company and every move comes with a GST invoice, a written quotation, transit insurance on request and a Bilty (LR) number you can track on our website.'],
         ['How long does shifting from Mumbai to Delhi or Bengaluru take?', 'Mumbai to Pune is usually about one day, Bengaluru or Hyderabad 2–3 days, and Delhi NCR 3–4 days by road.'],
         ['How do I transport my car from Mumbai to Delhi?', 'Book a car carrier: we collect the car from your society, photograph its condition and note the fuel level, load it on an open or closed carrier and deliver it to your Delhi NCR address, usually in 3–5 days. Keep the RC and insurance papers in the car and the fuel low.'],
+        ['What is the contact number of movers and packers in Mumbai?', 'Call or WhatsApp ' . SITE_PHONE_DISPLAY . ', or fill in the quote form with your pickup area in Mumbai and your drop city. We call you back with a free written quotation.'],
+        ['How do I transport my bike from Pune to Mumbai?', 'Book a door-to-door bike parcel by road: we collect the bike in Pune, pack it in foam and corrugated sheets and deliver it to your Mumbai address, usually within a day or two. Keep the RC copy and a photo ID ready, and drain or keep the fuel low as advised when you book.'],
         ['Can I send my bike from Mumbai to Goa, Pune or Bangalore without booking it by train?', 'Yes. We pack the bike in foam and corrugated sheets and send it by road, door to door, so you do not have to handle a railway parcel booking. It can go on its own or with your household goods.'],
     ],
 ];
