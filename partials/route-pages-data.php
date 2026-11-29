@@ -262,4 +262,23 @@ $routePages = [
             ['Do you pick up from Kharghar, Ulwe, Panvel and Airoli?', 'Yes. We pick up from every Navi Mumbai node, including Vashi, Nerul, Seawoods, Belapur, Kharghar, Ulwe, Kamothe, Panvel, Airoli and Ghansoli.'],
         ],
     ],
+    'mumbai-to-bangalore' => [
+        'from' => 'mumbai', 'to' => 'Bangalore', 'to_page' => '',
+        'title' => 'Packers and Movers Mumbai to Bangalore | Home, Car & Bike',
+        'desc' => 'Packers and movers from Mumbai to Bangalore: flat shifting, car and bike transport by road, usually 2–3 days, with insurance and a free written quote.',
+        'distance' => 'About 980–1,030 km by road', 'via' => 'Mumbai–Pune Expressway, then NH-48 through Satara, Kolhapur, Belagavi and Hubballi', 'transit' => 'Usually 2–3 days by road',
+        'intro' => 'Mumbai to Bangalore is one of the busiest moving routes in the country, mostly for IT and corporate transfers. We pack your flat anywhere in Mumbai, from Andheri, Powai and Borivali to Thane and Navi Mumbai, and the truck takes the Expressway to Pune and then NH-48 south to Bangalore, usually arriving in two to three days.',
+        'sections' => [
+            ['House Shifting from Mumbai to Bangalore', 'A move starts with a survey at your flat or a video call, after which you get a written quotation that lists packing, labour, transport and insurance separately. Furniture is dismantled and labelled, the kitchen and fragile items are packed in bubble wrap and cartons, and an inventory is made before loading. We book the lift and gate pass at your Mumbai society and plan the Bangalore delivery around your new society\'s move-in timings.'],
+            ['Car and Bike Transport from Mumbai to Bangalore', 'Your car can go on an open or closed carrier instead of a two-day drive. We photograph it at your society, note the fuel level and any marks, and check it again at delivery in Bangalore. Bikes and scooters are packed in foam and corrugated sheets and travel with your household goods or on their own, which is usually the simplest way to send a bike.'],
+            ['Delivery Anywhere in Bangalore', 'We deliver across Bangalore: Whitefield, Electronic City, Marathahalli, Sarjapur Road, HSR Layout, Koramangala, Hebbal, Yelahanka and the rest. Most tech-corridor societies need a gate pass and a lift slot, so we confirm the delivery time with you a day ahead.'],
+            ['Mumbai Se Bangalore Shifting', 'Mumbai se Bangalore ghar ka saman, car ya bike bhejni ho, to hamari team packing se le kar Bangalore mein unloading tak sab sambhalti hai. Saman aam taur par 2–3 din mein pahunch jata hai, aur booking se pehle aapko likhit quotation milta hai.'],
+        ],
+        'faqs' => [
+            ['How long does shifting from Mumbai to Bangalore take?', 'Mumbai to Bangalore is roughly 980–1,030 km by road. Most household moves are delivered in 2–3 days after loading, depending on the load and the delivery slot your Bangalore society allows.'],
+            ['What decides the cost of packers and movers from Mumbai to Bangalore?', 'The volume of goods (a few cartons, a 1 BHK or a 3 BHK), the floor and lift at both ends, the packing needed, and whether a car or bike is going too. You get a free written quotation with each charge listed before booking.'],
+            ['Can I send only my bike or car from Mumbai to Bangalore?', 'Yes. A car goes on a carrier with doorstep pickup and delivery, and a bike can be sent on its own as a packed load. Both can be covered by transit insurance.'],
+            ['Do you pick up from all parts of Mumbai, Thane and Navi Mumbai?', 'Yes. We pick up from every part of Mumbai and the surrounding cities, and we plan the vehicle size around the lane and the society rules.'],
+        ],
+    ],
 ];

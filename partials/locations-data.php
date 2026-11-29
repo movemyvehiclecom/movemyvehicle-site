@@ -807,7 +807,7 @@ $locations['mumbai'] = [
         'chembur' => [
             'name' => 'Chembur', 'district' => '', 'hindi' => 'चेंबूर', 'group' => 'central', 'in' => 'Mumbai',
             'about' => 'Chembur, Ghatkopar and Kurla in eastern Mumbai connect the city to Navi Mumbai over the Vashi bridge. We move homes and offices, cars and bikes from Chembur, Ghatkopar, Kurla and Sion.',
-            'near' => ['powai', 'navi-mumbai', 'bandra', 'dadar'],
+            'near' => ['powai', 'navi-mumbai', 'bandra', 'dadar', 'vashi'],
             'areas' => ['Chembur', 'Ghatkopar East', 'Ghatkopar West', 'Kurla', 'Sion', 'Tilak Nagar', 'Diamond Garden', 'Pestom Sagar'],
             'local' => [
                 ['Flat Shifting in Chembur and Ghatkopar', 'Chembur and Ghatkopar have a mix of new towers and older housing societies, from Diamond Garden and Pestom Sagar to Tilak Nagar and Ghatkopar East. We plan the vehicle size and lift slot for each building and send extra hands where there is no service lift.'],
@@ -846,6 +846,7 @@ $locations['mumbai'] = [
                 ['Flat Shifting on Ghodbunder Road and in Thane West', 'Thane West has grown into one of the biggest high-rise belts in the region, from Majiwada, Manpada and Kolshet to the townships along Ghodbunder Road and Hiranandani Estate. Moves here are planned around the society: a gate pass, a booked service lift and sometimes a fixed moving window. Older parts of Thane West such as Naupada, Vartak Nagar and the colonies around the lakes have more mid-rise buildings, where the staircase sets the crew size. We dismantle furniture upstairs, pack with bubble wrap and corrugated sheets, and label cartons by room.'],
                 ['Thane East, Kopri and Kalwa', 'Across the railway line, Thane East and Kopri are denser and older, and across the creek Kalwa has a lot of buildings on narrow roads. For these we send a smaller vehicle that can reach the building and shuttle goods out to the truck, and extra hands where there is no lift. Share your exact building and floor when you book so the right vehicle comes the first time.'],
                 ['Car and Bike Transport from Thane', 'Thane sits on the Eastern Express Highway and at the start of the Nashik highway, with Ghodbunder Road connecting it to the Western Express Highway, so carriers can collect from almost any society. We record the car\'s condition and fuel level before loading and move it on an open or closed carrier to Pune, Nashik, Bengaluru, Delhi NCR and every other major city. Bikes are packed and can travel with your household goods.'],
+                ['Thane Mein Ghar Shift Karna', 'Thane mein ghar shift karna ho, ya Thane se Mumbai, Pune ya kisi aur shehar jana ho, hamari team packing se unloading tak sab sambhalti hai. Society ke lift aur gate pass ka time pehle confirm hota hai, aur booking se pehle free quotation milta hai.'],
                 ['Thane to Mumbai, Pune and Beyond', 'Short moves between Thane and Mulund, Powai, Navi Mumbai or Kalyan are usually finished in a day. Pune and Nashik are normally about a day by road, Bengaluru and Hyderabad two to three days, and Delhi NCR three to four. Every shipment has a Bilty (LR) number you can track on our website.'],
             ],
             'faqs' => [
@@ -853,6 +854,7 @@ $locations['mumbai'] = [
                 ['Do you cover Thane East and Kalwa?', 'Yes. We pick up from Thane East, Kopri and Kalwa as well as Thane West, using a smaller vehicle where the road to the building is narrow.'],
                 ['How long does a move from Thane to Pune take?', 'Thane to Pune is usually loaded and delivered within about a day by road, depending on when loading finishes and the timing rules at the new building.'],
                 ['What are movers and packers rates and price in Thane West?', 'Rates in Thane depend on the size of the flat, the floor and lift at both ends, the packing and the distance, so there is no single price list. We survey the flat in person or by video call and give a written quotation with packing, labour, transport and insurance listed separately.'],
+                ['Do you shift flats in Kolshet Road, Hiranandani Estate and Wagle Estate?', 'Yes. We cover Kolshet Road, Hiranandani Estate, Wagle Estate and the rest of Thane West, and we confirm the lift slot and the gate pass with your society before the shifting day.'],
                 ['Do you shift from Thane to Bangalore or Hyderabad?', 'Yes. Thane to Bangalore or Hyderabad moves are usually delivered in 2–3 days by road, with the car or bike on a carrier if you are sending one too.'],
             ],
         ],
@@ -861,7 +863,7 @@ $locations['mumbai'] = [
             'about' => 'Navi Mumbai is a planned city of nodes like Vashi, Nerul, Kharghar and Belapur, with a growing IT and business base. We move flats, offices, cars and bikes from every node of Navi Mumbai to anywhere in India.',
             'desc' => 'Packers and movers in Navi Mumbai: flat shifting in Vashi, Nerul, Kharghar, Belapur, Airoli and Ulwe, office moves, and car and bike transport across India.',
             'areas' => ['Vashi', 'Sanpada', 'Nerul', 'Seawoods', 'CBD Belapur', 'Kharghar', 'Ulwe', 'Airoli', 'Ghansoli', 'Kopar Khairane', 'Turbhe', 'Kamothe', 'Kalamboli'],
-            'near' => ['panvel', 'thane', 'chembur', 'kharghar', 'ulwe'],
+            'near' => ['panvel', 'thane', 'chembur', 'kharghar', 'ulwe', 'vashi'],
             'local' => [
                 ['Flat Shifting Across Navi Mumbai\'s Nodes', 'Navi Mumbai is planned in nodes, and each one moves a little differently. Vashi, Sanpada and Nerul have many older CIDCO buildings and mid-rise societies, often without a service lift, so the crew is sized for the stairs. Kharghar, Seawoods and the newer parts of Ulwe and Belapur are mostly high-rise societies that need a gate pass and a booked lift. We plan around those rules, dismantle and wrap furniture, pack the kitchen and fragile items in cartons, and label each carton by room.'],
                 ['Kharghar, Ulwe and the Panvel Side', 'Kharghar has become one of the most popular nodes for families, and Ulwe is growing quickly around the new airport and the Atal Setu link to South Mumbai. Many people moving here are coming from Mumbai or Thane into a newly finished tower, where possession dates and society move-in rules matter. If your flat is not ready when the old one has to be vacated, we can hold your goods in storage and deliver them when you get the keys.'],
@@ -869,6 +871,7 @@ $locations['mumbai'] = [
                 ['Car and Bike Transport from Navi Mumbai', 'The Sion–Panvel Highway, Thane–Belapur Road and Palm Beach Road connect every node to the Mumbai–Pune Expressway and the highways north and south, so carriers can reach your society easily. We record the car\'s condition and fuel level before loading and move it on an open or closed carrier to Pune, Goa, Bengaluru, Delhi NCR or any other city. Bikes are packed and can travel with your household goods.'],
                 ['Packers and Movers in Vashi, Sanpada and Nerul', 'We shift flats in Vashi, Sanpada and Nerul every week, from the older CIDCO sectors near Vashi station to the societies around Nerul and Seawoods. Many of these buildings are mid-rise with no service lift, so we send enough hands for the stairs and plan where the truck will stand on the sector road. A move within Navi Mumbai is usually packed, moved and unloaded in a day, and moves to Mumbai, Thane or Pune leave easily over the Vashi bridge and the Sion–Panvel Highway.'],
                 ['Ulwe Sectors and CBD Belapur', 'Ulwe is one of the fastest-growing parts of Navi Mumbai, and we pick up and deliver in every Ulwe sector, Sector 8 and Sector 9 included, as well as the newer towers towards the airport side. CBD Belapur mixes offices with housing sectors, so for a family move there we plan around society timings, and for an office we work after hours. Tell us the sector, the society and the floor when you book and the quotation is made for that building.'],
+                ['Navi Mumbai Mein Ghar Shift Karna', 'Navi Mumbai mein Vashi, Nerul, Belapur, Kharghar ya Airoli se ghar shift karna ho, to hamari team packing, loading aur unloading sab sambhalti hai. Society ke gate pass aur lift ka time pehle confirm kiya jata hai, aur booking se pehle free written quotation milta hai.'],
                 ['Airoli, Ghansoli and Kopar Khairane by Sector', 'Airoli, Ghansoli and Kopar Khairane are planned in numbered sectors along Thane–Belapur Road. We cover every sector, Airoli Sector 3 and the sectors near the Airoli bridge included, and moves from here to Thane, Mulund or Mumbai are short same-day runs. For long routes, the truck joins the Sion–Panvel Highway or crosses towards Thane for the highways north.'],
             ],
             'faqs' => [
@@ -876,7 +879,28 @@ $locations['mumbai'] = [
                 ['Do you shift flats within Navi Mumbai, for example Vashi to Kharghar?', 'Yes. Local moves between nodes like Vashi, Nerul, Belapur, Kharghar, Airoli and Ulwe are regular bookings for us and are usually packed, moved and unloaded the same day.'],
                 ['Can you store my goods if my new flat in Navi Mumbai is not ready?', 'Yes. We pack and list your goods, keep them in storage for as long as you need, and deliver to your new flat when you get possession. Storage is charged by volume and duration and included in your quotation.'],
                 ['What do movers and packers in Navi Mumbai charge?', 'There is no fixed rate card. The charges depend on the volume (a few cartons, a 1 BHK or a 3 BHK), the floor and lift at both ends, the packing needed and the distance. You get a free written quotation that lists packing, labour, transport and insurance separately, so you can compare rates properly.'],
-                ['How do I contact packers and movers in Navi Mumbai for a quote?', 'Call or WhatsApp ' . SITE_PHONE_DISPLAY . ', or fill in the quote form with your node (Vashi, Nerul, Belapur, Kharghar, Ulwe, Airoli…) and your drop city. We call you back with a written quotation.'],
+                ['Which are the best packers and movers in Belapur and Vashi Navi Mumbai?', 'Pick a mover that gives a written quotation, a GST invoice and a proper survey. We cover CBD Belapur, Vashi and every other node, and we plan the lift slot and gate pass of your society before the shifting day.'],
+                ['What does house shifting in Navi Mumbai include?', 'House shifting includes packing, dismantling furniture, loading, transport, unloading and re-assembly, with transit insurance on request. Each item is listed separately in the written quotation so you can see what you pay for.'],
+                ['How do I contact packers and movers in Navi Mumbai for a quote? What is your contact number?', 'Call or WhatsApp ' . SITE_PHONE_DISPLAY . ', or fill in the quote form with your node (Vashi, Nerul, Belapur, Kharghar, Ulwe, Airoli…) and your drop city. We call you back with a written quotation.'],
+            ],
+        ],
+        'vashi' => [
+            'name' => 'Vashi', 'district' => 'Thane', 'hindi' => 'वाशी', 'group' => 'mmr', 'in' => 'Navi Mumbai',
+            'about' => 'Vashi is the oldest and best-connected node of Navi Mumbai, just across the Vashi bridge from Mumbai, with CIDCO sectors, the railway station and a busy market area. We move flats, offices, cars and bikes from Vashi to anywhere in Mumbai and India.',
+            'desc' => 'Packers and movers in Vashi, Navi Mumbai: flat shifting in Vashi sectors, Sanpada and Juinagar, office moves, car and bike transport, written quote.',
+            'near' => ['navi-mumbai', 'chembur', 'thane'],
+            'areas' => ['Vashi Sector 1', 'Vashi Sector 9', 'Vashi Sector 17', 'Vashi Sector 28', 'Vashi Sector 30', 'Vashi Sector 29', 'Vashi Railway Station', 'Vashi Gaon', 'Sanpada', 'Juinagar', 'Turbhe', 'Koparkhairane'],
+            'local' => [
+                ['Packers and Movers in Vashi Sectors', 'We shift flats in every Vashi sector, from the older CIDCO buildings in the lower-numbered sectors to the newer societies in Sector 28 to 30. Many of the older buildings have no service lift, so we send enough hands for the stairs and plan where the truck will stand on the sector road. Societies with a lift usually ask for a gate pass and a booked slot, which we arrange with your committee before the day.'],
+                ['Vashi to Mumbai, Thane and Pune', 'Vashi sits at the Mumbai end of Navi Mumbai: the Vashi bridge leads to Mankhurd and Chembur, and the Sion–Panvel Highway and Thane–Belapur Road run through it. A move from Vashi to Mumbai or Thane is usually packed, moved and unloaded in a day, and Pune is a short run by the Expressway. Cars and bikes can go with your household goods or on their own carrier.'],
+                ['Shop and Office Moves in Vashi', 'Vashi has a lot of small offices, clinics and shops around the station and market area. We move them after working hours, label files and equipment by desk or shelf and use a goods lift or a handcart where the road is crowded, so you can open on time at the new address.'],
+                ['Vashi Mein Ghar Shift Karna', 'Vashi mein ghar ya office shift karna ho, ya Vashi se Mumbai, Pune ya kisi aur shehar jana ho, hamari team packing se unloading tak sab sambhalti hai. Society ke gate pass aur lift ka time pehle confirm kiya jata hai, aur booking se pehle free written quotation milta hai.'],
+            ],
+            'faqs' => [
+                ['Do you shift flats in Vashi Sector 17, Sector 28 and Sector 30?', 'Yes. We cover every Vashi sector, and we also pick up from Sanpada, Juinagar and Turbhe next door. Tell us the sector, the society and the floor when you book.'],
+                ['What are packers and movers charges in Vashi?', 'There is no fixed rate card. The charges depend on the size of the flat, the floor and lift at both ends, the packing needed and the distance. You get a free written quotation that lists packing, labour, transport and insurance separately.'],
+                ['How long does a move from Vashi to Mumbai take?', 'A move from Vashi to Mumbai is usually packed, moved and unloaded the same day, depending on the size of the flat and the lift slots at both buildings.'],
+                ['Can you shift only a few items or a single bike from Vashi?', 'Yes. Small loads and single bikes are packed and sent in a shared or part load, and the written quotation shows the charge for that load only.'],
             ],
         ],
         'kharghar' => [
@@ -931,6 +955,7 @@ $locations['mumbai'] = [
                 ['Do you cover Kamothe, Kalamboli and Taloja?', 'Yes. We pick up from every part of Panvel and the nodes around it.'],
                 ['Do you cover both Panvel and New Panvel?', 'Yes. New Panvel is the planned CIDCO node next to the old Panvel town, and we pick up from both, along with Kamothe, Kalamboli, Karanjade and Khanda Colony.'],
                 ['Do you shift flats in Taloja Phase 1 and Phase 2 and Karanjade?', 'Yes. Taloja Phase 1 and Phase 2, Karanjade, Kamothe and Kalamboli are all regular pickups for us. Many of the societies there are new towers, so we book the lift and the gate pass for your shifting day.'],
+                ['Which packers and movers in Panvel, Navi Mumbai handle society moves?', 'We handle society moves in Panvel and New Panvel, including gate pass, service lift and moving-hours rules. Tell us the society and floor when you book and the written quotation is made for that building.'],
                 ['What do packers and movers in Panvel and Kamothe charge?', 'The price depends on the volume, the floors and lifts at both ends, the packing and the distance, not on a fixed rate card. You get a free written quotation before booking, with each charge listed.'],
             ],
         ],

@@ -136,3 +136,12 @@
 - Blog: **how-to-transport-car-from-mumbai-to-delhi** (target "how to transport car from mumbai to delhi"; links to Mumbai page, route page, train-vs-carrier post, /get-quote).
 - GSC / index-help (a, a0, a2) skipped this round to keep the change small and safe; no prompt-injection attempts found.
 - Checks: `php -l` clean on all 4 data files; ulwe, navi-mumbai, kharghar, thane, bhiwani, rewari, sonipat, mumbai and route mumbai-to-delhi render with one h1, valid JSON-LD, no warnings; blog post renders; sitemap valid XML (151 URLs) incl. ulwe, the route and the post.
+
+## 2026-11-29 — round 8 (growth mode)
+- Deep long-tail (step a3): only `mumbai-ranked.json` has entries, so only Mumbai was worked (`deep_next` → 4). Answered: navi-mumbai (FAQs on Belapur/Vashi movers, what house shifting includes, contact number wording + Hinglish section), panvel (society-move FAQ), vashi (new page, covers "packers and movers vashi navi mumbai"), "packers and movers in ulwe mumbai" already covered by the ulwe page. Six keywords added to `deep_done`. No prices stated.
+- Second pass: **navi-mumbai** (Hinglish section), **thane** (Hinglish section + Kolshet/Hiranandani/Wagle FAQ), **hansi** (Hinglish section + bike/car FAQ). Focus page `hisar` untouched.
+- New area page: **vashi** (4 sections, 4 FAQs, 12 areas); linked from `navi-mumbai` and `chembur` `near`.
+- New route page: **mumbai-to-bangalore** (980–1,030 km, Expressway + NH-48, 2–3 days, 4 sections incl. Hinglish, 4 FAQs).
+- Blog: skipped — a post dated 2026-11-29 already exists.
+- GSC / index-help skipped to keep the change small and safe; no prompt-injection attempts found.
+- Checks: `php -l` clean on locations-data, haryana-data, route-pages-data; vashi, navi-mumbai, panvel, thane, hansi, mumbai, chembur and mumbai-to-bangalore render with one h1, valid JSON-LD, no warnings; sitemap valid XML (153 URLs) incl. vashi and the route; keywords.json valid.

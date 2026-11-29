@@ -168,9 +168,10 @@
         "kalyan",
         "mira-bhayandar",
         "vasai-virar",
-        "ulwe"
+        "ulwe",
+        "vashi"
     ],
-    "rounds": 7,
+    "rounds": 8,
     "last_run": "2026-11-29",
     "blog_topics_done": [
         "packers and movers charges",
@@ -200,7 +201,8 @@
         "kharghar",
         "malad",
         "dadar",
-        "ulwe"
+        "ulwe",
+        "vashi"
     ],
     "route_pages_done": [
         "hisar-to-delhi",
@@ -216,7 +218,8 @@
         "amritsar-to-chandigarh",
         "jalandhar-to-delhi",
         "navi-mumbai-to-bangalore",
-        "mumbai-to-delhi"
+        "mumbai-to-delhi",
+        "mumbai-to-bangalore"
     ],
     "second_pass": [
         "hisar",
@@ -233,13 +236,22 @@
         "amritsar",
         "bhiwani",
         "rewari",
-        "sonipat"
+        "sonipat",
+        "navi-mumbai",
+        "thane",
+        "hansi"
     ],
     "deep_done": [
         "movers and packers mumbai contact number",
         "how to transport car from mumbai to delhi",
         "how to transport bike from pune to mumbai",
-        "movers and packers thane rates price"
+        "movers and packers thane rates price",
+        "packers and movers navi mumbai contact number",
+        "packers and movers in belapur navi mumbai",
+        "packers and movers vashi navi mumbai",
+        "house shifting navi mumbai",
+        "packers and movers panvel navi mumbai",
+        "packers and movers in ulwe mumbai"
     ],
-    "deep_next": 2
+    "deep_next": 4
 }

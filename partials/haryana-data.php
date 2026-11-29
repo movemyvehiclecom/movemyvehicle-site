@@ -53,10 +53,12 @@ $haryanaCities = [
         'near' => ['hisar', 'narnaund', 'meham', 'bhiwani', 'barwala', 'jind'],
         'local' => [
             ['Home Shifting in Hansi, Handled from Our Hisar Office', 'Hansi is a short drive from our Haryana office opposite Hisar Cantt, so Hansi moves are handled by the same local team, and a supervisor can come for a survey before a big move instead of quoting over the phone. Inside the old town around the fort the lanes are narrow, so a smaller vehicle carries goods out to the main road; the newer colonies usually let a truck reach the gate.'],
+            ['Hansi Se Ghar Shift Karna', 'Hansi se Hisar, Rohtak, Delhi ya kisi aur shehar mein ghar shift karna ho, to hamari team packing se unloading tak sab sambhalti hai. Car aur bike bhi saath mein bhej sakte hain, aur booking se pehle likhit quotation milta hai.'],
             ['Hansi to Delhi NCR and Beyond on NH-9', 'Hansi sits on NH-9 between Hisar and Rohtak, so the road to Delhi NCR is direct and most household moves from Hansi reach Delhi, Gurugram or Noida the same day or the next. Cars and bikes can travel with your household goods or on their own carrier to any city in India.'],
         ],
         'faqs' => [
             ['Can someone come to my house in Hansi for a survey?', 'Yes. Our office is in Hisar, close to Hansi, so a supervisor can visit before a big move and give you a written quotation.'],
+            ['Can you send a bike or a car from Hansi to another city?', 'Yes. A bike is packed and can travel with your household goods or on its own, and a car goes on a carrier with doorstep pickup in Hansi. Both can be covered by transit insurance.'],
             ['How long does a move from Hansi to Delhi take?', 'Hansi to Delhi NCR is usually loaded and delivered the same day or the next morning, depending on when loading finishes.'],
         ],
     ],
