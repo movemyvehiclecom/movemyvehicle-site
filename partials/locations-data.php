@@ -900,7 +900,7 @@ $locations['mumbai'] = [
         'ulwe' => [
             'name' => 'Ulwe', 'district' => 'Raigad', 'hindi' => 'उलवे', 'group' => 'mmr', 'in' => 'Navi Mumbai',
             'about' => 'Ulwe is a fast-growing node of Navi Mumbai near the Atal Setu link and the new airport, with many new high-rise societies. We move flats, cars and bikes from Ulwe sectors to anywhere in Mumbai and India.',
-            'desc' => 'Packers and movers in Ulwe, Navi Mumbai: flat shifting in Sector 8, Sector 9 and other Ulwe sectors, storage till possession, plus car and bike transport across India.',
+            'desc' => 'Packers and movers in Ulwe, Navi Mumbai: flat shifting in Sector 8, Sector 9 and other sectors, storage till possession, car and bike transport.',
             'near' => ['navi-mumbai', 'panvel', 'kharghar'],
             'areas' => ['Ulwe Sector 5', 'Ulwe Sector 8', 'Ulwe Sector 9', 'Ulwe Sector 10', 'Ulwe Sector 17', 'Ulwe Sector 19', 'Ulwe Sector 21', 'Ulwe Railway Station', 'Bamandongri', 'Targhar', 'Dronagiri Road'],
             'local' => [
