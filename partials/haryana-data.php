@@ -129,7 +129,7 @@ $haryanaCities = [
     'tohana' => [
         'name' => 'Tohana', 'district' => 'Fatehabad', 'hindi' => 'टोहाना', 'group' => 'west',
         'about' => 'Tohana is a busy town in Fatehabad district close to the Punjab border. We handle home shifting, shop and godown goods, and car and bike transport from Tohana, with careful packing for long-distance moves.',
-        'near' => ['fatehabad', 'uklana', 'ratia', 'narwana', 'barwala'],
+        'near' => ['fatehabad', 'uklana', 'ratia', 'narwana', 'barwala', 'hisar'],
         'local' => [
             ['Home, Shop and Godown Shifting in Tohana', 'Tohana is a busy trading town, so along with family homes we move shop stock and godown goods. Stock is packed with a list so it reaches the new place in order, and heavy items are loaded with enough hands. Village addresses around Tohana are planned with a vehicle that can reach the lane.'],
             ['Tohana to Punjab, Hisar and Delhi NCR', 'Tohana is close to the Punjab border, so moves go north into Punjab and Chandigarh as easily as south to Hisar and Delhi NCR. Cars and bikes can travel with your household goods or on their own carrier.'],
@@ -168,7 +168,7 @@ $haryanaCities = [
     'sirsa' => [
         'name' => 'Sirsa', 'district' => 'Sirsa', 'hindi' => 'सिरसा', 'group' => 'west',
         'about' => 'Sirsa is a district headquarters in western Haryana on NH-9, known for cotton and for Chaudhary Devi Lal University. We move homes, offices, cars and bikes from Sirsa to Delhi NCR, Punjab, Rajasthan and all over India.',
-        'near' => ['dabwali', 'ellenabad', 'rania', 'fatehabad', 'ratia'],
+        'near' => ['dabwali', 'ellenabad', 'rania', 'fatehabad', 'ratia', 'hisar'],
         'desc' => 'Packers and movers in Sirsa: home shifting, government and university staff transfers, cotton trade goods, plus car and bike transport from Sirsa across India.',
         'local' => [
             ['Home Shifting in Sirsa', 'Sirsa has planned sectors and colonies alongside an older town centre. Where a truck can reach the gate we load directly; in the tighter lanes a smaller vehicle shuttles goods to the main road. Furniture is dismantled and wrapped, fragile items go in cartons, and everything is labelled by room.'],
@@ -278,7 +278,7 @@ $haryanaCities = [
     'jind' => [
         'name' => 'Jind', 'district' => 'Jind', 'hindi' => 'जींद', 'group' => 'central',
         'about' => 'Jind is a district headquarters and railway junction in the heart of Haryana, well connected to Hisar, Rohtak, Kaithal and Panipat. We move homes, offices and vehicles from Jind to every part of India.',
-        'near' => ['narwana', 'safidon', 'narnaund', 'rohtak', 'kaithal', 'hansi'],
+        'near' => ['narwana', 'safidon', 'narnaund', 'rohtak', 'kaithal', 'hansi', 'hisar'],
         'desc' => 'Packers and movers in Jind: home shifting, government transfer moves, plus car and bike transport from Jind to Delhi NCR, Chandigarh, Hisar and across India.',
         'local' => [
             ['Home Shifting in Jind', 'Jind has planned sectors alongside an older city centre. In the sectors a truck can usually reach the gate, while the older lanes need a smaller vehicle to bring goods out to the road. We dismantle and wrap furniture, pack the kitchen and fragile items in cartons, and label each one by room.'],
@@ -322,7 +322,7 @@ $haryanaCities = [
         'title' => 'Packers and Movers in Rohtak — Home Shifting & Car Transport',
         'desc' => 'Packers and movers in Rohtak: home shifting from Model Town, DLF Colony and the HUDA sectors, plus car and bike transport to Delhi NCR and across India.',
         'areas' => ['Model Town', 'Sector 1', 'Sector 2', 'Sector 3', 'Sector 6', 'Sector 14', 'Shivaji Colony', 'Prem Nagar', 'DLF Colony', 'Subhash Nagar', 'Delhi Road', 'Jhajjar Road'],
-        'near' => ['meham', 'jhajjar', 'bahadurgarh', 'sonipat', 'jind', 'bhiwani'],
+        'near' => ['meham', 'jhajjar', 'bahadurgarh', 'sonipat', 'jind', 'bhiwani', 'hisar'],
         'local' => [
             ['Home Shifting in Rohtak\'s Sectors and Colonies', 'Rohtak has two very different kinds of address, and we plan the move around which one you live in. The HUDA sectors — Sector 1, 2, 3, 6 and 14 — and DLF Colony have wide roads where a full truck can reach the gate, so loading is quick. Older colonies such as Model Town, Shivaji Colony, Prem Nagar and Subhash Nagar have tighter lanes, so we bring a smaller vehicle and shuttle to the main road. Either way the packing is the same: bubble wrap and foam for fragile items, corrugated sheets on furniture edges, and labelled cartons for the kitchen.'],
             ['Car Transport from Rohtak', 'Rohtak lies on NH-9 between Delhi and Hisar, which makes it one of the easier Haryana cities for car carriers to serve. We come to your address in Rohtak, record the car\'s condition with photographs, and load it on an open carrier or a closed one if you prefer the car covered. Bikes are packed separately with foam and corrugated sheets. The same condition report is checked at delivery, and transit insurance covers the vehicle on the road, so you are not driving a long route yourself after a transfer.'],
@@ -339,7 +339,7 @@ $haryanaCities = [
     'meham' => [
         'name' => 'Meham', 'district' => 'Rohtak', 'hindi' => 'महम', 'group' => 'central',
         'about' => 'Meham is a town in Rohtak district on NH-9 between Rohtak and Hansi. We provide packing, moving and vehicle transport from Meham and nearby villages.',
-        'near' => ['rohtak', 'hansi', 'narnaund', 'bhiwani'],
+        'near' => ['rohtak', 'hansi', 'narnaund', 'bhiwani', 'hisar'],
         'local' => [
             ['Home Shifting in Meham', 'Meham is on NH-9 between Rohtak and Hansi. We move family homes from the town and the villages around it, pack furniture and trunks properly and label every carton for easy unpacking.'],
             ['Meham to Rohtak, Hisar and Delhi NCR', 'Being on NH-9, Meham is easy to load for Rohtak and Delhi NCR in one direction and Hansi and Hisar in the other. Most moves to Delhi NCR are delivered the same day or the next, and cars and bikes can travel with your household goods.'],

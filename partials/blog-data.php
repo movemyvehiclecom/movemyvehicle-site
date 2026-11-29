@@ -207,6 +207,7 @@ HTML
 <ul>
   <li><strong>Rohtak → Delhi / Gurugram</strong> — short and quick, usually next-day.</li>
   <li><strong>Rohtak → Chandigarh / Jaipur</strong> — typically one to two days.</li>
+  <li><strong>Rohtak → Hisar</strong> — along the same NH-9 corridor; see <a href="/packers-and-movers-hisar">Hisar packers and movers</a> for our Haryana office.</li>
   <li><strong>Rohtak → other cities</strong> — see the <a href="/cities">cities we cover</a> page.</li>
 </ul>
 
@@ -261,6 +262,7 @@ HTML
 <ul>
   <li><strong>Sirsa → Delhi / Gurugram</strong> — typically one to two days given the distance.</li>
   <li><strong>Sirsa → Punjab (Bathinda, Ludhiana, Amritsar)</strong> — short cross-border routes.</li>
+  <li><strong>Sirsa → Hisar</strong> — also on NH-9; our Haryana office is in <a href="/packers-and-movers-hisar">Hisar, opposite Hisar Cantt</a>.</li>
   <li><strong>Sirsa → Rajasthan (Jaipur and beyond)</strong> — check <a href="/cities">our cities page</a> for specific routes.</li>
 </ul>
 

@@ -50,12 +50,13 @@
   "current": {
     "keyword": "packers and movers hisar",
     "page": "hisar",
-    "day": 3,
+    "day": 4,
     "started": "2026-11-27",
-    "last_run": "2026-11-28",
+    "last_run": "2026-11-29",
     "done_days": [
       1,
-      2
+      2,
+      3
     ]
   },
   "history": []
