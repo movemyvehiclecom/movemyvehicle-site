@@ -300,4 +300,23 @@ $routePages = [
             ['Do you pick up from Kharghar, Ulwe, Vashi and CBD Belapur?', 'Yes. We pick up from every Navi Mumbai node, including Vashi, Nerul, Seawoods, CBD Belapur, Kharghar, Ulwe, Panvel, Airoli and Ghansoli.'],
         ],
     ],
+    'mumbai-to-pune' => [
+        'from' => 'mumbai', 'to' => 'Pune', 'to_page' => '',
+        'title' => 'Packers and Movers Mumbai to Pune | Home, Car & Bike',
+        'desc' => 'Packers and movers from Mumbai to Pune: flat shifting from any suburb, bike transport and car carrier along the Expressway, usually in a day. Free written quote.',
+        'distance' => 'About 150–170 km by road, depending on the suburb', 'via' => 'Mumbai–Pune Expressway, with the ghat section near Khandala', 'transit' => 'Usually delivered the same day or next morning',
+        'intro' => 'Mumbai to Pune is one of the most common moves in Maharashtra, for jobs, transfers and students. We pack your flat in any Mumbai suburb, from Andheri, Borivali and Malad to Chembur, Bandra and Powai, and the truck takes the Mumbai–Pune Expressway. Most household moves are loaded in Mumbai and unloaded in Pune the same day or the next morning.',
+        'sections' => [
+            ['House Shifting from Mumbai to Pune', 'A move starts with a survey at your flat or a video call, after which you get a written quotation that lists packing, labour, transport and insurance separately. Furniture is dismantled and labelled, the kitchen and fragile items are packed in bubble wrap and cartons, and an inventory is made before loading. We book the lift and gate pass at your Mumbai society and agree the unloading time with your Pune building.'],
+            ['Bike and Car Transport from Mumbai to Pune', 'To send only a bike or scooter, it is packed in foam, bubble wrap and corrugated sheets and goes as a parcel from your Mumbai address to your door in Pune, alone or with your household goods. Fuel is drained to a safe level and the condition is noted at pickup and checked at delivery. Cars can go on an open or closed carrier, with a Bilty (LR) number for tracking.'],
+            ['Delivery in Pune and Pimpri-Chinchwad', 'We deliver across Pune: Hinjewadi, Baner, Wakad, Kharadi, Viman Nagar, Hadapsar, Kothrud and the rest, as well as Pimpri-Chinchwad. Many Pune societies and IT-corridor flats ask for a gate pass and a booked lift slot, and some roads restrict heavy vehicles at peak hours, so tell us your society rules when you book.'],
+            ['Mumbai Se Pune Shifting', 'Mumbai se Pune ghar ka saman, bike ya car bhejni ho, to hamari team Andheri, Borivali, Chembur ya kisi bhi suburb se packing karke Pune mein unloading tak sab sambhalti hai. Zyada tar saman usi din ya agle din pahunch jata hai, aur booking se pehle likhit quotation milta hai.'],
+        ],
+        'faqs' => [
+            ['How long does shifting from Mumbai to Pune take?', 'Mumbai to Pune is roughly 150–170 km by road, depending on the suburb you start from. Most household moves are delivered the same day or the next morning, depending on when loading finishes and on traffic on the Expressway and the ghat section.'],
+            ['How can I get bike transport from Mumbai to Pune?', 'Share the bike model, your pickup address in Mumbai and the Pune drop address. The bike is packed in foam and corrugated sheets, sent as a parcel and delivered to your door, and you get a Bilty (LR) number to track it.'],
+            ['What decides the cost of packers and movers from Mumbai to Pune?', 'The volume of goods, the floor and lift at both ends, the packing needed and whether a car or bike is going too. You get a free written quotation with each charge listed before you book.'],
+            ['Can you pick up from Andheri, Borivali, Thane and Navi Mumbai for Pune?', 'Yes. We pick up from every Mumbai suburb and from Thane and Navi Mumbai. For Navi Mumbai starts, see our Navi Mumbai to Pune page.'],
+        ],
+    ],
 ];

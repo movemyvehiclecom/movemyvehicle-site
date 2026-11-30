@@ -736,6 +736,7 @@ $locations['mumbai'] = [
                 ['How long does a move from Malad to Kandivali take?', 'Malad to Kandivali or Goregaon is a short run and is usually done the same day.'],
                 ['What is the cheapest way to shift from Malad to Kharghar?', 'If you are moving a full flat, a single dedicated truck booked for the day is usually the best value, because Malad to Kharghar is a one-day move. For a few items, a part-load costs less. Either way, a written quotation with every item listed avoids surprise charges on the day.'],
                 ['Do you cover Malad West and Malad East?', 'Yes. We shift flats on both sides, from Evershine Nagar, Orlem and Marve Road in Malad West to the societies along the Western Express Highway in Malad East.'],
+                ['What are packers and movers charges in Malad West?', 'There is no fixed price list for Malad West. The charges depend on the size of the flat, the floor and lift at both ends, the packing needed and the distance, so you get a free written quotation that lists packing, labour, transport and insurance separately before you book.'],
             ],
         ],
         'borivali' => [
@@ -863,7 +864,7 @@ $locations['mumbai'] = [
             'about' => 'Navi Mumbai is a planned city of nodes like Vashi, Nerul, Kharghar and Belapur, with a growing IT and business base. We move flats, offices, cars and bikes from every node of Navi Mumbai to anywhere in India.',
             'desc' => 'Packers and movers in Navi Mumbai: flat shifting in Vashi, Nerul, Kharghar, Belapur, Airoli and Ulwe, office moves, and car and bike transport across India.',
             'areas' => ['Vashi', 'Sanpada', 'Nerul', 'Seawoods', 'CBD Belapur', 'Kharghar', 'Ulwe', 'Airoli', 'Ghansoli', 'Kopar Khairane', 'Turbhe', 'Kamothe', 'Kalamboli'],
-            'near' => ['panvel', 'thane', 'chembur', 'kharghar', 'ulwe', 'vashi', 'cbd-belapur'],
+            'near' => ['panvel', 'thane', 'chembur', 'kharghar', 'ulwe', 'vashi', 'cbd-belapur', 'nerul'],
             'local' => [
                 ['Flat Shifting Across Navi Mumbai\'s Nodes', 'Navi Mumbai is planned in nodes, and each one moves a little differently. Vashi, Sanpada and Nerul have many older CIDCO buildings and mid-rise societies, often without a service lift, so the crew is sized for the stairs. Kharghar, Seawoods and the newer parts of Ulwe and Belapur are mostly high-rise societies that need a gate pass and a booked lift. We plan around those rules, dismantle and wrap furniture, pack the kitchen and fragile items in cartons, and label each carton by room.'],
                 ['Kharghar, Ulwe and the Panvel Side', 'Kharghar has become one of the most popular nodes for families, and Ulwe is growing quickly around the new airport and the Atal Setu link to South Mumbai. Many people moving here are coming from Mumbai or Thane into a newly finished tower, where possession dates and society move-in rules matter. If your flat is not ready when the old one has to be vacated, we can hold your goods in storage and deliver them when you get the keys.'],
@@ -907,7 +908,7 @@ $locations['mumbai'] = [
             'name' => 'CBD Belapur', 'district' => 'Thane', 'hindi' => 'सीबीडी बेलापुर', 'group' => 'mmr', 'in' => 'Navi Mumbai',
             'about' => 'CBD Belapur is the business district at the southern end of Navi Mumbai\'s Thane–Belapur corridor, with offices, bank branches, the railway station and residential sectors. We move flats, offices, cars and bikes from CBD Belapur to anywhere in Mumbai and India.',
             'desc' => 'Packers and movers in CBD Belapur, Navi Mumbai: flat and office shifting in Belapur sectors, Seawoods and Agroli, car and bike transport, written quote.',
-            'near' => ['navi-mumbai', 'kharghar', 'panvel', 'vashi'],
+            'near' => ['navi-mumbai', 'kharghar', 'panvel', 'vashi', 'nerul'],
             'areas' => ['CBD Belapur Sector 8', 'CBD Belapur Sector 11', 'CBD Belapur Sector 15', 'CBD Belapur Railway Station', 'Belapur Gaon', 'Agroli', 'Seawoods', 'Nerul', 'Kharghar', 'Kharghar Sector 7'],
             'local' => [
                 ['Packers and Movers near CBD Belapur', 'If you are looking for packers and movers near CBD Belapur, we pick up from every Belapur sector, Belapur Gaon, Agroli and the societies towards Seawoods. Many buildings here are mid-rise with limited parking, so we confirm where the truck can stand, the gate pass and the lift slot with your society before the day, and send extra hands for any building without a service lift.'],
@@ -920,6 +921,25 @@ $locations['mumbai'] = [
                 ['Which are the best packers and movers near CBD Belapur?', 'Pick a mover that surveys your flat, gives a written quotation and a GST invoice, and plans your society\'s gate pass and lift slot in advance. We do all of this for Belapur moves, and most are finished within a day.'],
                 ['Can you move my office in CBD Belapur on a weekend?', 'Yes. Office moves are usually planned after working hours or on a weekend, with desks tagged, files and IT equipment boxed and labelled, so you can open on time at the new address.'],
                 ['What are packers and movers charges in CBD Belapur?', 'There is no fixed rate card. The charges depend on the volume, the floor and lift at both ends, the packing and the distance. You get a free written quotation that lists packing, labour, transport and insurance separately.'],
+            ],
+        ],
+        'nerul' => [
+            'name' => 'Nerul', 'district' => 'Thane', 'hindi' => 'नेरुल', 'group' => 'mmr', 'in' => 'Navi Mumbai',
+            'about' => 'Nerul is a central node of Navi Mumbai between Vashi and CBD Belapur, with a railway station, a busy market, many housing societies and the Palm Beach Road corridor. We move flats, offices, cars and bikes from Nerul to anywhere in Mumbai and India.',
+            'desc' => 'Packers and movers in Nerul, Navi Mumbai: flat shifting in Nerul East and West, Seawoods and Palm Beach Road, car and bike transport, free written quote.',
+            'near' => ['navi-mumbai', 'vashi', 'cbd-belapur', 'kharghar'],
+            'areas' => ['Nerul East', 'Nerul West', 'Nerul Sector 6', 'Nerul Sector 20', 'Nerul Sector 50', 'Nerul Railway Station', 'Nerul Gaon', 'Palm Beach Road', 'Seawoods', 'Sanpada', 'Juinagar'],
+            'local' => [
+                ['Packers and Movers Near Nerul East and West', 'Looking for packers and movers near you in Nerul? We pick up from both sides of the railway line: Nerul West with its older CIDCO sectors and market streets, and Nerul East with newer societies. Older buildings often have no service lift, so we plan crew and handcarts for the stairs, and for societies with a lift we book the slot and gate pass in advance.'],
+                ['Seawoods, Palm Beach Road and Sanpada', 'Many Nerul moves start or end at the societies along Palm Beach Road and around Seawoods, or in neighbouring Sanpada and Juinagar. These are tower societies with moving-hours rules, so we confirm the lift, parking and gate pass with your society office before the day and carry floor protection for lifts and corridors.'],
+                ['Nerul to Mumbai, Thane and Pune', 'Nerul is connected to Mumbai and Thane by the Sion–Panvel Highway and the Thane–Belapur Road, so most moves inside Mumbai Metropolitan Region are packed, loaded and delivered the same day. Pune is a short run by the Mumbai–Pune Expressway. Cars go on an open or closed carrier and bikes are packed in foam and corrugated sheets, each with a Bilty (LR) number.'],
+                ['Nerul Mein Ghar Shift Karna', 'Nerul mein ghar ya office shift karna ho, ya Nerul se Mumbai, Pune ya kisi aur shehar jana ho, hamari team packing se unloading tak sab sambhalti hai. Society ke gate pass aur lift ka time pehle confirm kiya jata hai, aur booking se pehle free written quotation milta hai.'],
+            ],
+            'faqs' => [
+                ['Which packers and movers near me in Nerul will survey the flat first?', 'We do. A survey at your flat or a video call comes first, and you get a written quotation that lists packing, labour, transport and insurance separately before you book. Tell us the sector, the society and the floor so we plan the crew and the lift.'],
+                ['What is the contact number for packers and movers in Nerul?', 'You can call us on ' . SITE_PHONE_DISPLAY . ' or send the pickup and drop details on our quote page, and we will reply with a free written quotation for your Nerul move.'],
+                ['Do you shift flats in Nerul Sector 6, Sector 20 and Sector 50?', 'Yes. We cover every Nerul sector on both sides of the station, as well as Seawoods, Sanpada and Juinagar next door. Share the society and floor when you book.'],
+                ['How long does a move from Nerul to Mumbai or Thane take?', 'A move from Nerul to Mumbai or Thane is usually packed, moved and unloaded the same day, depending on the size of the flat and the lift slots at both buildings.'],
             ],
         ],
         'kharghar' => [
@@ -976,6 +996,7 @@ $locations['mumbai'] = [
                 ['Do you shift flats in Taloja Phase 1 and Phase 2 and Karanjade?', 'Yes. Taloja Phase 1 and Phase 2, Karanjade, Kamothe and Kalamboli are all regular pickups for us. Many of the societies there are new towers, so we book the lift and the gate pass for your shifting day.'],
                 ['Which packers and movers in Panvel, Navi Mumbai handle society moves?', 'We handle society moves in Panvel and New Panvel, including gate pass, service lift and moving-hours rules. Tell us the society and floor when you book and the written quotation is made for that building.'],
                 ['What do packers and movers in Panvel and Kamothe charge?', 'The price depends on the volume, the floors and lifts at both ends, the packing and the distance, not on a fixed rate card. You get a free written quotation before booking, with each charge listed.'],
+                ['Are there good packers and movers in Panvel for a move to or from Mumbai?', 'Yes. Panvel to Mumbai and Mumbai to Panvel are routine same-day moves for us, through the Sion–Panvel Highway. We survey the flat, book the lift and gate pass at both societies and give a written quotation before you commit.'],
             ],
         ],
         'kalyan' => [

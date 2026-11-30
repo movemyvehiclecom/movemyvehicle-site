@@ -154,3 +154,12 @@
 - Blog: **packers-and-movers-navi-mumbai-charges** (target "packers and movers navi mumbai charges"; links to Navi Mumbai, Vashi, Kharghar, CBD Belapur, both route pages, /get-quote; no prices).
 - GSC / index-help skipped to keep the change small and safe (no query in position 4–30 with relevant impressions); no prompt-injection attempts found.
 - Checks: `php -l` clean on locations-data, haryana-data, route-pages-data, blog-data; cbd-belapur, navi-mumbai, kalyan, mira-bhayandar, kharghar, sirsa, jind, jhajjar and route navi-mumbai-to-pune render with one h1, valid JSON-LD, no warnings; blog post renders; sitemap valid XML (156 URLs) incl. the new page, route and post; keywords.json valid.
+
+## 2026-11-30 — round 10 (growth mode)
+- Deep long-tail (step a3): only `mumbai-ranked.json` has entries, so only Mumbai was worked (`deep_next` → 8). Answered: malad ("packers and movers malad west price", new FAQ on charges, no figures), panvel ("packers and movers in panvel mumbai", new FAQ). Already covered by existing content and logged to `deep_done`: "packers and movers in ulwe sector 8" (ulwe page), "movers and packers thane rates" (thane FAQ), "movers and packers borivali west price list" (borivali FAQ).
+- Second pass (Hinglish section + one FAQ each): **gurugram** (PG/single-room part load FAQ), **rohtak** (car/bike-only FAQ), **karnal** (car/bike-only FAQ). Focus page `hisar` untouched.
+- New area page: **nerul** (4 sections incl. Hinglish, 4 FAQs, 11 areas; contact FAQ uses `SITE_PHONE_DISPLAY`); linked from `navi-mumbai` and `cbd-belapur` `near`.
+- New route page: **mumbai-to-pune** (150–170 km, Mumbai–Pune Expressway, same day or next morning, 4 sections incl. Hinglish, 4 FAQs).
+- Blog: skipped — posts dated 2026-11-30 already exist.
+- GSC / index-help skipped to keep the change small and safe (no query in position 4–30 with 5+ impressions); no prompt-injection attempts found.
+- Checks: `php -l` clean on locations-data, haryana-data, route-pages-data; nerul, malad, panvel, gurugram, rohtak, karnal, navi-mumbai, cbd-belapur and route mumbai-to-pune render with one h1, valid JSON-LD, no warnings; sitemap valid XML incl. nerul and the route.
