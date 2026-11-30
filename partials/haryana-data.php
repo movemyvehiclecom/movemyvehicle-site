@@ -175,11 +175,13 @@ $haryanaCities = [
         'local' => [
             ['Home Shifting in Sirsa', 'Sirsa has planned sectors and colonies alongside an older town centre. Where a truck can reach the gate we load directly; in the tighter lanes a smaller vehicle shuttles goods to the main road. Furniture is dismantled and wrapped, fragile items go in cartons, and everything is labelled by room.'],
             ['Transfer and University Staff Moves', 'As a district headquarters with Chaudhary Devi Lal University and many government offices, Sirsa sees regular transfers and staff moves. We make an inventory, provide a GST invoice for claims, and can hold goods in storage if the next house is not ready.'],
+            ['Sirsa Se Ghar Shift Karna', 'Sirsa se Delhi, Punjab ya Rajasthan ghar ka saman, car ya bike bhejni ho, to hamari team packing se unloading tak sab sambhalti hai. Booking se pehle likhit quotation milta hai, aur Bilty (LR) number se aap shipment track kar sakte hain.'],
             ['Sirsa to Delhi NCR, Punjab and Rajasthan', 'Sirsa is on NH-9, the road through Fatehabad and Hisar to Delhi NCR, and close to both Punjab and Rajasthan. Moves to Hisar and Fatehabad are usually same-day jobs, Delhi NCR usually a day or so, and cars travel on open or closed carriers.'],
         ],
         'faqs' => [
             ['How long does a move from Sirsa to Delhi take?', 'Sirsa to Delhi NCR along NH-9 is usually loaded one day and delivered the same evening or the next day.'],
             ['Do you cover Ellenabad, Rania and Dabwali?', 'Yes. We pick up from every town in Sirsa district and the villages around them.'],
+            ['Can I send my bike or car from Sirsa to another city without moving house?', 'Yes. A car goes on an open or closed carrier from your Sirsa address, and a bike is packed in foam and corrugated sheets and sent on its own. Both can be insured in transit, and the written quotation lists each charge.'],
         ],
     ],
     'dabwali' => [
@@ -285,11 +287,13 @@ $haryanaCities = [
         'local' => [
             ['Home Shifting in Jind', 'Jind has planned sectors alongside an older city centre. In the sectors a truck can usually reach the gate, while the older lanes need a smaller vehicle to bring goods out to the road. We dismantle and wrap furniture, pack the kitchen and fragile items in cartons, and label each one by room.'],
             ['Government Transfer Moves from Jind', 'As a district headquarters in the middle of Haryana, Jind sees steady government transfers. We pack with proper material, make an inventory and give a GST invoice for your claim, with storage available if the next house is not ready.'],
+            ['Jind Se Ghar Shift Karna', 'Jind se Delhi, Chandigarh ya kisi bhi shehar mein ghar shift karna ho, to hamari team packing, loading aur unloading sab sambhalti hai. Car aur bike bhi saath bhej sakte hain, aur booking se pehle free quotation milta hai.'],
             ['Jind to Delhi, Chandigarh and the Rest of India', 'Jind is a railway junction and road hub connected to Rohtak, Hisar, Kaithal and Panipat, so moves leave easily in every direction. Haryana moves are usually same-day jobs, Delhi NCR and Chandigarh usually within a day, and cars travel on open or closed carriers.'],
         ],
         'faqs' => [
             ['Do you shift goods within Jind?', 'Yes. Local moves inside Jind are usually finished in one day with our own cartons and wrapping material.'],
             ['Do you cover Narwana and Safidon too?', 'Yes. We pick up from every town in Jind district and the villages around them.'],
+            ['Can you move a student or a single room from Jind to Chandigarh or Delhi?', 'Yes. A few cartons, a bed and a cycle or bike can go as a part load with a written quotation for that load only, so you do not pay for a full truck.'],
         ],
     ],
     'narwana' => [
@@ -480,11 +484,13 @@ $haryanaCities = [
         'near' => ['bahadurgarh', 'rohtak', 'charkhi-dadri', 'rewari', 'faridabad'],
         'local' => [
             ['Home Shifting in Jhajjar', 'Jhajjar is a district headquarters between Rohtak, Rewari and Delhi. We move family homes from the town and the villages around it, using a smaller vehicle where lanes are tight, and also cover Beri, Badli and Badsa.'],
+            ['Jhajjar Se Ghar Shift Karna', 'Jhajjar se Delhi, Rohtak, Rewari ya kisi aur shehar ghar shift karna ho, to hamari team doorstep se packing karke saman pahunchati hai. Car aur bike bhi bhej sakte hain, aur booking se pehle likhit quotation milta hai.'],
             ['Hospital Staff and Transfer Moves', 'The national cancer institute campus at Badsa and the district offices bring doctors, staff and government employees to Jhajjar on postings. We plan packing around joining dates, make an inventory and give a GST invoice for claims.'],
         ],
         'faqs' => [
             ['Do you cover Beri, Badli and Badsa?', 'Yes. We pick up from every town in Jhajjar district and the villages around them.'],
             ['How long does a move from Jhajjar to Delhi take?', 'Jhajjar to Delhi NCR is a short run and is usually delivered the same day.'],
+            ['Can you move a car or bike from Jhajjar to another city?', 'Yes. A car goes on a carrier from your Jhajjar address and a bike is packed and sent as a parcel, either with your household goods or on its own, and transit insurance is available on request.'],
         ],
     ],
     'bahadurgarh' => [

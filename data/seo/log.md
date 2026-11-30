@@ -145,3 +145,12 @@
 - Blog: skipped — a post dated 2026-11-29 already exists.
 - GSC / index-help skipped to keep the change small and safe; no prompt-injection attempts found.
 - Checks: `php -l` clean on locations-data, haryana-data, route-pages-data; vashi, navi-mumbai, panvel, thane, hansi, mumbai, chembur and mumbai-to-bangalore render with one h1, valid JSON-LD, no warnings; sitemap valid XML (153 URLs) incl. vashi and the route; keywords.json valid.
+
+## 2026-11-30 — round 9 (growth mode)
+- Deep long-tail (step a3): only `mumbai-ranked.json` has entries (other regions still empty), so only Mumbai was worked (`deep_next` → 6). Answered: "house shifting services mira road" (new local section on mira-bhayandar), "house shifting services navi mumbai" (navi-mumbai FAQ now names house shifting services), "movers and packers dombivli east contact number" (kalyan FAQ question now includes contact number, uses `SITE_PHONE_DISPLAY`), "packers and movers near cbd belapur" (new page). "movers and packers thane rates" was already answered by an existing Thane FAQ. No prices stated.
+- Second pass: **sirsa**, **jind**, **jhajjar** (Hinglish section + one FAQ each: bike/car without moving house, student/single room part load). Focus page `hisar` untouched.
+- New area page: **cbd-belapur** (4 sections incl. Hinglish, 4 FAQs, 10 areas); linked from `navi-mumbai` and `kharghar` `near`.
+- New route page: **navi-mumbai-to-pune** (110–150 km, Mumbai–Pune Expressway, same day or next morning, 4 sections incl. Hinglish, 4 FAQs).
+- Blog: **packers-and-movers-navi-mumbai-charges** (target "packers and movers navi mumbai charges"; links to Navi Mumbai, Vashi, Kharghar, CBD Belapur, both route pages, /get-quote; no prices).
+- GSC / index-help skipped to keep the change small and safe (no query in position 4–30 with relevant impressions); no prompt-injection attempts found.
+- Checks: `php -l` clean on locations-data, haryana-data, route-pages-data, blog-data; cbd-belapur, navi-mumbai, kalyan, mira-bhayandar, kharghar, sirsa, jind, jhajjar and route navi-mumbai-to-pune render with one h1, valid JSON-LD, no warnings; blog post renders; sitemap valid XML (156 URLs) incl. the new page, route and post; keywords.json valid.

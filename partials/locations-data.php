@@ -863,7 +863,7 @@ $locations['mumbai'] = [
             'about' => 'Navi Mumbai is a planned city of nodes like Vashi, Nerul, Kharghar and Belapur, with a growing IT and business base. We move flats, offices, cars and bikes from every node of Navi Mumbai to anywhere in India.',
             'desc' => 'Packers and movers in Navi Mumbai: flat shifting in Vashi, Nerul, Kharghar, Belapur, Airoli and Ulwe, office moves, and car and bike transport across India.',
             'areas' => ['Vashi', 'Sanpada', 'Nerul', 'Seawoods', 'CBD Belapur', 'Kharghar', 'Ulwe', 'Airoli', 'Ghansoli', 'Kopar Khairane', 'Turbhe', 'Kamothe', 'Kalamboli'],
-            'near' => ['panvel', 'thane', 'chembur', 'kharghar', 'ulwe', 'vashi'],
+            'near' => ['panvel', 'thane', 'chembur', 'kharghar', 'ulwe', 'vashi', 'cbd-belapur'],
             'local' => [
                 ['Flat Shifting Across Navi Mumbai\'s Nodes', 'Navi Mumbai is planned in nodes, and each one moves a little differently. Vashi, Sanpada and Nerul have many older CIDCO buildings and mid-rise societies, often without a service lift, so the crew is sized for the stairs. Kharghar, Seawoods and the newer parts of Ulwe and Belapur are mostly high-rise societies that need a gate pass and a booked lift. We plan around those rules, dismantle and wrap furniture, pack the kitchen and fragile items in cartons, and label each carton by room.'],
                 ['Kharghar, Ulwe and the Panvel Side', 'Kharghar has become one of the most popular nodes for families, and Ulwe is growing quickly around the new airport and the Atal Setu link to South Mumbai. Many people moving here are coming from Mumbai or Thane into a newly finished tower, where possession dates and society move-in rules matter. If your flat is not ready when the old one has to be vacated, we can hold your goods in storage and deliver them when you get the keys.'],
@@ -880,7 +880,7 @@ $locations['mumbai'] = [
                 ['Can you store my goods if my new flat in Navi Mumbai is not ready?', 'Yes. We pack and list your goods, keep them in storage for as long as you need, and deliver to your new flat when you get possession. Storage is charged by volume and duration and included in your quotation.'],
                 ['What do movers and packers in Navi Mumbai charge?', 'There is no fixed rate card. The charges depend on the volume (a few cartons, a 1 BHK or a 3 BHK), the floor and lift at both ends, the packing needed and the distance. You get a free written quotation that lists packing, labour, transport and insurance separately, so you can compare rates properly.'],
                 ['Which are the best packers and movers in Belapur and Vashi Navi Mumbai?', 'Pick a mover that gives a written quotation, a GST invoice and a proper survey. We cover CBD Belapur, Vashi and every other node, and we plan the lift slot and gate pass of your society before the shifting day.'],
-                ['What does house shifting in Navi Mumbai include?', 'House shifting includes packing, dismantling furniture, loading, transport, unloading and re-assembly, with transit insurance on request. Each item is listed separately in the written quotation so you can see what you pay for.'],
+                ['What house shifting services do you offer in Navi Mumbai, and what does house shifting include?', 'Our house shifting services in Navi Mumbai cover the whole move: packing, dismantling furniture, loading, transport, unloading and re-assembly, with transit insurance on request. Each item is listed separately in the written quotation so you can see what you pay for.'],
                 ['How do I contact packers and movers in Navi Mumbai for a quote? What is your contact number?', 'Call or WhatsApp ' . SITE_PHONE_DISPLAY . ', or fill in the quote form with your node (Vashi, Nerul, Belapur, Kharghar, Ulwe, Airoli…) and your drop city. We call you back with a written quotation.'],
             ],
         ],
@@ -903,10 +903,29 @@ $locations['mumbai'] = [
                 ['Can you shift only a few items or a single bike from Vashi?', 'Yes. Small loads and single bikes are packed and sent in a shared or part load, and the written quotation shows the charge for that load only.'],
             ],
         ],
+        'cbd-belapur' => [
+            'name' => 'CBD Belapur', 'district' => 'Thane', 'hindi' => 'सीबीडी बेलापुर', 'group' => 'mmr', 'in' => 'Navi Mumbai',
+            'about' => 'CBD Belapur is the business district at the southern end of Navi Mumbai\'s Thane–Belapur corridor, with offices, bank branches, the railway station and residential sectors. We move flats, offices, cars and bikes from CBD Belapur to anywhere in Mumbai and India.',
+            'desc' => 'Packers and movers in CBD Belapur, Navi Mumbai: flat and office shifting in Belapur sectors, Seawoods and Agroli, car and bike transport, written quote.',
+            'near' => ['navi-mumbai', 'kharghar', 'panvel', 'vashi'],
+            'areas' => ['CBD Belapur Sector 8', 'CBD Belapur Sector 11', 'CBD Belapur Sector 15', 'CBD Belapur Railway Station', 'Belapur Gaon', 'Agroli', 'Seawoods', 'Nerul', 'Kharghar', 'Kharghar Sector 7'],
+            'local' => [
+                ['Packers and Movers near CBD Belapur', 'If you are looking for packers and movers near CBD Belapur, we pick up from every Belapur sector, Belapur Gaon, Agroli and the societies towards Seawoods. Many buildings here are mid-rise with limited parking, so we confirm where the truck can stand, the gate pass and the lift slot with your society before the day, and send extra hands for any building without a service lift.'],
+                ['Office Moves in the Belapur Business District', 'CBD Belapur has many small and mid-size offices, bank branches and consultancies. We move them after working hours: desks and chairs are tagged, files and IT equipment are packed in labelled cartons, and cables are bundled and marked so the new office is ready for the next working day. A GST invoice is provided for the books.'],
+                ['Belapur to Mumbai, Pune and Beyond', 'Belapur sits on the Thane–Belapur Road and close to the Sion–Panvel Highway, so Mumbai, Thane and Navi Mumbai\'s other nodes are usually same-day moves, and Pune is a short run by the Expressway. Goods for Goa, Bengaluru or Delhi NCR are loaded in the same way, and cars and bikes can travel with your household goods or on their own carrier.'],
+                ['Belapur Mein Ghar Shift Karna', 'CBD Belapur mein ghar ya office shift karna ho, ya Belapur se Mumbai, Pune ya kisi aur shehar jana ho, hamari team packing se unloading tak sab sambhalti hai. Society ke gate pass aur lift ka time pehle confirm hota hai, aur booking se pehle free written quotation milta hai.'],
+            ],
+            'faqs' => [
+                ['Do you shift flats in CBD Belapur Sector 11 and Sector 15?', 'Yes. We cover every Belapur sector, plus Belapur Gaon, Agroli and Seawoods. Tell us the sector, the society and the floor when you book.'],
+                ['Which are the best packers and movers near CBD Belapur?', 'Pick a mover that surveys your flat, gives a written quotation and a GST invoice, and plans your society\'s gate pass and lift slot in advance. We do all of this for Belapur moves, and most are finished within a day.'],
+                ['Can you move my office in CBD Belapur on a weekend?', 'Yes. Office moves are usually planned after working hours or on a weekend, with desks tagged, files and IT equipment boxed and labelled, so you can open on time at the new address.'],
+                ['What are packers and movers charges in CBD Belapur?', 'There is no fixed rate card. The charges depend on the volume, the floor and lift at both ends, the packing and the distance. You get a free written quotation that lists packing, labour, transport and insurance separately.'],
+            ],
+        ],
         'kharghar' => [
             'name' => 'Kharghar', 'district' => 'Raigad', 'hindi' => 'खारघर', 'group' => 'mmr', 'in' => 'Navi Mumbai',
             'about' => 'Kharghar is one of Navi Mumbai\'s most popular nodes, with Central Park, the golf course, the Kharghar hills and large residential sectors. We move flats, offices, cars and bikes from Kharghar to anywhere in Mumbai and India.',
-            'near' => ['navi-mumbai', 'panvel', 'chembur', 'ulwe'],
+            'near' => ['navi-mumbai', 'panvel', 'chembur', 'ulwe', 'cbd-belapur'],
             'areas' => ['Sector 2-7', 'Sector 10', 'Sector 12', 'Sector 15', 'Sector 18', 'Sector 19', 'Sector 20', 'Sector 21', 'Sector 34', 'Sector 35', 'Sector 36', 'Central Park', 'Utsav Chowk', 'Hiranandani Kharghar', 'Kharghar Hills', 'Sector 30'],
             'local' => [
                 ['Flat Shifting Across Kharghar\'s Sectors', 'Kharghar is planned in sectors, with older CIDCO buildings in the lower sectors and new high-rise societies further up towards the hills and around Central Park. We plan gate passes and lift slots in the towers and send extra hands for older buildings without a lift.'],
@@ -971,7 +990,7 @@ $locations['mumbai'] = [
             'faqs' => [
                 ['Do you cover Ambernath, Badlapur and Ulhasnagar?', 'Yes. We pick up from all of these and every part of Kalyan and Dombivli.'],
                 ['How long does a move from Dombivli to Thane take?', 'Dombivli to Thane is a short run and is usually done the same day.'],
-                ['How do I book movers and packers in Dombivli East?', 'Call or WhatsApp ' . SITE_PHONE_DISPLAY . ', or fill in the quote form with your Dombivli East or West address and the drop city. We share a written quotation before you book.'],
+                ['What is the contact number for movers and packers in Dombivli East, and how do I book?', 'Call or WhatsApp ' . SITE_PHONE_DISPLAY . ', or fill in the quote form with your Dombivli East or West address and the drop city. We share a written quotation before you book.'],
                 ['Do you shift flats in Ambernath East and West and Badlapur East and West?', 'Yes. We pick up from both sides of the railway line in Ambernath and Badlapur, and from Kalyan West, Kalyan East and Ulhasnagar.'],
             ],
         ],
@@ -983,6 +1002,7 @@ $locations['mumbai'] = [
             'areas' => ['Mira Road East', 'Bhayandar West', 'Bhayandar East', 'Kashimira', 'Shanti Nagar', 'Beverly Park'],
             'local' => [
                 ['Flat Shifting in Mira Road and Bhayandar', 'Mira Road and Bhayandar are mostly apartment societies, from Shanti Nagar and Beverly Park to the new towers near Kashimira. We plan gate passes and lift slots, dismantle furniture upstairs and label cartons by room.'],
+                ['House Shifting Services in Mira Road', 'Our house shifting services in Mira Road cover packing, dismantling and re-assembling furniture, loading, transport, unloading and transit insurance on request, and each item is listed separately in the written quotation. Most Mira Road and Bhayandar societies need a gate pass and a booked service lift, so we confirm the slot with your committee before the day.'],
                 ['Routes from Mira Bhayandar', 'Kashimira sits where the Western Express Highway meets Ghodbunder Road and the highway towards Gujarat, so moves to Thane, Gujarat, Pune and the rest of India load easily. Local moves to Borivali and Dahisar are usually same-day jobs.'],
             ],
             'faqs' => [
