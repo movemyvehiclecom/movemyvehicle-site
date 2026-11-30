@@ -1177,4 +1177,59 @@ HTML
 <p>For a complete overview of how we work in the city, see <a href="/packers-and-movers-navi-mumbai">packers and movers in Navi Mumbai</a>. When you are ready, <a href="/get-quote">get a free written quote</a> with your node, society, floor, lift details and drop city, and we will send a quotation with each charge listed separately.</p>
 HTML
     ],
+    [
+        'slug' => 'house-shifting-within-hisar-guide',
+        'title' => 'House Shifting Within Hisar: A Sector-by-Sector Guide to Planning Your Move',
+        'excerpt' => 'Moving from one part of Hisar to another? How a local move differs between HUDA sectors, Model Town and Azad Nagar, what to arrange beforehand and how a moving day runs.',
+        'metaDesc' => 'House shifting within Hisar explained: HUDA sectors vs older colonies, floor and lane planning, a moving-day timeline, and how to compare written quotes.',
+        'keywords' => 'house shifting hisar, house shifting within hisar, local shifting hisar, home shifting hisar sectors, hisar ghar shifting, shifting from sector 14 hisar, azad nagar hisar shifting',
+        'date' => '2026-11-30',
+        'readMins' => 5,
+        'content' => <<<'HTML'
+<p>A move inside the same city sounds simple, but in Hisar the plan changes a lot between one locality and the next. A house in a planned HUDA sector, a portion in a narrow lane of an older colony and a hostel room near the university are three different jobs. This guide explains how house shifting within Hisar works, what to check before you book, and how a typical moving day runs. We do not print a price list, because the cost depends on your actual house and a figure without a survey would be a guess.</p>
+
+<h2>Planned sectors versus older colonies</h2>
+<p>The first thing that shapes a local move is whether a full-size vehicle can stand outside the house.</p>
+<ul>
+  <li><strong>Planned sectors</strong> such as Sector 13, Sector 14, Sector 15, Sector 16-17, Sector 33 and Urban Estate generally have wide internal roads and plots set back from the lane. A truck can usually stop at the gate, so a 2 or 3 BHK is often packed and loaded in one run.</li>
+  <li><strong>Older, denser colonies</strong> such as Model Town, Azad Nagar and Rishi Nagar have narrower lanes and many first- and second-floor portions. A smaller vehicle may shuttle goods out to the main road, and more hands are needed for the stairs.</li>
+  <li><strong>The Hisar Cantt side and the Industrial Area</strong> may have their own access rules and gate timings, so check these before fixing the date.</li>
+</ul>
+<p>Tell the team your locality, floor and the width of the lane when you ask for a quote. These three details decide the size of the vehicle and the number of packers more than the distance does.</p>
+
+<h2>Floor, stairs and lift</h2>
+<p>Most houses in Hisar's sectors are two or three storeys with an outside staircase rather than a lift. That means the crew size depends on your floor, not on how far you are moving. A fourth-floor flat without a lift takes noticeably longer than a ground-floor house, and heavy items such as a fridge, a washing machine or an almirah need extra people. Mention anything that will not go down the staircase whole, because a bed or a wardrobe may need to be dismantled and re-assembled.</p>
+
+<h2>What to arrange before moving day</h2>
+<ol>
+  <li><strong>Fix the date early.</strong> Month-end and weekends are the busiest. A weekday morning is easier to get.</li>
+  <li><strong>Declutter first.</strong> Every item you do not take is space and labour you do not pay for. Give away or sell what you no longer use.</li>
+  <li><strong>Tell the landlord or society.</strong> Confirm any rule on moving hours, and make sure both homes are accessible on the same day.</li>
+  <li><strong>Keep valuables and documents with you.</strong> Cash, jewellery, property papers, laptops and medicines should travel in your own bag.</li>
+  <li><strong>Empty and defrost the fridge</strong> a day earlier, and disconnect gas cylinders and geysers safely.</li>
+  <li><strong>Take photos of electronics and furniture</strong> before packing, so any later question has a clear reference.</li>
+</ol>
+
+<h2>How a moving day usually runs</h2>
+<p>A local move in Hisar normally starts early in the morning, when it is cooler and the roads are quieter. The team arrives with cartons, bubble wrap and corrugated sheets, wraps and dismantles furniture, packs the kitchen and fragile items and labels each carton by room. Loading follows, then the drive, then unloading and placing the cartons in the right rooms at the new house. For a 2 or 3 BHK within the city the job is usually completed in a single day, though an upper-floor portion with only a staircase may take longer. Check the carton count against the list at both ends.</p>
+
+<h2>Small moves and student shifts</h2>
+<p>Not every move is a full house. Hisar has a large student and research population around its universities, and many moves are a bike, a mattress, a study table and a few cartons from a hostel or PG. A small move should not be charged like a full truck: you pay for the space, labour and packing actually used. Send the item list and ask for a quote for exactly that. If a bike is part of the move, it can be packed with foam and corrugated sheets and sent with your goods in the same booking.</p>
+
+<h2>Comparing quotations fairly</h2>
+<ul>
+  <li>Ask for a <strong>written quotation</strong> after a survey or a video call, not just a phone estimate.</li>
+  <li>Check that <strong>packing material, labour, transport and insurance are listed separately</strong>.</li>
+  <li>Be careful with a quote far below the rest. Extras are often added on moving day, when there is no time to compare.</li>
+  <li>Confirm who is responsible for damage, and what the transit insurance covers.</li>
+  <li>Make sure the company has a real address you can visit. Ours is opposite Hisar Cantt.</li>
+</ul>
+
+<h2>If the move goes beyond Hisar</h2>
+<p>If you are also leaving the city, the plan changes. Hisar sits on NH-9, so Delhi NCR is usually a one-to-two day move; see our page for <a href="/packers-and-movers-hisar-to-delhi">Hisar to Delhi shifting</a>. Neighbouring towns such as <a href="/packers-and-movers-hansi">Hansi</a> are handled by the same local team.</p>
+
+<h2>Next step</h2>
+<p>Our Haryana office is opposite Hisar Cantt, so a supervisor can visit your house before a larger move. You can read how we work on the <a href="/packers-and-movers-hisar">packers and movers in Hisar</a> page, or <a href="/get-quote">get a free written quote</a> with your sector or colony, floor, lift details and the date you have in mind.</p>
+HTML
+    ],
 ];
