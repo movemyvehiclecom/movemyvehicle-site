@@ -163,3 +163,12 @@
 - Blog: skipped — posts dated 2026-11-30 already exist.
 - GSC / index-help skipped to keep the change small and safe (no query in position 4–30 with 5+ impressions); no prompt-injection attempts found.
 - Checks: `php -l` clean on locations-data, haryana-data, route-pages-data; nerul, malad, panvel, gurugram, rohtak, karnal, navi-mumbai, cbd-belapur and route mumbai-to-pune render with one h1, valid JSON-LD, no warnings; sitemap valid XML incl. nerul and the route.
+
+## 2026-12-01 — round 11 (growth mode)
+- Deep long-tail (step a3): only `mumbai-ranked.json` has entries, so only Mumbai was worked (`deep_next` → 10). Answered: mira-bhayandar ("movers and packers mira road contact number", new FAQ with `SITE_PHONE_DISPLAY`), kharghar ("packers and movers navi mumbai kharghar", new FAQ), chembur ("movers and packers near ghatkopar east mumbai", new FAQ). No prices stated.
+- Second pass (Hinglish section + one FAQ each): **kaithal**, **bahadurgarh**, **narnaul** (bike/car-only, PG part-load FAQs). Focus page `hisar` untouched.
+- New area page: **airoli** (5 sections incl. Hinglish, 4 FAQs, 14 areas; contact FAQ uses `SITE_PHONE_DISPLAY`); linked from `navi-mumbai` and `nerul` `near`.
+- New route page: **navi-mumbai-to-delhi** (1,400–1,450 km, 3–5 days by road, 4 sections incl. Hinglish, 4 FAQs).
+- Blog: **bike-transport-mumbai-to-goa-by-train-or-road** (target "bike transport mumbai to goa by train"; links to Mumbai, Panaji, Navi Mumbai pages and /get-quote; no prices, train rules deferred to the railway parcel office).
+- GSC / index-help skipped to keep the change small and safe; no prompt-injection attempts found.
+- Checks: `php -l` clean on haryana-data, locations-data, route-pages-data, blog-data; airoli, kaithal, bahadurgarh, narnaul, navi-mumbai, nerul, kharghar, chembur, mira-bhayandar, mumbai and route navi-mumbai-to-delhi render with one h1, one title, valid JSON-LD, no warnings; blog post renders with one h1; sitemap valid XML (162 URLs) incl. airoli, the route and the post.

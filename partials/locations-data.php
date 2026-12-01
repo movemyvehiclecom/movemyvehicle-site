@@ -817,6 +817,7 @@ $locations['mumbai'] = [
             'faqs' => [
                 ['How long does a move from Chembur to Navi Mumbai take?', 'Chembur to Vashi, Nerul or Kharghar is a short run and is usually done the same day.'],
                 ['Do you cover Ghatkopar, Kurla and Sion?', 'Yes. We pick up from all of these areas.'],
+                ['Are there movers and packers near Ghatkopar East, Mumbai?', 'Yes. We pick up from Ghatkopar East and West, next to Chembur and Kurla, and move flats, cars and bikes across Mumbai and India. Tell us the society and floor and we book the lift slot and plan the vehicle for your lane before the shifting day.'],
                 ['Do you shift flats in Kurla West, Kurla East and Tilak Nagar?', 'Yes. We cover Kurla West and East, Tilak Nagar, Chembur and Ghatkopar East and West. Many buildings here are older and without a lift, so we plan the crew size for the stairs.'],
             ],
         ],
@@ -864,7 +865,7 @@ $locations['mumbai'] = [
             'about' => 'Navi Mumbai is a planned city of nodes like Vashi, Nerul, Kharghar and Belapur, with a growing IT and business base. We move flats, offices, cars and bikes from every node of Navi Mumbai to anywhere in India.',
             'desc' => 'Packers and movers in Navi Mumbai: flat shifting in Vashi, Nerul, Kharghar, Belapur, Airoli and Ulwe, office moves, and car and bike transport across India.',
             'areas' => ['Vashi', 'Sanpada', 'Nerul', 'Seawoods', 'CBD Belapur', 'Kharghar', 'Ulwe', 'Airoli', 'Ghansoli', 'Kopar Khairane', 'Turbhe', 'Kamothe', 'Kalamboli'],
-            'near' => ['panvel', 'thane', 'chembur', 'kharghar', 'ulwe', 'vashi', 'cbd-belapur', 'nerul'],
+            'near' => ['panvel', 'thane', 'chembur', 'kharghar', 'ulwe', 'vashi', 'cbd-belapur', 'nerul', 'airoli'],
             'local' => [
                 ['Flat Shifting Across Navi Mumbai\'s Nodes', 'Navi Mumbai is planned in nodes, and each one moves a little differently. Vashi, Sanpada and Nerul have many older CIDCO buildings and mid-rise societies, often without a service lift, so the crew is sized for the stairs. Kharghar, Seawoods and the newer parts of Ulwe and Belapur are mostly high-rise societies that need a gate pass and a booked lift. We plan around those rules, dismantle and wrap furniture, pack the kitchen and fragile items in cartons, and label each carton by room.'],
                 ['Kharghar, Ulwe and the Panvel Side', 'Kharghar has become one of the most popular nodes for families, and Ulwe is growing quickly around the new airport and the Atal Setu link to South Mumbai. Many people moving here are coming from Mumbai or Thane into a newly finished tower, where possession dates and society move-in rules matter. If your flat is not ready when the old one has to be vacated, we can hold your goods in storage and deliver them when you get the keys.'],
@@ -927,7 +928,7 @@ $locations['mumbai'] = [
             'name' => 'Nerul', 'district' => 'Thane', 'hindi' => 'नेरुल', 'group' => 'mmr', 'in' => 'Navi Mumbai',
             'about' => 'Nerul is a central node of Navi Mumbai between Vashi and CBD Belapur, with a railway station, a busy market, many housing societies and the Palm Beach Road corridor. We move flats, offices, cars and bikes from Nerul to anywhere in Mumbai and India.',
             'desc' => 'Packers and movers in Nerul, Navi Mumbai: flat shifting in Nerul East and West, Seawoods and Palm Beach Road, car and bike transport, free written quote.',
-            'near' => ['navi-mumbai', 'vashi', 'cbd-belapur', 'kharghar'],
+            'near' => ['navi-mumbai', 'vashi', 'cbd-belapur', 'kharghar', 'airoli'],
             'areas' => ['Nerul East', 'Nerul West', 'Nerul Sector 6', 'Nerul Sector 20', 'Nerul Sector 50', 'Nerul Railway Station', 'Nerul Gaon', 'Palm Beach Road', 'Seawoods', 'Sanpada', 'Juinagar'],
             'local' => [
                 ['Packers and Movers Near Nerul East and West', 'Looking for packers and movers near you in Nerul? We pick up from both sides of the railway line: Nerul West with its older CIDCO sectors and market streets, and Nerul East with newer societies. Older buildings often have no service lift, so we plan crew and handcarts for the stairs, and for societies with a lift we book the slot and gate pass in advance.'],
@@ -942,6 +943,26 @@ $locations['mumbai'] = [
                 ['How long does a move from Nerul to Mumbai or Thane take?', 'A move from Nerul to Mumbai or Thane is usually packed, moved and unloaded the same day, depending on the size of the flat and the lift slots at both buildings.'],
             ],
         ],
+        'airoli' => [
+            'name' => 'Airoli', 'district' => 'Thane', 'hindi' => 'ऐरोली', 'group' => 'mmr', 'in' => 'Navi Mumbai',
+            'about' => 'Airoli is the northern gateway of Navi Mumbai on the Thane–Belapur Road, next to the Airoli bridge to Mulund and Thane, with numbered sectors, an IT park corridor and many housing societies. We move flats, offices, cars and bikes from Airoli to anywhere in Mumbai and India.',
+            'desc' => 'Packers and movers in Airoli, Navi Mumbai: flat shifting in Airoli Sector 3 and other sectors, office moves, car and bike transport, free written quote.',
+            'near' => ['navi-mumbai', 'thane', 'mulund', 'nerul'],
+            'areas' => ['Airoli Sector 1', 'Airoli Sector 2', 'Airoli Sector 3', 'Airoli Sector 4', 'Airoli Sector 5', 'Airoli Sector 8', 'Airoli Sector 10', 'Airoli Sector 15', 'Airoli Sector 19', 'Airoli Sector 20', 'Airoli Railway Station', 'Airoli Bridge', 'Ghansoli', 'Kopar Khairane'],
+            'local' => [
+                ['Packers and Movers in Airoli Sector 3 and Nearby Sectors', 'We shift flats in every Airoli sector, Sector 3 included, from older buildings that may have no service lift to newer society towers with a gate pass and a booked lift slot. Before the day we confirm the lift, parking and moving hours with your society office and plan the crew for the stairs where needed. Local moves to Ghansoli, Kopar Khairane or Thane are usually packed, moved and unloaded the same day.'],
+                ['Airoli Bridge, Mulund and Thane Moves', 'The Airoli bridge and the Thane–Belapur Road link Airoli to Mulund, Thane and the Eastern Express Highway, so many moves run between Airoli and Mumbai suburbs such as Mulund, Powai and Ghatkopar. The truck takes the bridge or the Thane–Belapur Road, depending on the time of day and traffic, and we tell you the expected arrival window.'],
+                ['Office and IT Park Moves in Airoli', 'Airoli has a large number of IT and corporate offices near the Thane–Belapur Road corridor. We plan office moves for nights or weekends, label workstations and IT equipment by seat and coordinate goods lift access with the building so your team can work from the new address on the next working day.'],
+                ['Car and Bike Transport from Airoli', 'We move cars on open or closed carriers and bikes packed in foam and corrugated sheets from Airoli to Pune, Goa, Bengaluru, Delhi NCR and other cities. The condition and fuel level are noted at pickup, and every shipment has a Bilty (LR) number you can track on our website.'],
+                ['Airoli Mein Ghar Shift Karna', 'Airoli mein ghar ya office shift karna ho, ya Airoli se Mumbai, Thane, Pune ya kisi aur shehar jana ho, hamari team packing se unloading tak sab sambhalti hai. Society ke gate pass aur lift ka time pehle confirm kiya jata hai, aur booking se pehle free written quotation milta hai.'],
+            ],
+            'faqs' => [
+                ['Do you shift flats in Airoli Sector 3 and other sectors?', 'Yes. We cover every Airoli sector, Sector 3 included, as well as Ghansoli and Kopar Khairane next door. Tell us the society, sector and floor when you book so we plan the crew, the lift slot and the vehicle.'],
+                ['What is the contact number for packers and movers in Airoli?', 'You can call us on ' . SITE_PHONE_DISPLAY . ' or send the pickup and drop details on our quote page, and we will reply with a free written quotation for your Airoli move.'],
+                ['How long does a move from Airoli to Mulund or Thane take?', 'A move from Airoli to Mulund, Thane or other parts of Mumbai is usually packed, moved and unloaded the same day, depending on the size of the flat and the lift slots at both buildings.'],
+                ['Can you shift an office from Airoli?', 'Yes. We plan office moves for nights or weekends, label workstations by seat and coordinate goods lift access with the building. Share the headcount and the date for a free written quotation.'],
+            ],
+        ],
         'kharghar' => [
             'name' => 'Kharghar', 'district' => 'Raigad', 'hindi' => 'खारघर', 'group' => 'mmr', 'in' => 'Navi Mumbai',
             'about' => 'Kharghar is one of Navi Mumbai\'s most popular nodes, with Central Park, the golf course, the Kharghar hills and large residential sectors. We move flats, offices, cars and bikes from Kharghar to anywhere in Mumbai and India.',
@@ -954,6 +975,7 @@ $locations['mumbai'] = [
             ],
             'faqs' => [
                 ['Which are the best packers and movers in Kharghar for a society move?', 'Look for a written quotation, a GST invoice and a mover who plans your society\'s gate pass and lift slot in advance. We do all three, and most Kharghar moves are finished in a day.'],
+                ['Are you packers and movers for Kharghar, Navi Mumbai, including the hills side and Central Park?', 'Yes. We are packers and movers for every part of Kharghar in Navi Mumbai, from the sectors near Utsav Chowk and Central Park to the Kharghar Hills side. Send the sector, society and floor and we plan the lift slot, gate pass and vehicle size before the day.'],
                 ['Can you store my goods until my Kharghar flat is ready?', 'Yes. We pack, list and store your goods and deliver them when you get possession.'],
                 ['Do you shift flats in Kharghar Sector 10, 15, 20 and 35?', 'Yes. We cover every Kharghar sector, from the older CIDCO buildings in Sector 10, 12 and 15 to the towers in Sector 18, 19, 20, 21 and 34 to 36. Tell us the sector, society and floor when you book.'],
                 ['What does a move from Malad or Mumbai to Kharghar cost?', 'It depends on the size of the flat, the floor and lift at both ends and how much packing is needed, not just the distance. You get a free written quotation that lists packing, labour, transport and insurance, and a move from Malad, Andheri or Thane to Kharghar is usually finished in a single day.'],
@@ -1030,6 +1052,7 @@ $locations['mumbai'] = [
                 ['Do you move goods from Mira Road to Gujarat?', 'Yes. Gujarat routes load easily from Mira Road and Kashimira.'],
                 ['How long does a move from Mira Road to Thane take?', 'Mira Road to Thane via Ghodbunder Road is a short run, usually done the same day.'],
                 ['What are packers and movers charges in Mira Road?', 'Charges depend on how much you are moving, the floor and lift, the packing and where it is going. We give a free written quotation for your Mira Road East or Bhayandar flat with packing, labour, transport and insurance listed separately.'],
+                ['What is the contact number of movers and packers in Mira Road?', 'You can call or WhatsApp us on ' . SITE_PHONE_DISPLAY . ' or send the pickup and drop details on our quote page, and we reply with a free written quotation for your Mira Road or Bhayandar move.'],
                 ['Do you offer house shifting services in Mira Road East?', 'Yes. We pack, move and unpack flats in Mira Road East, Kashimira, Shanti Nagar, Beverly Park and Bhayandar, and local moves to Borivali, Thane or Dahisar are usually done the same day.'],
             ],
         ],

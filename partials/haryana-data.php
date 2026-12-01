@@ -366,10 +366,12 @@ $haryanaCities = [
             ['Home Shifting in Kaithal', 'Kaithal has newer sectors and colonies alongside an older town with tight lanes. Where a truck can reach the gate we load directly; elsewhere a smaller vehicle carries goods to the main road. We pack furniture, the kitchen and fragile items in proper material and label every carton by room.'],
             ['Shop, Mandi and Transfer Moves', 'Kaithal is a district headquarters and a big grain market town, so along with households we move shop and trade goods and handle government transfers, with an inventory and a GST invoice for claims.'],
             ['Kaithal to Chandigarh, Delhi and Punjab', 'From Kaithal goods go north to Kurukshetra, Ambala and Chandigarh, south to Jind and Delhi NCR, and west into Punjab. Haryana and tricity moves are usually delivered within a day.'],
+            ['Kaithal Se Ghar Shift Karna', 'Kaithal se ghar ya dukaan ka saman Chandigarh, Delhi ya kisi aur shehar bhejna ho, to hamari team packing, loading aur unloading sab sambhalti hai. Booking se pehle free written quotation milta hai, aur car ya bike alag se bhi bheji ja sakti hai.'],
         ],
         'faqs' => [
             ['Do you cover Pundri, Cheeka and Kalayat?', 'Yes. We pick up from every town in Kaithal district and the villages around them.'],
             ['How long does a move from Kaithal to Chandigarh take?', 'Kaithal to Chandigarh is usually loaded and delivered the same day or the next.'],
+            ['Can I send only a bike or car from Kaithal without moving house?', 'Yes. A bike is packed in foam and corrugated sheets and sent as a parcel, and a car goes on an open or closed carrier. Each shipment gets a Bilty (LR) number, and you get a free written quote with the pickup and drop details.'],
         ],
     ],
     'karnal' => [
@@ -506,10 +508,12 @@ $haryanaCities = [
             ['Home Shifting in Bahadurgarh', 'Bahadurgarh sits on the Delhi border on NH-9 and has grown into a large residential town with sectors and new societies. Society moves need a gate pass and lift booking, while older areas may need a smaller vehicle. We pack properly and label cartons by room.'],
             ['Industrial and Warehouse Moves', 'Bahadurgarh\'s industrial areas have many factories, including a large footwear cluster, and warehouses. We move machinery, racks and stock, wrapped or crated and loaded with suitable equipment, and plan around your working hours.'],
             ['Bahadurgarh to Delhi and the Rest of India', 'With the Metro running in from Delhi and NH-9 at its doorstep, Bahadurgarh to Delhi or Gurugram is usually a same-day move. Rohtak and Hisar are easy runs west, and cars go on open or closed carriers to any city.'],
+            ['Bahadurgarh Se Ghar Shift Karna', 'Bahadurgarh se Delhi, Gurugram ya kisi aur shehar mein ghar ya office shift karna ho, to hamari team packing se unloading tak sab sambhalti hai. Society ke gate pass aur lift ka time pehle confirm kiya jata hai, aur booking se pehle free written quotation milta hai.'],
         ],
         'faqs' => [
             ['How long does a move from Bahadurgarh to Delhi take?', 'Bahadurgarh to Delhi is a short run and is usually done the same day.'],
             ['Do you move factory goods from Bahadurgarh?', 'Yes. We wrap or crate machinery and stock and move it with the right equipment and crew.'],
+            ['Can you move a PG or single-room set-up from Bahadurgarh to Delhi?', 'Yes. A small move with a bed, a few cartons and a bike is booked as a part load, so you pay only for the space and labour used. Send the item list for a free written quote.'],
         ],
     ],
     'rewari' => [
@@ -536,10 +540,12 @@ $haryanaCities = [
         'local' => [
             ['Home Shifting in Narnaul', 'Narnaul is the headquarters of Mahendragarh district near the Rajasthan border. We move family homes from the town and the villages around it, packing furniture and trunks properly and using a smaller vehicle where lanes are tight.'],
             ['Transfer Moves and Routes from Narnaul', 'As a district headquarters Narnaul has regular government and defence transfers, handled with an inventory and a GST invoice. Goods go to Rewari, Gurugram and Delhi NCR, into Rajasthan, and anywhere in India.'],
+            ['Narnaul Se Ghar Shift Karna', 'Narnaul se Rewari, Gurugram, Delhi ya Rajasthan mein ghar shift karna ho, to hamari team packing, loading aur unloading sab sambhalti hai. Booking se pehle free written quotation milta hai, aur car ya bike alag se bhi bheji ja sakti hai.'],
         ],
         'faqs' => [
             ['Do you deliver from Narnaul to Rajasthan?', 'Yes. We deliver to every city in Rajasthan and the rest of India.'],
             ['Do you handle transfer moves from Narnaul?', 'Yes. We provide an inventory, a GST invoice and storage if needed.'],
+            ['Can I send a bike or car from Narnaul without shifting the whole house?', 'Yes. A bike is packed in foam and corrugated sheets and sent as a parcel, and a car goes on an open or closed carrier. Every shipment has a Bilty (LR) number, and the quote is free and in writing.'],
         ],
     ],
     'mahendragarh' => [

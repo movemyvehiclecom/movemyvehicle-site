@@ -319,4 +319,23 @@ $routePages = [
             ['Can you pick up from Andheri, Borivali, Thane and Navi Mumbai for Pune?', 'Yes. We pick up from every Mumbai suburb and from Thane and Navi Mumbai. For Navi Mumbai starts, see our Navi Mumbai to Pune page.'],
         ],
     ],
+    'navi-mumbai-to-delhi' => [
+        'from' => 'navi-mumbai', 'to' => 'Delhi', 'to_page' => '',
+        'title' => 'Packers and Movers Navi Mumbai to Delhi | Home, Car & Bike',
+        'desc' => 'Packers and movers from Navi Mumbai to Delhi: house shifting from Vashi, Nerul, Kharghar and Ulwe, car and bike transport by road, with a free written quote.',
+        'distance' => 'About 1,400–1,450 km by road', 'via' => 'Sion–Panvel Highway, then NH-48 through Vadodara, Udaipur and Jaipur', 'transit' => 'Usually 3–5 days by road',
+        'intro' => 'Navi Mumbai to Delhi is a long move that people usually make for a job transfer, a business shift or a family relocation. We pack your flat in any Navi Mumbai node, from Vashi, Nerul and Belapur to Kharghar, Ulwe and Airoli, and the truck joins the highways to Delhi NCR. Most household moves reach Delhi in about 3 to 5 days, depending on the load, the weather and road conditions.',
+        'sections' => [
+            ['House Shifting from Navi Mumbai to Delhi', 'A move starts with a survey at your flat or a video call, after which you get a written quotation that lists packing, labour, transport and insurance separately. Furniture is dismantled and labelled, the kitchen and fragile items are packed in bubble wrap and cartons, and an inventory is made before loading. We book the lift and gate pass at your Navi Mumbai society, and tell you the expected delivery window for Delhi.'],
+            ['Car and Bike Transport from Navi Mumbai to Delhi', 'If you only want to send a vehicle, a bike is packed in foam, bubble wrap and corrugated sheets and goes as a parcel from your Navi Mumbai address to your door in Delhi NCR, alone or with your household goods. A car goes on an open or closed carrier. The condition and fuel level are noted at pickup and checked at delivery, and every shipment has a Bilty (LR) number for tracking.'],
+            ['Delivery in Delhi NCR', 'We deliver across Delhi and the NCR, including Gurugram, Noida, Ghaziabad and Faridabad. Many societies and market areas have timing rules for heavy vehicles, so share your society or colony rules and the floor when you book, and we plan the vehicle size and unloading slot to match.'],
+            ['Navi Mumbai Se Delhi Shifting', 'Navi Mumbai se Delhi ghar ka saman, bike ya car bhejni ho, to hamari team Vashi, Nerul, Kharghar ya kisi bhi node se packing karke Delhi mein unloading tak sab sambhalti hai. Booking se pehle likhit quotation milta hai, aur Bilty (LR) number se aap shipment track kar sakte hain.'],
+        ],
+        'faqs' => [
+            ['How long does shifting from Navi Mumbai to Delhi take?', 'Navi Mumbai to Delhi is roughly 1,400–1,450 km by road, and household moves usually take about 3 to 5 days. The exact time depends on the load, the route taken, weather and road conditions, and we give you an expected window when you book.'],
+            ['How can I get bike transport from Navi Mumbai to Delhi?', 'Share the bike model, your pickup address in Navi Mumbai and the Delhi drop address. The bike is packed in foam and corrugated sheets, sent as a parcel and delivered to your door, and you get a Bilty (LR) number to track it.'],
+            ['What decides the cost of packers and movers from Navi Mumbai to Delhi?', 'The volume of goods, the distance, the floor and lift at both ends, the packing needed and whether a car or bike is going too. You get a free written quotation with each charge listed before you book.'],
+            ['Do you pick up from Kharghar, Ulwe, Vashi and Airoli for Delhi?', 'Yes. We pick up from every Navi Mumbai node, including Vashi, Nerul, Seawoods, CBD Belapur, Kharghar, Ulwe, Panvel and Airoli.'],
+        ],
+    ],
 ];
